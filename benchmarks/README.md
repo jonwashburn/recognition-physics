@@ -10,14 +10,13 @@ Before distributing inputs, publish a signed roster and a versioned specificatio
 | --- | --- | --- |
 | Protein folding (`folding`) | One fixed prediction per assigned case | Target identity, permitted inputs, reference release, comparison metric and missing-output rule |
 | Molecular binding (`binding`) | One value or label per case | Endpoint, units, blinded reference source, uncertainty and treatment of ties or censored results |
-| Distinction One (`distinction-one`) | An answer to each sealed evaluation item | Prompt version, permitted context, answer format, rubric and independent adjudication |
 
 The evaluator withholds answers and any metadata that could reveal them. Screen for prior access, duplicates and overlap under the published rules. Disclose any exposure discovered later. Report affected cases separately from the blind result. Development examples, retrospective fits and internal reviews have their own denominators.
 
 ## File first
 
 1. Freeze the prediction as exact bytes. The tool below creates a public manifest and a private opening with a fresh random salt. Store the prediction and opening privately until reveal. Use opaque public identifiers. Specification and input digests are public. For confidential inputs, use a public descriptor that the organizer has bound to the private input.
-2. Sign the manifest digest under the registered entrant identity. File the signed digest and exact manifest in the round's append-only registry. Anchor that same digest in [ni](https://distinction.one/ni/) and obtain an independent external timestamp over it, such as a signed RFC 3161 token. Retain the signed entry, inclusion proof, log checkpoint and timestamp evidence. Publish only authorized metadata and commitments.
+2. Sign the manifest digest under the registered entrant identity. File the signed digest and exact manifest in the round's append-only registry. Anchor that same digest with independent external timestamps, such as a signed RFC 3161 token and an OpenTimestamps proof. Retain the signed entry, inclusion proof, log checkpoint and timestamp evidence. Publish only authorized metadata and commitments.
 3. Verify the signer, case assignment, schema, specification and input hashes, both anchors and the registry order. Both anchors and the registry entry must predate the cutoff and any answer exposure. Use the latest of the three verified times as the filing time. Resolve ties by the registry's signed sequence number. Reject contradictory or incomplete evidence. A local clock gives no priority.
 4. The filing key is the registered entrant, track, round and case. The earliest eligible manifest for that key fixes the only answer that can score. Log all duplicate and late attempts. Withdrawal, failure to open, a malformed prediction or a miss consumes the original slot. No replacement, alternate identity or selection among multiple openings is allowed.
 
@@ -27,7 +26,7 @@ A filing is prospective only when both timing and blindness are established. Sig
 
 After submissions are locked, release or independently inspect the frozen truth and obtain the exact prediction bytes and salt for each filing. Compare each manifest with the independently anchored digest, verify the opening and apply the frozen scoring code. For restricted inputs or outputs, an independent evaluator performs these steps privately and publishes a signed result with the relevant digests and limitations on public reproducibility.
 
-Publish a row for **every assigned case**, including misses, missing filings, invalid or late openings, withdrawals and exclusions. Give the filing evidence, status, score or reason for no score, reference version and any penalty. Publish the full denominator, coverage, aggregate, uncertainty, baseline comparison and all deviations. Report unresolved truth as pending. Preserve earlier scorecards and append corrections with reasons. A new attempt belongs to a new round with fresh hidden cases.
+Publish the complete cohort accounting (per-case rows or steward-attested cohort aggregates as fixed in the round specification), including misses, missing filings, invalid or late openings, withdrawals and exclusions. Give the filing evidence, status, score or reason for no score, reference version and any penalty. Publish the full denominator, coverage, aggregate, uncertainty, baseline comparison and all deviations. Report unresolved truth as pending. Preserve earlier scorecards and append corrections with reasons. A new attempt belongs to a new round with fresh hidden cases.
 
 The submission interface returns only a receipt. It offers no prediction service, exploratory queries, intermediate scores, hints, rankings or retries after feedback. Neither the manifest nor the scorecard requires a recipe, implementation, private parameters or intermediate calculations. Limit disclosure to authorized evidence and final outputs. The offline verifier never contacts an evaluator.
 
