@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 41 modules depends on",
+    "Two claims are checked. First, every constant declared across all 46 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 41,
-    "constants": 2897,
-    "theorems": 1951,
+    "modules": 46,
+    "constants": 3189,
+    "theorems": 2185,
     "union_axioms": 3
   },
   "modules": [
@@ -58,6 +58,11 @@
     "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC",
     "RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice",
     "RecognitionPhysics.Physics.FineStructure",
+    "RecognitionPhysics.Physics.Gravity.Calculus4D",
+    "RecognitionPhysics.Physics.Gravity.EinsteinHilbert",
+    "RecognitionPhysics.Physics.Gravity.Geometry",
+    "RecognitionPhysics.Physics.Gravity.MatrixCalculus",
+    "RecognitionPhysics.Physics.Gravity.Palatini",
     "RecognitionPhysics.Physics.MassTable",
     "RecognitionPhysics.Physics.Motion",
     "RecognitionPhysics.Physics.Standalone",
@@ -1366,6 +1371,267 @@
         "propext"
       ],
       "group": "Fundamental physics: fine-structure numerical audit (v1.9.2)"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.christoffel_contract_eq_deriv_vol",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.contracted_palatini_eq_div",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.curvedLorentzian_einstein_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.curvedLorentzian_not_stationary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.einstein_hilbert_first_variation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.einstein_symm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.einstein_zero_iff_ricci_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.eq_zero_of_integral_mul_eq_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.exists_pos_variedInv_nondeg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.exists_smooth_compact_bump",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.hasDerivAt_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.hasDerivAt_det_of_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.hasDerivAt_ehDensity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.hasDerivAt_integral_of_smooth_compact_infty",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.hasDerivAt_matrix_inv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.hasDerivAt_partialDeriv_param_infty",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.hasDerivAt_sqrt_abs_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.hasDerivAt_sqrt_abs_inv_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.integral_partialDeriv_eq_zero_infty",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.metric_compat_contra",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.metric_compat_cov",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.minkowski_einstein_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.minkowski_stationary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.palatini_identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.partialDeriv_comm_infty",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ricci_symm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.stationary_iff_einstein_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.stationary_iff_ricci_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.voss_weyl_divergence",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: smooth-variation Einstein-Hilbert vacuum gravity"
     },
     {
       "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.M0_pos",

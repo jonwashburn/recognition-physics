@@ -35,6 +35,11 @@ import RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell
 import RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC
 import RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice
 import RecognitionPhysics.Physics.FineStructure
+import RecognitionPhysics.Physics.Gravity.Calculus4D
+import RecognitionPhysics.Physics.Gravity.EinsteinHilbert
+import RecognitionPhysics.Physics.Gravity.Geometry
+import RecognitionPhysics.Physics.Gravity.MatrixCalculus
+import RecognitionPhysics.Physics.Gravity.Palatini
 import RecognitionPhysics.Physics.MassTable
 import RecognitionPhysics.Physics.Motion
 import RecognitionPhysics.Physics.Standalone
@@ -58,15 +63,17 @@ Machine-verified Lean 4 library covering:
   unitarity, cyclic-shift diagonalization, and the 7-dimensional zero-sum
   subspace.
 * `RecognitionPhysics.Physics`: discrete lattice electromagnetism (gauge
-  invariance, Maxwell equations, current conservation), law of motion symmetry
-  and hop uniqueness, the Born rule with its mode-locality counterexample,
-  fine-structure constant numerical audit (v1.9.2), mass-table ratio algebra,
-  and four standalone physics results (thermal `7/8` ratio, Standard Model
-  `g_* = 106.75`, cosmological amplitude band, and geometric depth entropy).
+  invariance, Maxwell equations, current continuity), smooth-variation vacuum
+  Einstein gravity from the Einstein-Hilbert action on `ℝ⁴`, law of motion
+  symmetry and hop uniqueness, the Born rule with its mode-locality
+  counterexample, fine-structure constant numerical audit (v1.9.2), mass-table
+  ratio algebra, and four standalone physics results (thermal `7/8` ratio,
+  Standard Model `g_* = 106.75`, cosmological amplitude band, and geometric
+  depth entropy).
 * `RecognitionPhysics.Ethics.Core`: physical bond-ledger ethics (balance,
   reciprocity, geometric-mean repair, harm, and the distinction between
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-41 modules and every headline theorem.
+46 modules and every headline theorem.
 -/

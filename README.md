@@ -6,10 +6,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 2,897 constants across 41 library modules (1,951 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 3,189 constants across 46 library modules (2,185 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 291 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 320 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Contents
 
@@ -28,6 +28,7 @@ Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mat
 | Area | Modules | What is proved and exact premises |
 | --- | --- | --- |
 | Lattice electromagnetism | `RecognitionPhysics/Physics/Electromagnetism/{SpacetimeLattice,HomogeneousMaxwell,ChargeCurrent,InhomogeneousMaxwell,MaxwellDEC}.lean` | Gauge invariance of the lattice field strength (`fieldStrength_gauge_invariant`), the discrete Bianchi identity (`dF_zero`), homogeneous and inhomogeneous Maxwell equations on `ℤ⁴`, discrete continuity (`em_current_is_conserved`) for the current defined as the field divergence, and pointwise nonnegativity of the 4D two-form Hodge energy directly from the supplied positive-semidefinite (nonnegative) Hodge condition `star2_psd` (`energy2_nonneg_pointwise`). |
+| Vacuum Einstein gravity | `RecognitionPhysics/Physics/Gravity/{Calculus4D,MatrixCalculus,Geometry,Palatini,EinsteinHilbert}.lean` | Smooth-variation derivation of the vacuum Einstein equations on `ℝ⁴` in any signature, with no global integrability assumption on the metric: proves Jacobi's determinant formula (`hasDerivAt_det`), volume-density and inverse-metric calculus, Levi-Civita metric compatibility (`metric_compat_cov`, `metric_compat_contra`), Ricci symmetry (`ricci_symm`), the Palatini identity (`palatini_identity`), contracted Palatini equals Voss-Weyl divergence (`contracted_palatini_eq_div`), vanishing of the 4D compactly supported divergence (`integral_partialDeriv_eq_zero_infty`), the Einstein-Hilbert first variation formula (`einstein_hilbert_first_variation`), and the exact equivalences `IsStationaryEH g ↔ ∀ x μ ν, einstein g x μ ν = 0` (`stationary_iff_einstein_zero`) and `IsStationaryEH g ↔ ∀ x μ ν, ricci g x μ ν = 0` (`stationary_iff_ricci_zero`) using smooth (`C^∞`) compactly supported variations and bump functions. Includes explicit Lorentzian witnesses: stationary flat Minkowski space (`minkowski_stationary`) and a smooth curved Lorentzian metric `diag(-1, 1, 1, 1 + x₀²)` proved nonstationary (`curvedLorentzian_not_stationary`). |
 | Law of motion | `RecognitionPhysics/Physics/Motion.lean` | Symmetry of the 24-bond quaternion law under unit left and right bond permutations (`law4_sym`, `law4_refl`) and uniqueness of hop-equivariant maps up to a single common real factor on the 24 bonds (`hop_unique`). |
 | Born rule and counterexample | `RecognitionPhysics/Physics/BornRule.lean` | On eight complex modes, `modeLocal_born_unique` proves that a single mode-local magnitude weight that is normalized on every normalized signal and calibrated to two-branch `cos² θ` probabilities forces the squared-amplitude Born rule on all sectors. `mode_locality_load_bearing` constructs an explicit normalized, phase-invariant, disjoint-sector-additive competitor passing the two-branch calibration that disagrees with the Born rule at squared amplitudes `(1/2, 1/4, 1/4)` (`2/3` vs `1/2`), showing that mode-locality cannot be dropped from that uniqueness theorem. |
 | Fine-structure numerical audit | `RecognitionPhysics/Physics/FineStructure.lean` | Exact numerical verification of the published v1.9.2 record ([FineStructureFromTheLedger-v1.9.2.pdf](https://recognitionphysics.org/publications/fine-structure-constant/FineStructureFromTheLedger-v1.9.2.pdf)): linear estimates (`137.0246` and `137.0193` within `0.00005`), propagated uncertainty bounds, and comparison to the reference value `137.035999177`. All published inputs, including the printed slope `0.0794553`, are stated explicitly; running and matching remain external. |
@@ -51,7 +52,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 41 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 46 modules plus the audit module
 lake exe cache get
 lake build
 

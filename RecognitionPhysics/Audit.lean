@@ -422,3 +422,34 @@ end DFT8
 #print axioms RecognitionPhysics.Physics.Standalone.fin_general_package_succ
 #print axioms RecognitionPhysics.Physics.Standalone.fin_general_package_all
 #print axioms RecognitionPhysics.Physics.Standalone.finDepthEntropy_eq_mul
+
+-- Gravity (smooth-variation Einstein-Hilbert vacuum equations)
+#print axioms RecognitionPhysics.Physics.Gravity.hasDerivAt_det
+#print axioms RecognitionPhysics.Physics.Gravity.hasDerivAt_det_of_ne_zero
+#print axioms RecognitionPhysics.Physics.Gravity.hasDerivAt_matrix_inv
+#print axioms RecognitionPhysics.Physics.Gravity.hasDerivAt_sqrt_abs_det
+#print axioms RecognitionPhysics.Physics.Gravity.hasDerivAt_sqrt_abs_inv_det
+#print axioms RecognitionPhysics.Physics.Gravity.partialDeriv_comm_infty
+#print axioms RecognitionPhysics.Physics.Gravity.hasDerivAt_partialDeriv_param_infty
+#print axioms RecognitionPhysics.Physics.Gravity.integral_partialDeriv_eq_zero_infty
+#print axioms RecognitionPhysics.Physics.Gravity.hasDerivAt_integral_of_smooth_compact_infty
+#print axioms RecognitionPhysics.Physics.Gravity.exists_smooth_compact_bump
+#print axioms RecognitionPhysics.Physics.Gravity.eq_zero_of_integral_mul_eq_zero
+#print axioms RecognitionPhysics.Physics.Gravity.metric_compat_cov
+#print axioms RecognitionPhysics.Physics.Gravity.metric_compat_contra
+#print axioms RecognitionPhysics.Physics.Gravity.christoffel_contract_eq_deriv_vol
+#print axioms RecognitionPhysics.Physics.Gravity.ricci_symm
+#print axioms RecognitionPhysics.Physics.Gravity.einstein_symm
+#print axioms RecognitionPhysics.Physics.Gravity.einstein_zero_iff_ricci_zero
+#print axioms RecognitionPhysics.Physics.Gravity.voss_weyl_divergence
+#print axioms RecognitionPhysics.Physics.Gravity.minkowski_einstein_zero
+#print axioms RecognitionPhysics.Physics.Gravity.curvedLorentzian_einstein_ne_zero
+#print axioms RecognitionPhysics.Physics.Gravity.exists_pos_variedInv_nondeg
+#print axioms RecognitionPhysics.Physics.Gravity.palatini_identity
+#print axioms RecognitionPhysics.Physics.Gravity.contracted_palatini_eq_div
+#print axioms RecognitionPhysics.Physics.Gravity.hasDerivAt_ehDensity
+#print axioms RecognitionPhysics.Physics.Gravity.einstein_hilbert_first_variation
+#print axioms RecognitionPhysics.Physics.Gravity.stationary_iff_einstein_zero
+#print axioms RecognitionPhysics.Physics.Gravity.stationary_iff_ricci_zero
+#print axioms RecognitionPhysics.Physics.Gravity.minkowski_stationary
+#print axioms RecognitionPhysics.Physics.Gravity.curvedLorentzian_not_stationary
