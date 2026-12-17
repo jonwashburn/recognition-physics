@@ -1,0 +1,2660 @@
+{
+  "comment": [
+    "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
+    "elaboration of RecognitionPhysics/Audit.lean.",
+    "",
+    "Two claims are checked. First, every constant declared across all 41 modules depends on",
+    "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
+    "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
+    "The library declares no axioms of its own, so project_axioms_allowed is empty."
+  ],
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "project_axioms_allowed": [],
+  "library": {
+    "modules": 41,
+    "constants": 2897,
+    "theorems": 1951,
+    "union_axioms": 3
+  },
+  "modules": [
+    "RecognitionPhysics.Cost.Classification",
+    "RecognitionPhysics.Cost.DAlembert",
+    "RecognitionPhysics.Cost.FunctionalEquation",
+    "RecognitionPhysics.Cost.Jcost",
+    "RecognitionPhysics.Cost.Uniqueness",
+    "RecognitionPhysics.Ethics.Core",
+    "RecognitionPhysics.Forcing.EightTick",
+    "RecognitionPhysics.Forcing.GoldenRatio",
+    "RecognitionPhysics.Forcing.ThreeDimensions",
+    "RecognitionPhysics.Forcing.ThreeDimensions.ArcComplement",
+    "RecognitionPhysics.Forcing.ThreeDimensions.CircleHomology.Covering",
+    "RecognitionPhysics.Forcing.ThreeDimensions.CircleHomology.FundamentalSimplex",
+    "RecognitionPhysics.Forcing.ThreeDimensions.CircleHomology.H1Computation",
+    "RecognitionPhysics.Forcing.ThreeDimensions.CircleHomology.Lifting",
+    "RecognitionPhysics.Forcing.ThreeDimensions.CircleHomology.Main",
+    "RecognitionPhysics.Forcing.ThreeDimensions.CircleHomology.Param",
+    "RecognitionPhysics.Forcing.ThreeDimensions.CircleHomology.Target",
+    "RecognitionPhysics.Forcing.ThreeDimensions.CircleHomology.Winding",
+    "RecognitionPhysics.Forcing.ThreeDimensions.CircleHomology.WindingChain",
+    "RecognitionPhysics.Forcing.ThreeDimensions.Detector",
+    "RecognitionPhysics.Forcing.ThreeDimensions.HighDim",
+    "RecognitionPhysics.Forcing.ThreeDimensions.LowDim",
+    "RecognitionPhysics.Forcing.ThreeDimensions.SingularMayerVietoris",
+    "RecognitionPhysics.Forcing.ThreeDimensions.SingularPair",
+    "RecognitionPhysics.Forcing.ThreeDimensions.SingularPrism",
+    "RecognitionPhysics.Forcing.ThreeDimensions.SingularSphere",
+    "RecognitionPhysics.Forcing.ThreeDimensions.SingularSphereGeometry",
+    "RecognitionPhysics.Forcing.ThreeDimensions.SingularSubdivision",
+    "RecognitionPhysics.Forcing.ThreeDimensions.Uniqueness",
+    "RecognitionPhysics.Forcing.ThreeDimensions.Unknot",
+    "RecognitionPhysics.Physics.BornRule",
+    "RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent",
+    "RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell",
+    "RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell",
+    "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC",
+    "RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice",
+    "RecognitionPhysics.Physics.FineStructure",
+    "RecognitionPhysics.Physics.MassTable",
+    "RecognitionPhysics.Physics.Motion",
+    "RecognitionPhysics.Physics.Standalone",
+    "RecognitionPhysics.Spectral.DFT8"
+  ],
+  "declarations": [
+    {
+      "name": "RecognitionPhysics.Cost.FunctionalEquation.Jcost_satisfies_composition_law",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique mismatch cost J"
+    },
+    {
+      "name": "RecognitionPhysics.Cost.FunctionalEquation.composition_logCurvature_forces_jcost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique mismatch cost J"
+    },
+    {
+      "name": "RecognitionPhysics.Cost.FunctionalEquation.dAlembert_classification",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique mismatch cost J"
+    },
+    {
+      "name": "RecognitionPhysics.Cost.FunctionalEquation.dAlembert_contDiff_top",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique mismatch cost J"
+    },
+    {
+      "name": "RecognitionPhysics.Cost.FunctionalEquation.dAlembert_continuous_of_log_curvature",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique mismatch cost J"
+    },
+    {
+      "name": "RecognitionPhysics.Cost.FunctionalEquation.dAlembert_cosh_of_deriv2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique mismatch cost J"
+    },
+    {
+      "name": "RecognitionPhysics.Cost.FunctionalEquation.hasLogCurvature_full_filter_forces_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique mismatch cost J"
+    },
+    {
+      "name": "RecognitionPhysics.Cost.FunctionalEquation.jcost_characterization",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique mismatch cost J"
+    },
+    {
+      "name": "RecognitionPhysics.Cost.FunctionalEquation.jcost_hasLogCurvature_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique mismatch cost J"
+    },
+    {
+      "name": "RecognitionPhysics.Cost.FunctionalEquation.logCurvature_forces_normalized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique mismatch cost J"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.Jcost_geom_mean_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.Jcost_geom_mean_lt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.cost_eq_zero_iff_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.cost_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.cost_pair_decomposition",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.cost_pos_of_not_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_bonds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_conserves_logflow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_cost_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_incidentBonds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_lowers_participant_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_mult",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_mult_other",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_no_third_party_harm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_strictly_lowers_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibrate_pair_equalizes_log_flows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.geom_mean_conserves_logflow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.geom_mean_unique_min_of_product",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.love_changes_pair_skew",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.lovedPair_cost_lt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.lovedPair_pairSkew_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.pairSkew_antisymm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.pairSkew_eq_zero_of_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.reciprocalPair_pairSkew",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.reciprocalPair_skew_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.skewAbs_eq_zero_iff_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.BondConservation.BondLedger.sqrt_mul_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Consent.authorship_without_nonworsening",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Consent.ledgerConsent_depends_on_agent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Consent.ledgerConsent_iff_harm_nonpos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Consent.ledgerConsent_iff_harm_zero_of_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Consent.ledgerConsent_neutral",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Consent.ledgerConsent_of_internalized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Consent.nonworsening_without_authorship",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Cost.Jcost_eq_sq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Cost.Jcost_eq_zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Cost.Jcost_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Cost.Jcost_pos_of_ne_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Cost.Jcost_symm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Cost.Jcost_unit0",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Harm.applyAction_bonds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Harm.applyAction_incidentBonds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Harm.applyAction_mult",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Harm.conserved_logFlow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Harm.exists_negative_harm_off_balance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Harm.harm_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Harm.harm_self_zero_of_internalized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Harm.neutral_action_harm_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.MoralState.admissible_of_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.netLogFlow_eq_zero_of_balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical ethics: bond-ledger ethics core"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.EightTick.eight_is_minimal_gray_period",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: minimal eight-step Gray cycle"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.EightTick.eight_tick_min",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: minimal eight-step Gray cycle"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.EightTick.grayCover3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: minimal eight-step Gray cycle"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.EightTick.grayCover_eight_tick_min",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: minimal eight-step Gray cycle"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.EightTick.grayCover_min_ticks",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: minimal eight-step Gray cycle"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.EightTick.grayCycle3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: minimal eight-step Gray cycle"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.EightTick.grayCycle3_bijective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: minimal eight-step Gray cycle"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.EightTick.grayCycle3_oneBit_step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: minimal eight-step Gray cycle"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.EightTick.min_ticks_cover",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: minimal eight-step Gray cycle"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.GoldenRatio.closure_forces_golden_equation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.GoldenRatio.existsUnique_golden_ratio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.GoldenRatio.goldenSelfSimilar",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.GoldenRatio.golden_constraint_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.GoldenRatio.golden_ratio_forced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.GoldenRatio.level_closure_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.GoldenRatio.phi_equation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.GoldenRatio.phi_unique_self_similar",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.GoldenRatio.self_similar_forces_golden_constraint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.GoldenRatio.self_similar_ratio_eq_phi",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: unique golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.ArcComplement.arcComplementsAcyclic",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.CircleHomology.circle_H1_iso_int",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.HighDim.forces_D3_of_arcAcyclic",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.detects_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.detects_three_of_circleH1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.existsUnique_linking_dimension",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.linking_forces_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.linking_iff_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.not_detects_of_ne_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.not_detects_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.not_detects_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.retract_comp_core",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.unknotComplementH1_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Forcing.ThreeDimensions.unknot_isEmbedding",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Core forcing chain: three dimensions from linking"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.born_weight_forced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.contextualMeasure_additive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.contextualMeasure_calibrated",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.contextualMeasure_hybridWitness_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.contextualMeasure_ne_born",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.contextualMeasure_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.contextualMeasure_not_modeLocal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.contextualMeasure_phase_invariant",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.contextualMeasure_total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.hybridWitness_normalized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.modeLocal_born_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.mode_locality_load_bearing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.norm_phaseRotate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.sectorMeasure_disjoint_union",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.sectorMeasure_hybridWitness_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.sectorMeasure_le_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.sectorMeasure_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.sectorMeasure_phase_invariant",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.sectorMeasure_singleton",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.sectorMeasure_total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.sector_matches_cos_branch",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.sector_matches_sin_branch",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRule.twoBranchSignal_normalized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: Born rule and counterexample"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent.chargeDensity_eq_divE",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent.current_conservation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent.current_conservation_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent.em_current_is_conserved",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell.faraday_x",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell.faraday_y",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell.faraday_z",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell.gauss_magnetic",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell.homogeneousMaxwellCert",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.ampere_x",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.ampere_y",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.ampere_z",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.gauss_electric",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.inhomogeneousMaxwellCert",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.source_conserved",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.trivial_isSourceFree",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.energy2_nonneg_pointwise",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.dF_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.dir4_count",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.fieldStrength_antisymm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.fieldStrength_eq_curl",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.fieldStrength_gauge_invariant",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.fieldStrength_self",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.shift_comm",
+      "axioms": [
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.trivial_fieldStrength_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: lattice electromagnetism"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.FineStructure.alphaInvSigmaV192_values",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: fine-structure numerical audit (v1.9.2)"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.FineStructure.alphaInv_from_record_v192",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: fine-structure numerical audit (v1.9.2)"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.FineStructure.measured_above_both_v192",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: fine-structure numerical audit (v1.9.2)"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.M0_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.anchorMassRatioTableCert_holds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.cross_sector_ratio_not_universal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.delta_gap_lep_down_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.down_bottom_over_down",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.down_bottom_over_strange",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.down_strange_over_down",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.gen1_up_over_down",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.gen2_charm_over_strange",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.gen3_top_over_bottom",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.general_anchor_ratio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.lep_muon_over_electron",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.lep_tau_over_electron",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.lep_tau_over_muon",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.same_Z_ratio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.up_charm_over_up",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.up_top_over_charm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.up_top_over_up",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.BosonVerification.cos2_theta_W_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.BosonVerification.sin2_theta_W_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.BosonVerification.wz_ratio_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.BosonVerification.wz_ratio_eq_cos2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.BosonVerification.wz_ratio_exp_comparison",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.BosonVerification.wz_ratio_shortfall",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.ElectroweakMasses.wz_ratio_eq_cos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.ElectroweakMasses.z_mass_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.ElectroweakMasses.z_relative_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.PDG_mu_e_exceeds_phi11",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.PDG_ratio_mu_e_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.PDG_ratio_tau_e_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.PDG_ratio_tau_mu_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.PDG_tau_mu_below_phi6",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.mu_e_ratio_residual_lt_4pct",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.MassTable.MassRatiosProved.mass_ratio_from_rung_difference",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: mass-table ratio algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.bonds24_length",
+      "axioms": [
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.bonds24_nodup",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.bonds24_norm",
+      "axioms": [
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.bondsQ_length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.bondsQ_mul_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.bondsQ_mul_star",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.bondsQ_nodup",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.bondsQ_normSq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.bondsQ_star_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.bondsQ_star_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.cancel_two",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.commutes_ij_real",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.conj_closed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.factor_left",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.hop_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.iQ_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.jQ_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.law4_refl",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.law4_sym",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.law4_sym_bonds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.mem_bondsQ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.mul_closed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.normSq_toQ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.one2_debit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.one_conj",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.one_mem_bondsQ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.perm_of_maps",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.refl_D",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.refl_DM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.refl_W",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.star_perm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.sum_reindex",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.sym_D",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.sym_DM",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.sym_W",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.toQ_cj",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.toQ_dbl",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.toQ_hm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.toQ_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.toQ_one2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Motion.twosided_perm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: law of motion"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.bosonic_dof_eq",
+      "axioms": [],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.charged_lepton_dof_eq",
+      "axioms": [],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.complex_Gamma_four",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.fermi_bose_ratio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.fermion_boltzmann_forced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.fermionic_dof_eq",
+      "axioms": [],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.finDepthEntropy_eq_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.finProbMass_le_one_of_norm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.finProbMass_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.finProbMass_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.fin_general_package_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.fin_general_package_succ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.fin_succ_package",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.fin_zero_general_package",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.forcedEntropy_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.forcedEntropy_summable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.g_star_derived_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.g_star_derived_eq_decimal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.hasSum_boseKernel_expansion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.hasSum_eta_four",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.hasSum_even_inv_pow_four",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.hasSum_fermiKernel_expansion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.hasSum_odd_inv_pow_four",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.hasSum_shift_eta_four",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.hasSum_shift_zeta_four",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.jcost_phi_closed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.meanRung_eq_phi",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.mellin_boseKernel_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.mellin_fermiKernel_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.neglog_probMass",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.neutrino_dof_eq",
+      "axioms": [],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.one_lt_phi",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.one_sub_rho",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.peel_mass",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.phi_gt_onePointSixOne",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.phi_lt_onePointSixTwo",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.phi_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.phi_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.phi_pow_four_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.phi_sq_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.predictedPresentAmplitude_band",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.predictedPresentAmplitude_closed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.probMass_eq_inv_pow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.probMass_le_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.probMass_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.probMass_summable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.probMass_tsum_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.quark_dof_eq",
+      "axioms": [],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.rho_lt_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.rho_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.rho_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.shannon_product_entropy_add",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.shannon_product_entropy_summable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.shannon_product_mass_summable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.shannon_product_mass_tsum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Standalone.summable_odd_inv_pow_four",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: standalone results"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.dft8_column_orthonormal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.dft8_diagonalizes_shift",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.dft8_mode_neutral",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.dft8_neutral_subspace",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.dft8_row_orthonormal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.dft8_shift_eigenvector",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.dft8_unitary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.finrank_neutralSubspace",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.finrank_span_neutral_modes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.inverse_dft_expansion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.neutralSubspace_eq_span",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.omega8_pow_8",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.omega8_pow_ne_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.roots_of_unity_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Spectral.shift_eigenvector_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Spectral algebra: 8-point discrete Fourier transform"
+    }
+  ]
+}

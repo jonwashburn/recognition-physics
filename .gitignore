@@ -1,0 +1,8 @@
+.lake/
+*.olean
+*.ilean
+*.trace
+__pycache__/
+*.pyc
+.DS_Store
+VERIFY_RECEIPT.md

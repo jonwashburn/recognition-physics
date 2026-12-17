@@ -1,0 +1,424 @@
+/-
+  RecognitionPhysics/Audit.lean
+
+  The claim sheet for this library.
+
+  Part 1 asks Lean, for every constant declared in every module of the library,
+  which axioms it depends on, and stops the build if any constant depends on
+  anything outside Lean's three standard axioms (`propext`, `Classical.choice`,
+  `Quot.sound`). No custom axioms, no `sorryAx`, and no compiler-trusting
+  `Lean.ofReduceBool` proofs are permitted anywhere in the library.
+
+  Part 2 prints the axiom basis of every headline theorem and certificate by
+  name. `scripts/audit_axioms.py` elaborates this file and compares what Lean
+  prints against `audit/manifest.json`.
+-/
+
+import RecognitionPhysics
+
+namespace RecognitionPhysics.Audit
+
+open Lean Elab Command
+
+/-- Is `m` one of the library's mathematical modules? The root file only
+re-exports, and this audit module is tooling. -/
+def inLibrary (m : Name) : Bool :=
+  (`RecognitionPhysics).isPrefixOf m && m != `RecognitionPhysics && m != `RecognitionPhysics.Audit
+
+/-- Collect the axioms of every constant declared in the library using a single
+shared traversal of Lean's built-in `Lean.CollectAxioms.collect`, print a
+summary, and fail if the root re-export module declares any constants or if any
+library constant depends on anything outside `propext`, `Classical.choice`, and
+`Quot.sound`. -/
+elab "#audit_every_declaration" : command => do
+  let env ← getEnv
+  let allowed : Array Name := #[``propext, ``Classical.choice, ``Quot.sound]
+  let modNames := env.header.moduleNames
+  let mut consts : Array (Name × ConstantInfo) := #[]
+  let mut rootConsts : Array Name := #[]
+  for (n, ci) in env.constants do
+    match env.getModuleIdxFor? n with
+    | some idx =>
+      let m := modNames[idx.toNat]!
+      if inLibrary m then
+        consts := consts.push (n, ci)
+      else if m == `RecognitionPhysics then
+        rootConsts := rootConsts.push n
+    | none => pure ()
+  unless rootConsts.isEmpty do
+    let lines := rootConsts.toList.map fun n => s!"  {n}"
+    throwError "root re-export module RecognitionPhysics must not declare constants:\n{"\n".intercalate lines}"
+  let modules := (modNames.filter inLibrary).size
+  let mut theorems := 0
+  for (_, ci) in consts do
+    if ci matches .thmInfo _ then theorems := theorems + 1
+  let action : CollectAxioms.M Unit :=
+    consts.forM fun (n, _) => CollectAxioms.collect n
+  let (_, st) := (action.run env).run {}
+  let badAxioms := st.axioms.filter fun a => !allowed.contains a
+  logInfo m!"every-declaration audit: modules={modules} constants={consts.size} theorems={theorems} union_axioms={st.axioms.size} outside_allowed={badAxioms.size}"
+  unless badAxioms.isEmpty do
+    let mut offenders : Array (Name × Array Name) := #[]
+    for (n, _) in consts do
+      let axs ← collectAxioms n
+      let bad := axs.filter fun a => !allowed.contains a
+      unless bad.isEmpty do
+        offenders := offenders.push (n, bad)
+    let lines := offenders.toList.map fun (n, axs) => s!"  {n}: {axs}"
+    throwError "constants depending on an axiom outside propext, Classical.choice, and Quot.sound:\n{"\n".intercalate lines}"
+
+end RecognitionPhysics.Audit
+
+/-! ## Part 1: every declaration in the library -/
+
+#audit_every_declaration
+
+/-! ## Part 2: headline declarations by name -/
+
+/-! ### Core forcing chain and 8-point Fourier algebra -/
+
+/-! #### Cost: the unique mismatch cost `J` -/
+
+section Cost
+open RecognitionPhysics.Cost.FunctionalEquation
+
+#print axioms composition_logCurvature_forces_jcost
+#print axioms jcost_characterization
+#print axioms Jcost_satisfies_composition_law
+#print axioms jcost_hasLogCurvature_one
+#print axioms hasLogCurvature_full_filter_forces_zero
+#print axioms logCurvature_forces_normalized
+#print axioms dAlembert_continuous_of_log_curvature
+#print axioms dAlembert_classification
+#print axioms dAlembert_contDiff_top
+#print axioms dAlembert_cosh_of_deriv2
+
+end Cost
+
+/-! ## Forcing: the golden ratio -/
+
+section GoldenRatio
+open RecognitionPhysics.Forcing.GoldenRatio
+
+#print axioms phi_equation
+#print axioms closure_forces_golden_equation
+#print axioms level_closure_iff
+#print axioms self_similar_forces_golden_constraint
+#print axioms golden_constraint_unique
+#print axioms phi_unique_self_similar
+#print axioms self_similar_ratio_eq_phi
+#print axioms goldenSelfSimilar
+#print axioms existsUnique_golden_ratio
+#print axioms golden_ratio_forced
+
+end GoldenRatio
+
+/-! ## Forcing: the eight-step Gray cycle -/
+
+section EightTick
+open RecognitionPhysics.Forcing.EightTick
+
+#print axioms min_ticks_cover
+#print axioms eight_tick_min
+#print axioms grayCover_min_ticks
+#print axioms grayCover_eight_tick_min
+#print axioms grayCycle3_bijective
+#print axioms grayCycle3_oneBit_step
+#print axioms grayCycle3
+#print axioms grayCover3
+#print axioms eight_is_minimal_gray_period
+
+end EightTick
+
+/-! ## Forcing: three dimensions from linking -/
+
+section ThreeDimensions
+open RecognitionPhysics.Forcing.ThreeDimensions
+
+#print axioms linking_iff_three
+#print axioms existsUnique_linking_dimension
+#print axioms detects_three
+#print axioms linking_forces_three
+#print axioms not_detects_of_ne_three
+#print axioms not_detects_zero
+#print axioms not_detects_one
+#print axioms unknot_isEmbedding
+#print axioms retract_comp_core
+#print axioms unknotComplementH1_ne_zero
+#print axioms detects_three_of_circleH1
+#print axioms CircleHomology.circle_H1_iso_int
+#print axioms ArcComplement.arcComplementsAcyclic
+#print axioms HighDim.forces_D3_of_arcAcyclic
+
+end ThreeDimensions
+
+/-! ## Spectral: the 8-point Fourier transform -/
+
+section DFT8
+open RecognitionPhysics.Spectral
+
+#print axioms omega8_pow_8
+#print axioms omega8_pow_ne_one
+#print axioms roots_of_unity_sum
+#print axioms dft8_column_orthonormal
+#print axioms dft8_row_orthonormal
+#print axioms dft8_unitary
+#print axioms dft8_shift_eigenvector
+#print axioms dft8_diagonalizes_shift
+#print axioms dft8_mode_neutral
+#print axioms inverse_dft_expansion
+#print axioms dft8_neutral_subspace
+#print axioms shift_eigenvector_unique
+#print axioms neutralSubspace_eq_span
+#print axioms finrank_neutralSubspace
+#print axioms finrank_span_neutral_modes
+
+end DFT8
+
+
+/-! ### Fundamental physics and physical ethics -/
+
+-- Core
+#print axioms RecognitionPhysics.Ethics.Cost.Jcost_unit0
+#print axioms RecognitionPhysics.Ethics.Cost.Jcost_eq_sq
+#print axioms RecognitionPhysics.Ethics.Cost.Jcost_symm
+#print axioms RecognitionPhysics.Ethics.Cost.Jcost_nonneg
+#print axioms RecognitionPhysics.Ethics.Cost.Jcost_pos_of_ne_one
+#print axioms RecognitionPhysics.Ethics.Cost.Jcost_eq_zero_iff
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.cost_nonneg
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.cost_eq_zero_iff_balanced
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.cost_pos_of_not_balanced
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.skewAbs_eq_zero_iff_balanced
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.pairSkew_antisymm
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.pairSkew_eq_zero_of_balanced
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.sqrt_mul_pos
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.Jcost_geom_mean_le
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.Jcost_geom_mean_lt
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.geom_mean_conserves_logflow
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_bonds
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_mult
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_mult_other
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_conserves_logflow
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibrate_pair_equalizes_log_flows
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_cost
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.cost_pair_decomposition
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_cost_le
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_strictly_lowers_cost
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.geom_mean_unique_min_of_product
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_incidentBonds
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_no_third_party_harm
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.equilibratePair_lowers_participant_cost
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.reciprocalPair_pairSkew
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.reciprocalPair_skew_ne_zero
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.lovedPair_pairSkew_zero
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.lovedPair_cost_lt
+#print axioms RecognitionPhysics.Ethics.BondConservation.BondLedger.love_changes_pair_skew
+#print axioms RecognitionPhysics.Ethics.netLogFlow_eq_zero_of_balanced
+#print axioms RecognitionPhysics.Ethics.MoralState.admissible_of_balanced
+#print axioms RecognitionPhysics.Ethics.Harm.applyAction_bonds
+#print axioms RecognitionPhysics.Ethics.Harm.applyAction_mult
+#print axioms RecognitionPhysics.Ethics.Harm.applyAction_incidentBonds
+#print axioms RecognitionPhysics.Ethics.Harm.harm_nonneg
+#print axioms RecognitionPhysics.Ethics.Harm.harm_self_zero_of_internalized
+#print axioms RecognitionPhysics.Ethics.Harm.neutral_action_harm_zero
+#print axioms RecognitionPhysics.Ethics.Harm.conserved_logFlow
+#print axioms RecognitionPhysics.Ethics.Harm.exists_negative_harm_off_balance
+#print axioms RecognitionPhysics.Ethics.Consent.ledgerConsent_iff_harm_nonpos
+#print axioms RecognitionPhysics.Ethics.Consent.ledgerConsent_of_internalized
+#print axioms RecognitionPhysics.Ethics.Consent.ledgerConsent_neutral
+#print axioms RecognitionPhysics.Ethics.Consent.ledgerConsent_iff_harm_zero_of_balanced
+#print axioms RecognitionPhysics.Ethics.Consent.ledgerConsent_depends_on_agent
+#print axioms RecognitionPhysics.Ethics.Consent.nonworsening_without_authorship
+#print axioms RecognitionPhysics.Ethics.Consent.authorship_without_nonworsening
+-- BornRule
+#print axioms RecognitionPhysics.Physics.BornRule.sectorMeasure_nonneg
+#print axioms RecognitionPhysics.Physics.BornRule.sectorMeasure_le_one
+#print axioms RecognitionPhysics.Physics.BornRule.sectorMeasure_singleton
+#print axioms RecognitionPhysics.Physics.BornRule.sectorMeasure_total
+#print axioms RecognitionPhysics.Physics.BornRule.norm_phaseRotate
+#print axioms RecognitionPhysics.Physics.BornRule.sectorMeasure_phase_invariant
+#print axioms RecognitionPhysics.Physics.BornRule.sectorMeasure_disjoint_union
+#print axioms RecognitionPhysics.Physics.BornRule.twoBranchSignal_normalized
+#print axioms RecognitionPhysics.Physics.BornRule.sector_matches_cos_branch
+#print axioms RecognitionPhysics.Physics.BornRule.sector_matches_sin_branch
+#print axioms RecognitionPhysics.Physics.BornRule.born_weight_forced
+#print axioms RecognitionPhysics.Physics.BornRule.modeLocal_born_unique
+#print axioms RecognitionPhysics.Physics.BornRule.contextualMeasure_nonneg
+#print axioms RecognitionPhysics.Physics.BornRule.contextualMeasure_total
+#print axioms RecognitionPhysics.Physics.BornRule.contextualMeasure_phase_invariant
+#print axioms RecognitionPhysics.Physics.BornRule.contextualMeasure_additive
+#print axioms RecognitionPhysics.Physics.BornRule.contextualMeasure_calibrated
+#print axioms RecognitionPhysics.Physics.BornRule.hybridWitness_normalized
+#print axioms RecognitionPhysics.Physics.BornRule.contextualMeasure_hybridWitness_zero
+#print axioms RecognitionPhysics.Physics.BornRule.sectorMeasure_hybridWitness_zero
+#print axioms RecognitionPhysics.Physics.BornRule.contextualMeasure_ne_born
+#print axioms RecognitionPhysics.Physics.BornRule.contextualMeasure_not_modeLocal
+#print axioms RecognitionPhysics.Physics.BornRule.mode_locality_load_bearing
+-- ChargeCurrent
+#print axioms RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent.chargeDensity_eq_divE
+#print axioms RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent.current_conservation
+#print axioms RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent.current_conservation_sum
+#print axioms RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent.em_current_is_conserved
+-- HomogeneousMaxwell
+#print axioms RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell.gauss_magnetic
+#print axioms RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell.faraday_z
+#print axioms RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell.faraday_x
+#print axioms RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell.faraday_y
+#print axioms RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell.homogeneousMaxwellCert
+-- InhomogeneousMaxwell
+#print axioms RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.gauss_electric
+#print axioms RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.ampere_x
+#print axioms RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.ampere_y
+#print axioms RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.ampere_z
+#print axioms RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.trivial_isSourceFree
+#print axioms RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.source_conserved
+#print axioms RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell.inhomogeneousMaxwellCert
+-- MaxwellDEC
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.energy2_nonneg_pointwise
+-- SpacetimeLattice
+#print axioms RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.dir4_count
+#print axioms RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.shift_comm
+#print axioms RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.fieldStrength_eq_curl
+#print axioms RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.fieldStrength_antisymm
+#print axioms RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.fieldStrength_self
+#print axioms RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.trivial_fieldStrength_zero
+#print axioms RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.fieldStrength_gauge_invariant
+#print axioms RecognitionPhysics.Physics.Electromagnetism.SpacetimeLattice.dF_zero
+-- FineStructure
+#print axioms RecognitionPhysics.Physics.FineStructure.alphaInv_from_record_v192
+#print axioms RecognitionPhysics.Physics.FineStructure.alphaInvSigmaV192_values
+#print axioms RecognitionPhysics.Physics.FineStructure.measured_above_both_v192
+-- MassTable
+#print axioms RecognitionPhysics.Physics.MassTable.MassRatiosProved.mass_ratio_from_rung_difference
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.M0_pos
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.general_anchor_ratio
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.same_Z_ratio
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.delta_gap_lep_down_sum
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.up_charm_over_up
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.up_top_over_charm
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.up_top_over_up
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.down_strange_over_down
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.down_bottom_over_strange
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.down_bottom_over_down
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.lep_muon_over_electron
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.lep_tau_over_muon
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.lep_tau_over_electron
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.gen1_up_over_down
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.gen2_charm_over_strange
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.gen3_top_over_bottom
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.cross_sector_ratio_not_universal
+#print axioms RecognitionPhysics.Physics.MassTable.AnchorMassRatioTable.anchorMassRatioTableCert_holds
+#print axioms RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.PDG_ratio_mu_e_bounds
+#print axioms RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.PDG_ratio_tau_mu_bounds
+#print axioms RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.PDG_ratio_tau_e_bounds
+#print axioms RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.PDG_mu_e_exceeds_phi11
+#print axioms RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.mu_e_ratio_residual_lt_4pct
+#print axioms RecognitionPhysics.Physics.MassTable.LeptonPDGRatioAudit.PDG_tau_mu_below_phi6
+#print axioms RecognitionPhysics.Physics.MassTable.BosonVerification.sin2_theta_W_bounds
+#print axioms RecognitionPhysics.Physics.MassTable.BosonVerification.cos2_theta_W_bounds
+#print axioms RecognitionPhysics.Physics.MassTable.BosonVerification.wz_ratio_eq_cos2
+#print axioms RecognitionPhysics.Physics.MassTable.BosonVerification.wz_ratio_bounds
+#print axioms RecognitionPhysics.Physics.MassTable.BosonVerification.wz_ratio_exp_comparison
+#print axioms RecognitionPhysics.Physics.MassTable.BosonVerification.wz_ratio_shortfall
+#print axioms RecognitionPhysics.Physics.MassTable.ElectroweakMasses.z_mass_bounds
+#print axioms RecognitionPhysics.Physics.MassTable.ElectroweakMasses.z_relative_error
+#print axioms RecognitionPhysics.Physics.MassTable.ElectroweakMasses.wz_ratio_eq_cos
+-- Motion
+#print axioms RecognitionPhysics.Physics.Motion.bonds24_length
+#print axioms RecognitionPhysics.Physics.Motion.bonds24_nodup
+#print axioms RecognitionPhysics.Physics.Motion.bonds24_norm
+#print axioms RecognitionPhysics.Physics.Motion.mul_closed
+#print axioms RecognitionPhysics.Physics.Motion.conj_closed
+#print axioms RecognitionPhysics.Physics.Motion.one2_debit
+#print axioms RecognitionPhysics.Physics.Motion.toQ_hm
+#print axioms RecognitionPhysics.Physics.Motion.toQ_cj
+#print axioms RecognitionPhysics.Physics.Motion.toQ_dbl
+#print axioms RecognitionPhysics.Physics.Motion.toQ_one2
+#print axioms RecognitionPhysics.Physics.Motion.toQ_injective
+#print axioms RecognitionPhysics.Physics.Motion.normSq_toQ
+#print axioms RecognitionPhysics.Physics.Motion.bondsQ_length
+#print axioms RecognitionPhysics.Physics.Motion.bondsQ_nodup
+#print axioms RecognitionPhysics.Physics.Motion.mem_bondsQ
+#print axioms RecognitionPhysics.Physics.Motion.one_mem_bondsQ
+#print axioms RecognitionPhysics.Physics.Motion.bondsQ_mul_mem
+#print axioms RecognitionPhysics.Physics.Motion.bondsQ_star_mem
+#print axioms RecognitionPhysics.Physics.Motion.bondsQ_normSq
+#print axioms RecognitionPhysics.Physics.Motion.bondsQ_star_mul
+#print axioms RecognitionPhysics.Physics.Motion.bondsQ_mul_star
+#print axioms RecognitionPhysics.Physics.Motion.perm_of_maps
+#print axioms RecognitionPhysics.Physics.Motion.star_perm
+#print axioms RecognitionPhysics.Physics.Motion.sum_reindex
+#print axioms RecognitionPhysics.Physics.Motion.twosided_perm
+#print axioms RecognitionPhysics.Physics.Motion.cancel_two
+#print axioms RecognitionPhysics.Physics.Motion.sym_D
+#print axioms RecognitionPhysics.Physics.Motion.sym_DM
+#print axioms RecognitionPhysics.Physics.Motion.sym_W
+#print axioms RecognitionPhysics.Physics.Motion.refl_D
+#print axioms RecognitionPhysics.Physics.Motion.refl_DM
+#print axioms RecognitionPhysics.Physics.Motion.refl_W
+#print axioms RecognitionPhysics.Physics.Motion.factor_left
+#print axioms RecognitionPhysics.Physics.Motion.law4_sym
+#print axioms RecognitionPhysics.Physics.Motion.law4_refl
+#print axioms RecognitionPhysics.Physics.Motion.law4_sym_bonds
+#print axioms RecognitionPhysics.Physics.Motion.iQ_mem
+#print axioms RecognitionPhysics.Physics.Motion.jQ_mem
+#print axioms RecognitionPhysics.Physics.Motion.commutes_ij_real
+#print axioms RecognitionPhysics.Physics.Motion.one_conj
+#print axioms RecognitionPhysics.Physics.Motion.hop_unique
+-- Standalone
+#print axioms RecognitionPhysics.Physics.Standalone.hasSum_even_inv_pow_four
+#print axioms RecognitionPhysics.Physics.Standalone.summable_odd_inv_pow_four
+#print axioms RecognitionPhysics.Physics.Standalone.hasSum_odd_inv_pow_four
+#print axioms RecognitionPhysics.Physics.Standalone.hasSum_eta_four
+#print axioms RecognitionPhysics.Physics.Standalone.hasSum_shift_zeta_four
+#print axioms RecognitionPhysics.Physics.Standalone.hasSum_shift_eta_four
+#print axioms RecognitionPhysics.Physics.Standalone.hasSum_boseKernel_expansion
+#print axioms RecognitionPhysics.Physics.Standalone.hasSum_fermiKernel_expansion
+#print axioms RecognitionPhysics.Physics.Standalone.complex_Gamma_four
+#print axioms RecognitionPhysics.Physics.Standalone.mellin_boseKernel_eq
+#print axioms RecognitionPhysics.Physics.Standalone.mellin_fermiKernel_eq
+#print axioms RecognitionPhysics.Physics.Standalone.fermi_bose_ratio
+#print axioms RecognitionPhysics.Physics.Standalone.bosonic_dof_eq
+#print axioms RecognitionPhysics.Physics.Standalone.quark_dof_eq
+#print axioms RecognitionPhysics.Physics.Standalone.charged_lepton_dof_eq
+#print axioms RecognitionPhysics.Physics.Standalone.neutrino_dof_eq
+#print axioms RecognitionPhysics.Physics.Standalone.fermionic_dof_eq
+#print axioms RecognitionPhysics.Physics.Standalone.fermion_boltzmann_forced
+#print axioms RecognitionPhysics.Physics.Standalone.g_star_derived_eq
+#print axioms RecognitionPhysics.Physics.Standalone.g_star_derived_eq_decimal
+#print axioms RecognitionPhysics.Physics.Standalone.phi_pos
+#print axioms RecognitionPhysics.Physics.Standalone.one_lt_phi
+#print axioms RecognitionPhysics.Physics.Standalone.phi_ne_zero
+#print axioms RecognitionPhysics.Physics.Standalone.phi_sq_eq
+#print axioms RecognitionPhysics.Physics.Standalone.phi_lt_onePointSixTwo
+#print axioms RecognitionPhysics.Physics.Standalone.phi_gt_onePointSixOne
+#print axioms RecognitionPhysics.Physics.Standalone.jcost_phi_closed
+#print axioms RecognitionPhysics.Physics.Standalone.phi_pow_four_eq
+#print axioms RecognitionPhysics.Physics.Standalone.predictedPresentAmplitude_closed
+#print axioms RecognitionPhysics.Physics.Standalone.predictedPresentAmplitude_band
+#print axioms RecognitionPhysics.Physics.Standalone.rho_pos
+#print axioms RecognitionPhysics.Physics.Standalone.rho_nonneg
+#print axioms RecognitionPhysics.Physics.Standalone.rho_lt_one
+#print axioms RecognitionPhysics.Physics.Standalone.one_sub_rho
+#print axioms RecognitionPhysics.Physics.Standalone.probMass_pos
+#print axioms RecognitionPhysics.Physics.Standalone.probMass_tsum_one
+#print axioms RecognitionPhysics.Physics.Standalone.meanRung_eq_phi
+#print axioms RecognitionPhysics.Physics.Standalone.probMass_eq_inv_pow
+#print axioms RecognitionPhysics.Physics.Standalone.neglog_probMass
+#print axioms RecognitionPhysics.Physics.Standalone.forcedEntropy_eq
+#print axioms RecognitionPhysics.Physics.Standalone.probMass_summable
+#print axioms RecognitionPhysics.Physics.Standalone.probMass_le_one
+#print axioms RecognitionPhysics.Physics.Standalone.forcedEntropy_summable
+#print axioms RecognitionPhysics.Physics.Standalone.shannon_product_mass_summable
+#print axioms RecognitionPhysics.Physics.Standalone.shannon_product_mass_tsum
+#print axioms RecognitionPhysics.Physics.Standalone.shannon_product_entropy_summable
+#print axioms RecognitionPhysics.Physics.Standalone.shannon_product_entropy_add
+#print axioms RecognitionPhysics.Physics.Standalone.finProbMass_pos
+#print axioms RecognitionPhysics.Physics.Standalone.peel_mass
+#print axioms RecognitionPhysics.Physics.Standalone.finProbMass_le_one_of_norm
+#print axioms RecognitionPhysics.Physics.Standalone.fin_succ_package
+#print axioms RecognitionPhysics.Physics.Standalone.finProbMass_zero
+#print axioms RecognitionPhysics.Physics.Standalone.fin_zero_general_package
+#print axioms RecognitionPhysics.Physics.Standalone.fin_general_package_succ
+#print axioms RecognitionPhysics.Physics.Standalone.fin_general_package_all
+#print axioms RecognitionPhysics.Physics.Standalone.finDepthEntropy_eq_mul
