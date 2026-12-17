@@ -254,6 +254,31 @@ end DFT8
 #print axioms RecognitionPhysics.Physics.BornRule.contextualMeasure_ne_born
 #print axioms RecognitionPhysics.Physics.BornRule.contextualMeasure_not_modeLocal
 #print axioms RecognitionPhysics.Physics.BornRule.mode_locality_load_bearing
+-- BornRuleForcing
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.ledgerRead_of_additive
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.unitInterval_additive_nonneg_identity
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.register_response_forced_square
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.born_rule_from_ledger_primitives
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.two_register_born_from_ledger_primitives
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.register_locality_load_bearing
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.ledger_read_load_bearing
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.normalization_load_bearing
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.null_register_silence_load_bearing
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.nonnegativity_load_bearing
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.two_register_support_load_bearing
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.amplitude_mod_sq_eq_weight
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.kernel_match_pointwise
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.integral_cot_from_theta
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.measurement_bridge_C_eq_2A
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.weight_equals_born_sin
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.weight_equals_born_cos
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.gibbsCosProb_eq
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.gibbsSinProb_eq
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.gibbs_normalization_forces_exponent_two
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.modeLocal_born_unique_from_jcost_gibbs
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.dft8_preserves_norm_sq
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.dft8_preserves_normalized
+#print axioms RecognitionPhysics.Physics.BornRuleForcing.dft8_preserves_sector_total
 -- ChargeCurrent
 #print axioms RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent.chargeDensity_eq_divE
 #print axioms RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent.current_conservation

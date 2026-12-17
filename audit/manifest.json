@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 46 modules depends on",
+    "Two claims are checked. First, every constant declared across all 47 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 46,
-    "constants": 3189,
-    "theorems": 2185,
+    "modules": 47,
+    "constants": 3349,
+    "theorems": 2281,
     "union_axioms": 3
   },
   "modules": [
@@ -52,6 +52,7 @@
     "RecognitionPhysics.Forcing.ThreeDimensions.Uniqueness",
     "RecognitionPhysics.Forcing.ThreeDimensions.Unknot",
     "RecognitionPhysics.Physics.BornRule",
+    "RecognitionPhysics.Physics.BornRuleForcing",
     "RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent",
     "RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell",
     "RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell",
@@ -2921,6 +2922,222 @@
         "propext"
       ],
       "group": "Spectral algebra: 8-point discrete Fourier transform"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.ledgerRead_of_additive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.unitInterval_additive_nonneg_identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.register_response_forced_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.born_rule_from_ledger_primitives",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.two_register_born_from_ledger_primitives",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.register_locality_load_bearing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.ledger_read_load_bearing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.normalization_load_bearing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.null_register_silence_load_bearing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.nonnegativity_load_bearing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.two_register_support_load_bearing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.amplitude_mod_sq_eq_weight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.kernel_match_pointwise",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.integral_cot_from_theta",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.measurement_bridge_C_eq_2A",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.weight_equals_born_sin",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.weight_equals_born_cos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.gibbsCosProb_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.gibbsSinProb_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.gibbs_normalization_forces_exponent_two",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.modeLocal_born_unique_from_jcost_gibbs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.dft8_preserves_norm_sq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.dft8_preserves_normalized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.BornRuleForcing.dft8_preserves_sector_total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
     }
   ]
 }

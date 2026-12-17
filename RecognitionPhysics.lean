@@ -29,6 +29,7 @@ import RecognitionPhysics.Forcing.ThreeDimensions.SingularSubdivision
 import RecognitionPhysics.Forcing.ThreeDimensions.Uniqueness
 import RecognitionPhysics.Forcing.ThreeDimensions.Unknot
 import RecognitionPhysics.Physics.BornRule
+import RecognitionPhysics.Physics.BornRuleForcing
 import RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent
 import RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell
 import RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell
@@ -65,8 +66,10 @@ Machine-verified Lean 4 library covering:
 * `RecognitionPhysics.Physics`: discrete lattice electromagnetism (gauge
   invariance, Maxwell equations, current continuity), smooth-variation vacuum
   Einstein gravity from the Einstein-Hilbert action on `ℝ⁴`, law of motion
-  symmetry and hop uniqueness, the Born rule with its mode-locality
-  counterexample, fine-structure constant numerical audit (v1.9.2), mass-table
+  symmetry and hop uniqueness, the Born rule with calibration-free ledger
+  forcing, complete premise-independence countermodels, symmetric `Jcost`
+  Gibbs bridge, and DFT-8 Parseval preservation, fine-structure constant
+  numerical audit (v1.9.2), mass-table
   ratio algebra, and four standalone physics results (thermal `7/8` ratio,
   Standard Model `g_* = 106.75`, cosmological amplitude band, and geometric
   depth entropy).
@@ -75,5 +78,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-46 modules and every headline theorem.
+47 modules and every headline theorem.
 -/

@@ -45,6 +45,7 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Forcing.ThreeDimensions.Uniqueness,
     `RecognitionPhysics.Forcing.ThreeDimensions.Unknot,
     `RecognitionPhysics.Physics.BornRule,
+    `RecognitionPhysics.Physics.BornRuleForcing,
     `RecognitionPhysics.Physics.Electromagnetism.ChargeCurrent,
     `RecognitionPhysics.Physics.Electromagnetism.HomogeneousMaxwell,
     `RecognitionPhysics.Physics.Electromagnetism.InhomogeneousMaxwell,
