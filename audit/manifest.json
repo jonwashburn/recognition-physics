@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1223 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1229 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1223,
-    "constants": 36045,
-    "theorems": 26323,
+    "modules": 1229,
+    "constants": 36153,
+    "theorems": 26411,
     "union_axioms": 3
   },
   "modules": [
@@ -1243,7 +1243,13 @@
     "RecognitionPhysics.Derivation.Constants.ElectronUnitConventions",
     "RecognitionPhysics.Derivation.Constants.FineStructureJointFit",
     "RecognitionPhysics.Derivation.Constants.MassLadderResiduals",
-    "RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility"
+    "RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility",
+    "RecognitionPhysics.Derivation.Quantum.CommonBlock",
+    "RecognitionPhysics.Derivation.Quantum.SharpDephasing",
+    "RecognitionPhysics.Derivation.Quantum.SharpCriterion",
+    "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions",
+    "RecognitionPhysics.Derivation.Quantum.SharpMinimum",
+    "RecognitionPhysics.Derivation.Quantum.ErasedDecision"
   ],
   "declarations": [
     {
@@ -5827,6 +5833,132 @@
         "propext"
       ],
       "group": "Inverse coupling formulas and their inputs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CommonBlock.common_plane",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CommonBlock.common_projection",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpDephasing.dephase_perfect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpDephasing.dephase_irreversible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCriterion.sharp_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCriterion.dephasing_criterion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCriterion.recovery_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.tests_scalar_joint_commutant",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_decisions_fullRecovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpMinimum.pair_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpMinimum.exact_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ErasedDecision.erased_pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ErasedDecision.loss_witness",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ErasedDecision.pair_loses_decision",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Binary decisions and exact quantum recovery"
     }
   ]
 }

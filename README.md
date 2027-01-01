@@ -8,12 +8,39 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 36,045 constants across 1223 library modules (26,323 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 36,153 constants across 1229 library modules (26,411 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 513 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 527 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**How many binary decisions can certify recovery of a quantum state?**
+[Two suffice for a qubit. Every higher finite dimension needs exactly three.](RecognitionPhysics/Derivation/Quantum/SharpMinimum.lean)
+Each test asks which of two complementary subspaces supplied the input.
+The two possible states are uniform mixtures on the respective subspaces.
+Both subspaces must be nonzero. Perfect preservation means that some
+measurement on the output answers that test with certainty. The count
+refers to decision problems. It imposes no bound on experimental samples.
+
+* [Three concrete tests](RecognitionPhysics/Derivation/Quantum/ThreeSharpDecisions.lean)
+  use two reflections of a cyclic list of basis vectors and one sign
+  change. The reflections generate a shift. Commuting with the sign
+  change removes the off-diagonal entries touching the first vector.
+  The shift repeats that constraint at every vector and makes all
+  diagonal entries equal.
+* [The criterion](RecognitionPhysics/Derivation/Quantum/SharpCriterion.lean)
+  works for any family of these tests. Every trace-preserving Kraus map
+  that passes the tests admits a single recovery for all states and
+  all finite reference systems exactly when the only matrices commuting
+  with every test are scalar multiples of the identity.
+* [Any two tests](RecognitionPhysics/Derivation/Quantum/CommonBlock.lean)
+  have a common invariant subspace of dimension one or two. Above
+  dimension two, [dephasing](RecognitionPhysics/Derivation/Quantum/SharpDephasing.lean)
+  between this subspace and its complement passes both tests but erases
+  a relative sign. [Two orthogonal pure states](RecognitionPhysics/Derivation/Quantum/ErasedDecision.lean)
+  become identical. With equal prior weights, the success probability
+  for distinguishing them drops from one to one half.
 
 **Can gravity, reduced action and the assigned electron mass share a
 calibration?** [The units cancel](RecognitionPhysics/Derivation/Constants/ElectronGravityInvariant.lean)
@@ -170,7 +197,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1223 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1229 modules plus the audit module
 lake exe cache get
 lake build
 

@@ -1221,6 +1221,12 @@ import RecognitionPhysics.Derivation.Constants.ElectronUnitConventions
 import RecognitionPhysics.Derivation.Constants.FineStructureJointFit
 import RecognitionPhysics.Derivation.Constants.MassLadderResiduals
 import RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility
+import RecognitionPhysics.Derivation.Quantum.CommonBlock
+import RecognitionPhysics.Derivation.Quantum.SharpDephasing
+import RecognitionPhysics.Derivation.Quantum.SharpCriterion
+import RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions
+import RecognitionPhysics.Derivation.Quantum.SharpMinimum
+import RecognitionPhysics.Derivation.Quantum.ErasedDecision
 
 /-!
 # Recognition Physics
@@ -1254,5 +1260,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1223 modules and every headline theorem.
+1229 modules and every headline theorem.
 -/

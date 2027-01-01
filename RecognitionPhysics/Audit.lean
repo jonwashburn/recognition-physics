@@ -700,3 +700,19 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Constants.FineStructureJointFit.unit_width_iff
 #print axioms RecognitionPhysics.Derivation.Constants.FineStructureJointFit.sharp_joint_fit
 #print axioms RecognitionPhysics.Derivation.Constants.FineStructureJointFit.least_joint_width
+
+/- Binary decisions and exact quantum recovery -/
+#print axioms RecognitionPhysics.Derivation.Quantum.CommonBlock.common_plane
+#print axioms RecognitionPhysics.Derivation.Quantum.CommonBlock.common_projection
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpDephasing.dephase_perfect
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpDephasing.dephase_irreversible
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpCriterion.sharp_counterexample
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpCriterion.dephasing_criterion
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpCriterion.recovery_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.tests_scalar_joint_commutant
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_decisions_fullRecovery
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpMinimum.pair_counterexample
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpMinimum.exact_minimum
+#print axioms RecognitionPhysics.Derivation.Quantum.ErasedDecision.erased_pair
+#print axioms RecognitionPhysics.Derivation.Quantum.ErasedDecision.loss_witness
+#print axioms RecognitionPhysics.Derivation.Quantum.ErasedDecision.pair_loses_decision

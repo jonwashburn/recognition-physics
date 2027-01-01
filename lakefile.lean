@@ -1237,6 +1237,12 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Constants.FineStructureJointFit,
     `RecognitionPhysics.Derivation.Constants.MassLadderResiduals,
     `RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility,
+    `RecognitionPhysics.Derivation.Quantum.CommonBlock,
+    `RecognitionPhysics.Derivation.Quantum.SharpDephasing,
+    `RecognitionPhysics.Derivation.Quantum.SharpCriterion,
+    `RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions,
+    `RecognitionPhysics.Derivation.Quantum.SharpMinimum,
+    `RecognitionPhysics.Derivation.Quantum.ErasedDecision,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]
