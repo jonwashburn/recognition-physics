@@ -8,12 +8,20 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 7,859 constants across 134 library modules (5,453 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 10,621 constants across 245 library modules (7,298 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 373 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 394 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**Which physical constants follow from a choice of units?** In the [unit convention](RecognitionPhysics/Derivation/Constants.lean) the tick, length step and speed are one. The definitions of the action and gravitational scale give `κ ℏ = 2π / log 2`. The [decimal reference values](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean) enter separately. The [selection criterion](RecognitionPhysics/Derivation/ConstantsOfNature/ParameterTarget.lean) asks whether every admitted world gives the same table of parameters, assuming at least one such world exists. The [exponential](RecognitionPhysics/Derivation/Constants/Alpha.lean) and [additive](RecognitionPhysics/Derivation/Constants/AlphaDerivation.lean) formulas for the inverse coupling are distinct models. The proofs specify their inputs and establish their algebra.
+
+**How much does a local measurement determine?** A [finite balance equation](RecognitionPhysics/Derivation/Constants/AlphaGenesis/FiniteBalanceSolvability.lean) has a unique positive solution for positive weights and a symmetric nonnegative coupling. Two [examples](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaVacuumHistoryProbe.lean) agree on an immediate return rate and differ at four steps.
+
+**What can a cycle tell us?** A [reflected Gray cycle](RecognitionPhysics/Derivation/Patterns/GrayCycleBRGC.lean) visits every binary pattern with one bit changing per step. The [dimension test](RecognitionPhysics/Derivation/Foundation/DimensionForcing.lean) separates the condition of having eight binary configurations from the topological test of linking. The shift on eight coordinates has a full [eigenbasis over the complex numbers](RecognitionPhysics/Derivation/Foundation/ComplexStructureForcing.lean) and no such basis over the reals.
+
+**When does a positive partial transpose guarantee separability?** For two factors of dimensions `d, e ≥ 2`, the [equivalence](RecognitionPhysics/Derivation/Quantum/ChainInterop/PositiveMaps/FiniteSeparable.lean) holds exactly when `d e ≤ 6`. The same threshold determines whether [every positive map is decomposable](RecognitionPhysics/Derivation/Quantum/ChainInterop/PositiveMaps/PositiveMapBoundary.lean). The [definitions](RecognitionPhysics/Derivation/Quantum/ChainInterop/PositiveMaps/Basic.lean) specify the cones and the matrix conventions. These results concern finite matrix algebras.
 
 **Why this scale and this cost?** [Golden scaling](RecognitionPhysics/Foundation/GoldenScaling.lean) starts from an additive reading, preservation of positive comparisons and an initial costly join. It derives the common ratio and the additive relation that fix it. [Native reporting](RecognitionPhysics/Foundation/NativeReporting.lean) starts with a function whose values agree with the specified apparatus on ratios of positive integers. With continuity on the positive axis and the unit calibration, the function must equal `Jcost`. The final theorem explains why the continuity premise matters. Changing the value at one positive irrational leaves all the literal reports intact.
 
@@ -68,7 +76,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 134 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 245 modules plus the audit module
 lake exe cache get
 lake build
 

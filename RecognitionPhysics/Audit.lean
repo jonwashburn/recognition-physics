@@ -522,3 +522,30 @@ end DFT8
 #print axioms RecognitionPhysics.Quantum.PureTwoQubit.EntropyConcurrence.pure_two_qubit_entropy_positive_unconditional
 #print axioms RecognitionPhysics.ConstantsOfNature.NeutrinoReadout.endpoint_and_gaps_injective
 #print axioms RecognitionPhysics.Masses.JointPositiveTransferGroup.spectral_pairing_conserved
+
+/- Constants and normalized units -/
+#print axioms RecognitionPhysics.Derivation.Cost.Jmetric_triangle_FALSE
+#print axioms RecognitionPhysics.Derivation.Cost.Jcost_small_strain_coefficient_iff
+#print axioms RecognitionPhysics.Derivation.Constants.phi_irrational
+#print axioms RecognitionPhysics.Derivation.Constants.hbar_eq_phi_inv_fifth
+#print axioms RecognitionPhysics.Derivation.Constants.kappa_einstein_mul_hbar
+#print axioms RecognitionPhysics.Derivation.Constants.w8_pos
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaGenesis.FiniteBalanceSolvability.exists_unique_positiveBalance
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaGenesis.FiniteBalanceKernel.stationary
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaVacuumHistoryProbe.same_immediate_return_different_four_history
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.full_selection_iff_pairwise
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.distinct_readouts_refute_selection
+
+/- Cycles, dimensions and Fourier modes -/
+#print axioms RecognitionPhysics.Derivation.Patterns.GrayCycleBRGC.brgcPath_injective
+#print axioms RecognitionPhysics.Derivation.Patterns.GrayCycleBRGC.brgc_oneBit_step
+#print axioms RecognitionPhysics.Derivation.Foundation.T7CycleRealization.grayCycle3ClosedWalk_hamiltonian
+#print axioms RecognitionPhysics.Derivation.Foundation.DimensionForcing.linking_requires_D3
+#print axioms RecognitionPhysics.Derivation.Foundation.DimensionForcing.eight_tick_forces_D3
+#print axioms RecognitionPhysics.Derivation.Foundation.ComplexStructureForcing.spectral_completeness_boundary
+
+/- Finite quantum cones and history spaces -/
+#print axioms RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ppt_boundary
+#print axioms RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.positive_map_boundary
+#print axioms RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.exists_positive_indecomposable_of_product_gt_six
+#print axioms RecognitionPhysics.Derivation.Quantum.HistoryInductiveLimit.carrier_separable

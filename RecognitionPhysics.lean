@@ -132,6 +132,117 @@ import RecognitionPhysics.Physics.MassTable
 import RecognitionPhysics.Physics.Motion
 import RecognitionPhysics.Physics.Standalone
 import RecognitionPhysics.Spectral.DFT8
+import RecognitionPhysics.Derivation.Constants
+import RecognitionPhysics.Derivation.Constants.Alpha
+import RecognitionPhysics.Derivation.Constants.AlphaDerivation
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaReportedExitRateComparisonProbe
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaVacuumHistoryProbe
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeCommutantCertificate
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeCommutantRows
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeFiniteFieldDerivative
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeFiniteFieldLift
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeFiniteFieldNorm
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeWeylAlgebra
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeWeylDerivative
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.FiniteBalanceKernel
+import RecognitionPhysics.Derivation.Constants.AlphaGenesis.FiniteBalanceSolvability
+import RecognitionPhysics.Derivation.Constants.Codata
+import RecognitionPhysics.Derivation.Constants.ExternalAnchors
+import RecognitionPhysics.Derivation.Constants.GapWeight
+import RecognitionPhysics.Derivation.ConstantsOfNature.NativePaidBlankOrbitWeak
+import RecognitionPhysics.Derivation.ConstantsOfNature.NativeSlicedSourceGraph
+import RecognitionPhysics.Derivation.ConstantsOfNature.ParameterTarget
+import RecognitionPhysics.Derivation.Cost
+import RecognitionPhysics.Derivation.Foundation.CliffordBridge
+import RecognitionPhysics.Derivation.Foundation.ComplexStructureForcing
+import RecognitionPhysics.Derivation.Foundation.DimensionForcing
+import RecognitionPhysics.Derivation.Foundation.DiscretenessForcing
+import RecognitionPhysics.Derivation.Foundation.EightTick
+import RecognitionPhysics.Derivation.Foundation.LawOfExistence
+import RecognitionPhysics.Derivation.Foundation.LedgerForcing
+import RecognitionPhysics.Derivation.Foundation.PhiForcing
+import RecognitionPhysics.Derivation.Foundation.PhiForcingDerived
+import RecognitionPhysics.Derivation.Foundation.T7CycleRealization
+import RecognitionPhysics.Derivation.Patterns
+import RecognitionPhysics.Derivation.Patterns.GrayCycle
+import RecognitionPhysics.Derivation.Patterns.GrayCycleBRGC
+import RecognitionPhysics.Derivation.Quantum.Adding.ComplexValues
+import RecognitionPhysics.Derivation.Quantum.Adding.Forced
+import RecognitionPhysics.Derivation.Quantum.Adding.Value
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.Basic
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.BlockKernel
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.BoundaryReduction
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ChoiBlockPositive
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ChoiDecomposable
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ChoiPositive
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ChoiRepresentation
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ConjugateGram
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.CoordinateSupport
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.DecomposableCompact
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.DecomposableSeparation
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.DensityCompact
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.DensityNormalization
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.DimensionTransport
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ExponentialIntervalCommute
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.FiniteConvexHull
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.FiniteSeparable
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.FourVectorGram
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.HorodeckiMatrix
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.HorodeckiTwoFour
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.IndependentKernelCase
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.KernelRange
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.LocalCongruence
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.LowDimensionalReduction
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.Maps
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.MixedPolynomialZero
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.NormalBlock
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.NormalizedCaseReduction
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.NormalizedTwoCarrier
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PPTCompleteMaps
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PPTPeeling
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PhaseDependence
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PlaneZero
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PositiveCornerNormalization
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PositiveMapBoundary
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PositiveTrace
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankOneMoments
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankOneNormalExtension
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankOnePositive
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankOneSchurRange
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankOneSubtraction
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankReduction
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankTwoSchurShift
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RetainedWalshFactor
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SchurKernelBoundary
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SchurKernelGenerators
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SchurPositivity
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SchurRange
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SeparableCompact
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SeparableConvex
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SeparableProductDensity
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SeparableSeparation
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SingularCompletion
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SmallCarrierPhase
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SmallCarrierRange
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SmallKernelCase
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SpectralSupport
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SupportCompression
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SupportProjection
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ThreeGeneratorKernelCase
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ThreeVectorDeterminant
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.Tiles
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.TilesVectors
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.TraceDuality
+import RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.UnitPhase
+import RecognitionPhysics.Derivation.Quantum.HilbertSpace
+import RecognitionPhysics.Derivation.Quantum.HilbertTowerExtension
+import RecognitionPhysics.Derivation.Quantum.HistoryApproximation
+import RecognitionPhysics.Derivation.Quantum.HistoryCompatibleOperators
+import RecognitionPhysics.Derivation.Quantum.HistoryEventAlgebra
+import RecognitionPhysics.Derivation.Quantum.HistoryFiniteObservables
+import RecognitionPhysics.Derivation.Quantum.HistoryInductiveLimit
+import RecognitionPhysics.Derivation.Quantum.HistorySeparable
+import RecognitionPhysics.Derivation.Quantum.HistoryTail
 
 /-!
 # Recognition Physics
@@ -156,7 +267,7 @@ Machine-verified Lean 4 library covering:
   symmetry and hop uniqueness, the Born rule with calibration-free ledger
   forcing, complete premise-independence countermodels, symmetric `Jcost`
   Gibbs bridge, and DFT-8 Parseval preservation, fine-structure constant
-  numerical audit (v1.9.2), mass-table
+  numerical audit with supplied inputs, mass-table
   ratio algebra, and four standalone physics results (thermal `7/8` ratio,
   Standard Model `g_* = 106.75`, cosmological amplitude band, and geometric
   depth entropy).
@@ -165,5 +276,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-134 modules and every headline theorem.
+245 modules and every headline theorem.
 -/

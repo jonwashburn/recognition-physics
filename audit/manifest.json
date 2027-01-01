@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 134 modules depends on",
+    "Two claims are checked. First, every constant declared across all 245 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 134,
-    "constants": 7859,
-    "theorems": 5453,
+    "modules": 245,
+    "constants": 10621,
+    "theorems": 7298,
     "union_axioms": 3
   },
   "modules": [
@@ -154,7 +154,118 @@
     "RecognitionPhysics.Unification.NativeExteriorChargeSelection",
     "RecognitionPhysics.Unification.NativeExteriorGaugeAction",
     "RecognitionPhysics.Unification.NativeGaugeCocycleRigidity",
-    "RecognitionPhysics.Unification.NativeSharedClockCoupling"
+    "RecognitionPhysics.Unification.NativeSharedClockCoupling",
+    "RecognitionPhysics.Derivation.Constants",
+    "RecognitionPhysics.Derivation.Constants.Alpha",
+    "RecognitionPhysics.Derivation.Constants.AlphaDerivation",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaReportedExitRateComparisonProbe",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaVacuumHistoryProbe",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeCommutantCertificate",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeCommutantRows",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeFiniteFieldDerivative",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeFiniteFieldLift",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeFiniteFieldNorm",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeWeylAlgebra",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeWeylDerivative",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.FiniteBalanceKernel",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.FiniteBalanceSolvability",
+    "RecognitionPhysics.Derivation.Constants.Codata",
+    "RecognitionPhysics.Derivation.Constants.ExternalAnchors",
+    "RecognitionPhysics.Derivation.Constants.GapWeight",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativePaidBlankOrbitWeak",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeSlicedSourceGraph",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterTarget",
+    "RecognitionPhysics.Derivation.Cost",
+    "RecognitionPhysics.Derivation.Foundation.CliffordBridge",
+    "RecognitionPhysics.Derivation.Foundation.ComplexStructureForcing",
+    "RecognitionPhysics.Derivation.Foundation.DimensionForcing",
+    "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing",
+    "RecognitionPhysics.Derivation.Foundation.EightTick",
+    "RecognitionPhysics.Derivation.Foundation.LawOfExistence",
+    "RecognitionPhysics.Derivation.Foundation.LedgerForcing",
+    "RecognitionPhysics.Derivation.Foundation.PhiForcing",
+    "RecognitionPhysics.Derivation.Foundation.PhiForcingDerived",
+    "RecognitionPhysics.Derivation.Foundation.T7CycleRealization",
+    "RecognitionPhysics.Derivation.Patterns",
+    "RecognitionPhysics.Derivation.Patterns.GrayCycle",
+    "RecognitionPhysics.Derivation.Patterns.GrayCycleBRGC",
+    "RecognitionPhysics.Derivation.Quantum.Adding.ComplexValues",
+    "RecognitionPhysics.Derivation.Quantum.Adding.Forced",
+    "RecognitionPhysics.Derivation.Quantum.Adding.Value",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.Basic",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.BlockKernel",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.BoundaryReduction",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ChoiBlockPositive",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ChoiDecomposable",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ChoiPositive",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ChoiRepresentation",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ConjugateGram",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.CoordinateSupport",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.DecomposableCompact",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.DecomposableSeparation",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.DensityCompact",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.DensityNormalization",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.DimensionTransport",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ExponentialIntervalCommute",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.FiniteConvexHull",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.FiniteSeparable",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.FourVectorGram",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.HorodeckiMatrix",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.HorodeckiTwoFour",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.IndependentKernelCase",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.KernelRange",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.LocalCongruence",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.LowDimensionalReduction",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.Maps",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.MixedPolynomialZero",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.NormalBlock",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.NormalizedCaseReduction",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.NormalizedTwoCarrier",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PPTCompleteMaps",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PPTPeeling",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PhaseDependence",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PlaneZero",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PositiveCornerNormalization",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PositiveMapBoundary",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.PositiveTrace",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankOneMoments",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankOneNormalExtension",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankOnePositive",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankOneSchurRange",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankOneSubtraction",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankReduction",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RankTwoSchurShift",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.RetainedWalshFactor",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SchurKernelBoundary",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SchurKernelGenerators",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SchurPositivity",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SchurRange",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SeparableCompact",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SeparableConvex",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SeparableProductDensity",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SeparableSeparation",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SingularCompletion",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SmallCarrierPhase",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SmallCarrierRange",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SmallKernelCase",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SpectralSupport",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SupportCompression",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.SupportProjection",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ThreeGeneratorKernelCase",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ThreeVectorDeterminant",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.Tiles",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.TilesVectors",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.TraceDuality",
+    "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.UnitPhase",
+    "RecognitionPhysics.Derivation.Quantum.HilbertSpace",
+    "RecognitionPhysics.Derivation.Quantum.HilbertTowerExtension",
+    "RecognitionPhysics.Derivation.Quantum.HistoryApproximation",
+    "RecognitionPhysics.Derivation.Quantum.HistoryCompatibleOperators",
+    "RecognitionPhysics.Derivation.Quantum.HistoryEventAlgebra",
+    "RecognitionPhysics.Derivation.Quantum.HistoryFiniteObservables",
+    "RecognitionPhysics.Derivation.Quantum.HistoryInductiveLimit",
+    "RecognitionPhysics.Derivation.Quantum.HistorySeparable",
+    "RecognitionPhysics.Derivation.Quantum.HistoryTail"
   ],
   "declarations": [
     {
@@ -3482,6 +3593,194 @@
         "propext"
       ],
       "group": "Boundary data and quantum structure"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cost.Jmetric_triangle_FALSE",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cost.Jcost_small_strain_coefficient_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.phi_irrational",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.hbar_eq_phi_inv_fifth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.kappa_einstein_mul_hbar",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.w8_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.FiniteBalanceSolvability.exists_unique_positiveBalance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.FiniteBalanceKernel.stationary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaVacuumHistoryProbe.same_immediate_return_different_four_history",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.full_selection_iff_pairwise",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.distinct_readouts_refute_selection",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Constants and normalized units"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Patterns.GrayCycleBRGC.brgcPath_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cycles, dimensions and Fourier modes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Patterns.GrayCycleBRGC.brgc_oneBit_step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cycles, dimensions and Fourier modes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.T7CycleRealization.grayCycle3ClosedWalk_hamiltonian",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cycles, dimensions and Fourier modes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DimensionForcing.linking_requires_D3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cycles, dimensions and Fourier modes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DimensionForcing.eight_tick_forces_D3",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cycles, dimensions and Fourier modes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ComplexStructureForcing.spectral_completeness_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cycles, dimensions and Fourier modes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.ppt_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Finite quantum cones and history spaces"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.positive_map_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Finite quantum cones and history spaces"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.exists_positive_indecomposable_of_product_gt_six",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Finite quantum cones and history spaces"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.HistoryInductiveLimit.carrier_separable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Finite quantum cones and history spaces"
     }
   ]
 }
