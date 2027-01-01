@@ -1267,6 +1267,13 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Exchange.WordPermutations,
     `RecognitionPhysics.Derivation.Exchange.FiniteObservation,
     `RecognitionPhysics.Derivation.Exchange.OrthogonalObservation,
+    `RecognitionPhysics.Derivation.Holography.CellCoordinates,
+    `RecognitionPhysics.Derivation.Holography.ChainRecords,
+    `RecognitionPhysics.Derivation.Holography.ChainSeams,
+    `RecognitionPhysics.Derivation.Holography.IndependentReadings,
+    `RecognitionPhysics.Derivation.Holography.PairCoordinates,
+    `RecognitionPhysics.Derivation.Holography.PairRecords,
+    `RecognitionPhysics.Derivation.Holography.PairSeams,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]

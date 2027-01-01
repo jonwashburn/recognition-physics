@@ -795,3 +795,27 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Exchange.FiniteObservation.separates_iff
 #print axioms RecognitionPhysics.Derivation.Exchange.FiniteObservation.all_reversible_iff
 #print axioms RecognitionPhysics.Derivation.Exchange.OrthogonalObservation.orthogonal_iff
+
+/- How many cell boundaries can occur? -/
+#print axioms RecognitionPhysics.Derivation.Holography.CellCoordinates.coordinates
+#print axioms RecognitionPhysics.Derivation.Holography.ChainRecords.image_iff
+#print axioms RecognitionPhysics.Derivation.Holography.ChainRecords.every_layer_readable
+#print axioms RecognitionPhysics.Derivation.Holography.ChainRecords.image_card
+#print axioms RecognitionPhysics.Derivation.Holography.ChainRecords.fiber_card
+#print axioms RecognitionPhysics.Derivation.Holography.IndependentReadings.independent_eq
+#print axioms RecognitionPhysics.Derivation.Holography.ChainSeams.every_profile
+#print axioms RecognitionPhysics.Derivation.Holography.ChainSeams.records_per_profile
+#print axioms RecognitionPhysics.Derivation.Holography.ChainSeams.chains_per_profile
+
+/- Two cells with one shared face -/
+#print axioms RecognitionPhysics.Derivation.Holography.PairCoordinates.asList_external
+#print axioms RecognitionPhysics.Derivation.Holography.PairCoordinates.seam_exact
+#print axioms RecognitionPhysics.Derivation.Holography.PairRecords.image_exact
+#print axioms RecognitionPhysics.Derivation.Holography.PairRecords.record_count
+#print axioms RecognitionPhysics.Derivation.Holography.PairRecords.fiber_count
+#print axioms RecognitionPhysics.Derivation.Holography.PairRecords.empty_fiber
+#print axioms RecognitionPhysics.Derivation.Holography.IndependentReadings.sevenReadings_eq
+#print axioms RecognitionPhysics.Derivation.Holography.IndependentReadings.pairBits_eq
+#print axioms RecognitionPhysics.Derivation.Holography.PairSeams.seam_equations
+#print axioms RecognitionPhysics.Derivation.Holography.PairSeams.records_per_seam
+#print axioms RecognitionPhysics.Derivation.Holography.PairSeams.states_per_seam

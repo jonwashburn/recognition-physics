@@ -1251,6 +1251,13 @@ import RecognitionPhysics.Derivation.Exchange.SharedCoordinate
 import RecognitionPhysics.Derivation.Exchange.WordPermutations
 import RecognitionPhysics.Derivation.Exchange.FiniteObservation
 import RecognitionPhysics.Derivation.Exchange.OrthogonalObservation
+import RecognitionPhysics.Derivation.Holography.CellCoordinates
+import RecognitionPhysics.Derivation.Holography.ChainRecords
+import RecognitionPhysics.Derivation.Holography.ChainSeams
+import RecognitionPhysics.Derivation.Holography.IndependentReadings
+import RecognitionPhysics.Derivation.Holography.PairCoordinates
+import RecognitionPhysics.Derivation.Holography.PairRecords
+import RecognitionPhysics.Derivation.Holography.PairSeams
 
 /-!
 # Recognition Physics
@@ -1284,5 +1291,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1253 modules and every headline theorem.
+1260 modules and every headline theorem.
 -/

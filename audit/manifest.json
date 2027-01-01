@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1253 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1260 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1253,
-    "constants": 36609,
-    "theorems": 26778,
+    "modules": 1260,
+    "constants": 36815,
+    "theorems": 26914,
     "union_axioms": 3
   },
   "modules": [
@@ -1273,7 +1273,14 @@
     "RecognitionPhysics.Derivation.Exchange.SharedCoordinate",
     "RecognitionPhysics.Derivation.Exchange.WordPermutations",
     "RecognitionPhysics.Derivation.Exchange.FiniteObservation",
-    "RecognitionPhysics.Derivation.Exchange.OrthogonalObservation"
+    "RecognitionPhysics.Derivation.Exchange.OrthogonalObservation",
+    "RecognitionPhysics.Derivation.Holography.CellCoordinates",
+    "RecognitionPhysics.Derivation.Holography.ChainRecords",
+    "RecognitionPhysics.Derivation.Holography.ChainSeams",
+    "RecognitionPhysics.Derivation.Holography.IndependentReadings",
+    "RecognitionPhysics.Derivation.Holography.PairCoordinates",
+    "RecognitionPhysics.Derivation.Holography.PairRecords",
+    "RecognitionPhysics.Derivation.Holography.PairSeams"
   ],
   "declarations": [
     {
@@ -6527,6 +6534,186 @@
         "propext"
       ],
       "group": "Finite experiments that distinguish histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.CellCoordinates.coordinates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many cell boundaries can occur?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.ChainRecords.image_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many cell boundaries can occur?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.ChainRecords.every_layer_readable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many cell boundaries can occur?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.ChainRecords.image_card",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many cell boundaries can occur?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.ChainRecords.fiber_card",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many cell boundaries can occur?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.IndependentReadings.independent_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many cell boundaries can occur?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.ChainSeams.every_profile",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many cell boundaries can occur?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.ChainSeams.records_per_profile",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many cell boundaries can occur?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.ChainSeams.chains_per_profile",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many cell boundaries can occur?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.PairCoordinates.asList_external",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.PairCoordinates.seam_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.PairRecords.image_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.PairRecords.record_count",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.PairRecords.fiber_count",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.PairRecords.empty_fiber",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.IndependentReadings.sevenReadings_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.IndependentReadings.pairBits_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.PairSeams.seam_equations",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.PairSeams.records_per_seam",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Holography.PairSeams.states_per_seam",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two cells with one shared face"
     }
   ]
 }

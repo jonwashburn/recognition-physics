@@ -8,12 +8,53 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 36,609 constants across 1253 library modules (26,778 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 36,815 constants across 1260 library modules (26,914 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 588 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 608 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**How much can an outside observer recover?** In the
+[two-cell model](RecognitionPhysics/Holography/CellGluedPair.lean), each
+vertex carries a bit. A face reports true when an even number of its four
+bits are true. The ten outside readings determine the reading of the shared
+face. They leave exactly 32 possible assignments to the twelve vertices.
+
+Write the readings in [their defined order](RecognitionPhysics/Derivation/Holography/PairCoordinates.lean)
+as `[a,b,u,v,w,z,r,s,t,q]`. The end faces are `a,b`. The list occurs
+[if and only if](RecognitionPhysics/Derivation/Holography/PairRecords.lean)
+the following three equations hold, where ⊕ means exclusive or.
+
+```text
+u ⊕ v     = w ⊕ z
+r ⊕ s     = t ⊕ q
+a ⊕ u ⊕ v = b ⊕ r ⊕ s
+```
+
+The last equation gives the [shared face](RecognitionPhysics/Derivation/Holography/PairSeams.lean)
+from either end. Pick `a,u,v,w,r,s,t` freely. The equations then fix
+`z,q,b`. Exactly 128 lists occur, 64 for each value of the shared face.
+The [five further bits](RecognitionPhysics/Derivation/Holography/IndependentReadings.lean)
+needed to recover the entire configuration can be taken as
+`V₀ ⊕ V₂, V₀ ⊕ V₁, V₀, V₄, V₈`, with vertices numbered from zero.
+
+For an open chain of *n* ≥ 1 cells the left end and the first three side
+readings of each cell can still be chosen freely. Starting at the left,
+combine the current face with the first two side readings by exclusive or.
+This gives the next face, including every interior face along the chain.
+
+| Quantity | Exact count |
+| --- | ---: |
+| [Possible outside lists](RecognitionPhysics/Derivation/Holography/ChainRecords.lean) | 2^(3n+1) |
+| [Vertex assignments for one valid list](RecognitionPhysics/Derivation/Holography/CellCoordinates.lean) | 2^(n+3) |
+| Outside lists for any fixed sequence of interior face readings | 2^(2n+2) |
+| Vertex assignments for that sequence | 2^(3n+5) |
+
+[The last two counts](RecognitionPhysics/Derivation/Holography/ChainSeams.lean)
+use the number of interior faces, *n* − 1, as their Lean parameter.
+The counts follow from explicit bijections for this parity rule and chain
+geometry. They require no probability distribution.
 
 **Can every participant be right about the order of events?** Alice
 remembers CA before AB, Bob remembers AB before BC, and Carol remembers
@@ -302,7 +343,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1253 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1260 modules plus the audit module
 lake exe cache get
 lake build
 
