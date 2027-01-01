@@ -657,3 +657,20 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Foundation.WilsonGaussianLinearIndependence.gaussian_linear_images_independent
 #print axioms RecognitionPhysics.Derivation.Foundation.WilsonPrecisionLocalityObstruction.surrogate_distance_ge_one_sixteenth
 #print axioms RecognitionPhysics.Derivation.Foundation.WilsonCommonPathSupremum.no_volume_independent_bound
+
+/- Time, energy and standards -/
+#print axioms RecognitionPhysics.Derivation.Constants.DimensionLattice.integer_powers_iff
+#print axioms RecognitionPhysics.Derivation.Constants.DimensionLattice.minimal_positive_power
+#print axioms RecognitionPhysics.Derivation.Constants.CalibrationIdentification.energy_table_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CalibrationInvariants.ratio_invariant_iff
+#print axioms RecognitionPhysics.Derivation.Constants.ScaleReconstruction.unique_scales
+#print axioms RecognitionPhysics.Derivation.Constants.ScaleReconstruction.canonical_tick_excludes_unscaled_match
+#print axioms RecognitionPhysics.Derivation.Constants.NormalizationCalibration.canonical_tick_iff
+#print axioms RecognitionPhysics.Derivation.Constants.AnchorIndependence.pair_injective_iff
+#print axioms RecognitionPhysics.Derivation.Constants.AnchorIndependence.unique_positive_readings
+#print axioms RecognitionPhysics.Derivation.Constants.AnchorUncertainty.sharp_bound
+#print axioms RecognitionPhysics.Derivation.Constants.AnchorUncertainty.sharp_time_bound
+#print axioms RecognitionPhysics.Derivation.Constants.DisplayAgreement.no_absolute_bound
+#print axioms RecognitionPhysics.Derivation.Constants.DisplayAgreement.anchored_bound
+#print axioms RecognitionPhysics.Derivation.Constants.UnitQuotient.unique_speed_function
+#print axioms RecognitionPhysics.Derivation.Constants.ThermalCalibration.thermal_match_iff

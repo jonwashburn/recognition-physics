@@ -1217,6 +1217,16 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeMoments,
     `RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeThetaEnvelope,
     `RecognitionPhysics.Derivation.Foundation.WilsonYorTaylorRemainder,
+    `RecognitionPhysics.Derivation.Constants.AnchorIndependence,
+    `RecognitionPhysics.Derivation.Constants.AnchorUncertainty,
+    `RecognitionPhysics.Derivation.Constants.CalibrationIdentification,
+    `RecognitionPhysics.Derivation.Constants.CalibrationInvariants,
+    `RecognitionPhysics.Derivation.Constants.DimensionLattice,
+    `RecognitionPhysics.Derivation.Constants.DisplayAgreement,
+    `RecognitionPhysics.Derivation.Constants.NormalizationCalibration,
+    `RecognitionPhysics.Derivation.Constants.ScaleReconstruction,
+    `RecognitionPhysics.Derivation.Constants.ThermalCalibration,
+    `RecognitionPhysics.Derivation.Constants.UnitQuotient,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]

@@ -1201,6 +1201,16 @@ import RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeEnvelope
 import RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeMoments
 import RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeThetaEnvelope
 import RecognitionPhysics.Derivation.Foundation.WilsonYorTaylorRemainder
+import RecognitionPhysics.Derivation.Constants.AnchorIndependence
+import RecognitionPhysics.Derivation.Constants.AnchorUncertainty
+import RecognitionPhysics.Derivation.Constants.CalibrationIdentification
+import RecognitionPhysics.Derivation.Constants.CalibrationInvariants
+import RecognitionPhysics.Derivation.Constants.DimensionLattice
+import RecognitionPhysics.Derivation.Constants.DisplayAgreement
+import RecognitionPhysics.Derivation.Constants.NormalizationCalibration
+import RecognitionPhysics.Derivation.Constants.ScaleReconstruction
+import RecognitionPhysics.Derivation.Constants.ThermalCalibration
+import RecognitionPhysics.Derivation.Constants.UnitQuotient
 
 /-!
 # Recognition Physics
@@ -1234,5 +1244,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1203 modules and every headline theorem.
+1213 modules and every headline theorem.
 -/

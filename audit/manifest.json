@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1203 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1213 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1203,
-    "constants": 35667,
-    "theorems": 25983,
+    "modules": 1213,
+    "constants": 35868,
+    "theorems": 26163,
     "union_axioms": 3
   },
   "modules": [
@@ -1223,7 +1223,17 @@
     "RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeEnvelope",
     "RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeMoments",
     "RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeThetaEnvelope",
-    "RecognitionPhysics.Derivation.Foundation.WilsonYorTaylorRemainder"
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorTaylorRemainder",
+    "RecognitionPhysics.Derivation.Constants.AnchorIndependence",
+    "RecognitionPhysics.Derivation.Constants.AnchorUncertainty",
+    "RecognitionPhysics.Derivation.Constants.CalibrationIdentification",
+    "RecognitionPhysics.Derivation.Constants.CalibrationInvariants",
+    "RecognitionPhysics.Derivation.Constants.DimensionLattice",
+    "RecognitionPhysics.Derivation.Constants.DisplayAgreement",
+    "RecognitionPhysics.Derivation.Constants.NormalizationCalibration",
+    "RecognitionPhysics.Derivation.Constants.ScaleReconstruction",
+    "RecognitionPhysics.Derivation.Constants.ThermalCalibration",
+    "RecognitionPhysics.Derivation.Constants.UnitQuotient"
   ],
   "declarations": [
     {
@@ -5474,6 +5484,141 @@
         "propext"
       ],
       "group": "Transforms, covariance and uniformity"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.DimensionLattice.integer_powers_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.DimensionLattice.minimal_positive_power",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CalibrationIdentification.energy_table_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CalibrationInvariants.ratio_invariant_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ScaleReconstruction.unique_scales",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ScaleReconstruction.canonical_tick_excludes_unscaled_match",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NormalizationCalibration.canonical_tick_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorIndependence.pair_injective_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorIndependence.unique_positive_readings",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorUncertainty.sharp_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorUncertainty.sharp_time_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.DisplayAgreement.no_absolute_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.DisplayAgreement.anchored_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.UnitQuotient.unique_speed_function",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ThermalCalibration.thermal_match_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Time, energy and standards"
     }
   ]
 }

@@ -8,12 +8,37 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 35,667 constants across 1203 library modules (25,983 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 35,868 constants across 1213 library modules (26,163 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 476 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 491 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**What can two readings determine?** With the speed of light fixed, two
+unit readings determine the time and energy scales exactly when the
+[two dimension rows are independent](RecognitionPhysics/Derivation/Constants/AnchorIndependence.lean).
+Time and length alone fail this test. Action and gravitation pass it. If
+their absolute changes on a logarithmic scale are at most ε and η, the
+[largest possible change in log time](RecognitionPhysics/Derivation/Constants/AnchorUncertainty.lean)
+is (ε + η)/2. The proof gives a pair of readings that attains the bound.
+The values used for calibration are inputs.
+
+[Agreement between displays](RecognitionPhysics/Derivation/Constants/DisplayAgreement.lean)
+has a different consequence. Two readings can agree to any positive
+tolerance while both miss the target by arbitrarily much. An independent
+absolute bound on either reading controls the error in the other.
+
+**Which dimensions can these units express?** Integer powers of speed,
+action and the gravitational constant give exactly the dimensions for
+which the sum of the length, time and mass exponents is even. The
+[parity calculation](RecognitionPhysics/Derivation/Constants/DimensionLattice.lean)
+also explains when a square root supplies the missing dimension.
+Matching three given positive values determines
+[one positive set of scales](RecognitionPhysics/Derivation/Constants/ScaleReconstruction.lean).
+Its time scale is strictly longer than the separately defined canonical tick.
+The [normalization calculation](RecognitionPhysics/Derivation/Constants/NormalizationCalibration.lean)
+makes the extra factor of π explicit.
 
 **Does the exponential formula reproduce the two supplied inverse couplings?** It misses both. Set φ = (1 + √5)/2, w = (348 + 210√2 − (204 + 130√2)φ)/7 and A = 44π exp(−w log(φ)/(44π)). The [interval proof](RecognitionPhysics/Derivation/Constants/AlphaModelBounds.lean) gives **137.0367 < A < 137.0368**. Each reference decimal, [137.035999206](RecognitionPhysics/Derivation/Constants/AlphaHigherOrder.lean) and [137.035999177](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaCheckpointRateBandCoverageProbe.lean), lies more than 0.0007 below A. Lean compares the two supplied numbers with the expression. The data sources and experimental uncertainties require separate verification. The earlier linear calculation uses a reference value as an input.
 
@@ -108,7 +133,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1203 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1213 modules plus the audit module
 lake exe cache get
 lake build
 
