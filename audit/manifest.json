@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1238 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1242 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1238,
-    "constants": 36287,
-    "theorems": 26530,
+    "modules": 1242,
+    "constants": 36389,
+    "theorems": 26612,
     "union_axioms": 3
   },
   "modules": [
@@ -1258,7 +1258,11 @@
     "RecognitionPhysics.Derivation.Constants.NativeNumericalRelations",
     "RecognitionPhysics.Derivation.Constants.SeamDepthOptima",
     "RecognitionPhysics.Derivation.Constants.SeamGeometryComparisons",
-    "RecognitionPhysics.Derivation.Constants.SeamWeightIntervals"
+    "RecognitionPhysics.Derivation.Constants.SeamWeightIntervals",
+    "RecognitionPhysics.Foundation.ComparisonResolution",
+    "RecognitionPhysics.Foundation.LinkedCircles",
+    "RecognitionPhysics.Foundation.ObservableComparisons",
+    "RecognitionPhysics.Foundation.OppositeResiduals"
   ],
   "declarations": [
     {
@@ -6184,6 +6188,141 @@
         "propext"
       ],
       "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.ObservableComparisons.no_reversal_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Comparison with one reference and finite resolution"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.ObservableComparisons.comparisons_iff_similarity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Comparison with one reference and finite resolution"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.ObservableComparisons.comparisons_iff_additive_realization",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Comparison with one reference and finite resolution"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.ObservableComparisons.golden_from_reports",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Comparison with one reference and finite resolution"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.ComparisonResolution.relative_resolution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Comparison with one reference and finite resolution"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.ComparisonResolution.finite_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Comparison with one reference and finite resolution"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.OppositeResiduals.balance_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which properties of the apparatus suffice"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.OppositeResiduals.normalized_meter",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which properties of the apparatus suffice"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.OppositeResiduals.reports_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which properties of the apparatus suffice"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.OppositeResiduals.native_instance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which properties of the apparatus suffice"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.OppositeResiduals.native_reports",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which properties of the apparatus suffice"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.LinkedCircles.core_split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two disjoint embedded circles"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.LinkedCircles.three_has_pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two disjoint embedded circles"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.LinkedCircles.pair_iff_detector",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two disjoint embedded circles"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.LinkedCircles.pair_iff_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two disjoint embedded circles"
     }
   ]
 }

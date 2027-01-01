@@ -8,12 +8,49 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 36,287 constants across 1238 library modules (26,530 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 36,389 constants across 1242 library modules (26,612 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 551 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 566 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**How many comparisons force a common scale?** Take positive readings
+and choose one reference e. Compare m copies of any state x with n copies
+of e, for all positive integers m and n. Suppose a strict inequality can
+become a tie after one update but can never reverse. If the ratio of x to
+e changed, a rational n/m strictly between the old and new ratios would
+reveal a reversal. So every reading changes by the
+[same factor](RecognitionPhysics/Foundation/ObservableComparisons.lean).
+
+* To force φ, the proof also uses a sum of two earlier levels at step two,
+  positive reported cost for their ratio, and the specified reports on
+  positive integer populations. Equal populations have zero cost.
+  The summands must therefore be distinct levels. The factor ρ satisfies
+  ρ² = ρ + 1. This argument needs no continuity.
+* [A finite limit changes the result](RecognitionPhysics/Foundation/ComparisonResolution.lean).
+  Test every pair with counts through N > 0. For a state no larger than
+  the reference both before and after the update, the ratio changes by
+  at most 1/N. For every positive N a system can pass all tests through N
+  and reverse a comparison at N + 1, even with an entire orbit of powers of φ.
+* [What the meter uses](RecognitionPhysics/Foundation/OppositeResiduals.lean)
+  can be stated independently of φ. Assume a complex amplitude space with
+  energy positive on nonzero vectors and scaling by the squared modulus.
+  At equal unit amplitudes and positive calibration, positive reference
+  contrast together with zero reading is equivalent to two nonzero
+  opposite residuals. Their common magnitude cancels in the normalized
+  reading. Extending the population reports to all positive real ratios
+  requires a further condition such as continuity.
+
+**When do two circles detect dimension three?** In a standard sphere
+of dimension D, ask for two disjoint embedded circles. Require the second
+to induce a nonzero map on first singular homology with integer coefficients
+in the complement of the first.
+[Such a pair exists exactly when D = 3.](RecognitionPhysics/Foundation/LinkedCircles.lean)
+In the three-sphere, the two coordinate circles work. Normalizing the last
+two coordinates gives a retraction of the complement onto the second circle.
+A physical inference requires both the sphere model and the presence of a
+pair meeting this condition.
 
 **Can the proposed corrections predict the fine-structure constant?**
 The inverse coupling supplied for comparison is A = 137.035999177,
@@ -230,7 +267,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1238 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1242 modules plus the audit module
 lake exe cache get
 lake build
 

@@ -1236,6 +1236,10 @@ import RecognitionPhysics.Derivation.Constants.NativeNumericalRelations
 import RecognitionPhysics.Derivation.Constants.SeamDepthOptima
 import RecognitionPhysics.Derivation.Constants.SeamGeometryComparisons
 import RecognitionPhysics.Derivation.Constants.SeamWeightIntervals
+import RecognitionPhysics.Foundation.ComparisonResolution
+import RecognitionPhysics.Foundation.LinkedCircles
+import RecognitionPhysics.Foundation.ObservableComparisons
+import RecognitionPhysics.Foundation.OppositeResiduals
 
 /-!
 # Recognition Physics
@@ -1269,5 +1273,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1238 modules and every headline theorem.
+1242 modules and every headline theorem.
 -/

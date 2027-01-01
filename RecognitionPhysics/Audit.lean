@@ -744,3 +744,24 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.strong_interval
 #print axioms RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.gauge_interval
 #print axioms RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.display_interval
+
+/- Comparison with one reference and finite resolution -/
+#print axioms RecognitionPhysics.Foundation.ObservableComparisons.no_reversal_iff
+#print axioms RecognitionPhysics.Foundation.ObservableComparisons.comparisons_iff_similarity
+#print axioms RecognitionPhysics.Foundation.ObservableComparisons.comparisons_iff_additive_realization
+#print axioms RecognitionPhysics.Foundation.ObservableComparisons.golden_from_reports
+#print axioms RecognitionPhysics.Foundation.ComparisonResolution.relative_resolution
+#print axioms RecognitionPhysics.Foundation.ComparisonResolution.finite_counterexample
+
+/- Which properties of the apparatus suffice -/
+#print axioms RecognitionPhysics.Foundation.OppositeResiduals.balance_iff
+#print axioms RecognitionPhysics.Foundation.OppositeResiduals.normalized_meter
+#print axioms RecognitionPhysics.Foundation.OppositeResiduals.reports_iff
+#print axioms RecognitionPhysics.Foundation.OppositeResiduals.native_instance
+#print axioms RecognitionPhysics.Foundation.OppositeResiduals.native_reports
+
+/- Two disjoint embedded circles -/
+#print axioms RecognitionPhysics.Foundation.LinkedCircles.core_split
+#print axioms RecognitionPhysics.Foundation.LinkedCircles.three_has_pair
+#print axioms RecognitionPhysics.Foundation.LinkedCircles.pair_iff_detector
+#print axioms RecognitionPhysics.Foundation.LinkedCircles.pair_iff_three

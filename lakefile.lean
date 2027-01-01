@@ -1252,6 +1252,10 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Constants.SeamDepthOptima,
     `RecognitionPhysics.Derivation.Constants.SeamGeometryComparisons,
     `RecognitionPhysics.Derivation.Constants.SeamWeightIntervals,
+    `RecognitionPhysics.Foundation.ComparisonResolution,
+    `RecognitionPhysics.Foundation.LinkedCircles,
+    `RecognitionPhysics.Foundation.ObservableComparisons,
+    `RecognitionPhysics.Foundation.OppositeResiduals,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]
