@@ -1256,6 +1256,17 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Foundation.LinkedCircles,
     `RecognitionPhysics.Foundation.ObservableComparisons,
     `RecognitionPhysics.Foundation.OppositeResiduals,
+    `RecognitionPhysics.Derivation.Exchange.LocalOrder,
+    `RecognitionPhysics.Derivation.Exchange.CommonFront,
+    `RecognitionPhysics.Derivation.Exchange.SharedHistory,
+    `RecognitionPhysics.Derivation.Exchange.CircularReports,
+    `RecognitionPhysics.Derivation.Exchange.BoundaryTransfers,
+    `RecognitionPhysics.Derivation.Exchange.EventEvolution,
+    `RecognitionPhysics.Derivation.Exchange.UnitaryEvents,
+    `RecognitionPhysics.Derivation.Exchange.SharedCoordinate,
+    `RecognitionPhysics.Derivation.Exchange.WordPermutations,
+    `RecognitionPhysics.Derivation.Exchange.FiniteObservation,
+    `RecognitionPhysics.Derivation.Exchange.OrthogonalObservation,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]

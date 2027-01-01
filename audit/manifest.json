@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1242 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1253 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1242,
-    "constants": 36389,
-    "theorems": 26612,
+    "modules": 1253,
+    "constants": 36609,
+    "theorems": 26778,
     "union_axioms": 3
   },
   "modules": [
@@ -1262,7 +1262,18 @@
     "RecognitionPhysics.Foundation.ComparisonResolution",
     "RecognitionPhysics.Foundation.LinkedCircles",
     "RecognitionPhysics.Foundation.ObservableComparisons",
-    "RecognitionPhysics.Foundation.OppositeResiduals"
+    "RecognitionPhysics.Foundation.OppositeResiduals",
+    "RecognitionPhysics.Derivation.Exchange.LocalOrder",
+    "RecognitionPhysics.Derivation.Exchange.CommonFront",
+    "RecognitionPhysics.Derivation.Exchange.SharedHistory",
+    "RecognitionPhysics.Derivation.Exchange.CircularReports",
+    "RecognitionPhysics.Derivation.Exchange.BoundaryTransfers",
+    "RecognitionPhysics.Derivation.Exchange.EventEvolution",
+    "RecognitionPhysics.Derivation.Exchange.UnitaryEvents",
+    "RecognitionPhysics.Derivation.Exchange.SharedCoordinate",
+    "RecognitionPhysics.Derivation.Exchange.WordPermutations",
+    "RecognitionPhysics.Derivation.Exchange.FiniteObservation",
+    "RecognitionPhysics.Derivation.Exchange.OrthogonalObservation"
   ],
   "declarations": [
     {
@@ -6323,6 +6334,199 @@
         "propext"
       ],
       "group": "Two disjoint embedded circles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.LocalOrder.ranked_of_realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When local reports fit together"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.CommonFront.common_front",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When local reports fit together"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.SharedHistory.realizable_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When local reports fit together"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.SharedHistory.one_class",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When local reports fit together"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.CircularReports.pair_agreement_insufficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When local reports fit together"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.BoundaryTransfers.whole",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Balances inside a region"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.BoundaryTransfers.retained_balance",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Balances inside a region"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.BoundaryTransfers.retained_equiv",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Balances inside a region"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.BoundaryTransfers.flux_union",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Balances inside a region"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.EventEvolution.local_order_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Order and evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.EventEvolution.reversible",
+      "axioms": [
+        "propext"
+      ],
+      "group": "Order and evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.EventEvolution.updates_independent",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Order and evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.UnitaryEvents.same_output",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Order and evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.UnitaryEvents.adjoint_reverse",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Order and evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.UnitaryEvents.overlap_history",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Order and evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.UnitaryEvents.total_weight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Order and evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.SharedCoordinate.orthogonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Order and evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.SharedCoordinate.not_independent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Order and evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.WordPermutations.detects",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Finite experiments that distinguish histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.FiniteObservation.separates_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Finite experiments that distinguish histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.FiniteObservation.all_reversible_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Finite experiments that distinguish histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.OrthogonalObservation.orthogonal_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Finite experiments that distinguish histories"
     }
   ]
 }

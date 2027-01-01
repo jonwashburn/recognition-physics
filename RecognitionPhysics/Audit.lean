@@ -765,3 +765,33 @@ end DFT8
 #print axioms RecognitionPhysics.Foundation.LinkedCircles.three_has_pair
 #print axioms RecognitionPhysics.Foundation.LinkedCircles.pair_iff_detector
 #print axioms RecognitionPhysics.Foundation.LinkedCircles.pair_iff_three
+
+/- When local reports fit together -/
+#print axioms RecognitionPhysics.Derivation.Exchange.LocalOrder.ranked_of_realizes
+#print axioms RecognitionPhysics.Derivation.Exchange.CommonFront.common_front
+#print axioms RecognitionPhysics.Derivation.Exchange.SharedHistory.realizable_iff
+#print axioms RecognitionPhysics.Derivation.Exchange.SharedHistory.one_class
+#print axioms RecognitionPhysics.Derivation.Exchange.CircularReports.pair_agreement_insufficient
+
+/- Balances inside a region -/
+#print axioms RecognitionPhysics.Derivation.Exchange.BoundaryTransfers.whole
+#print axioms RecognitionPhysics.Derivation.Exchange.BoundaryTransfers.retained_balance
+#print axioms RecognitionPhysics.Derivation.Exchange.BoundaryTransfers.retained_equiv
+#print axioms RecognitionPhysics.Derivation.Exchange.BoundaryTransfers.flux_union
+
+/- Order and evolution -/
+#print axioms RecognitionPhysics.Derivation.Exchange.EventEvolution.local_order_iff
+#print axioms RecognitionPhysics.Derivation.Exchange.EventEvolution.reversible
+#print axioms RecognitionPhysics.Derivation.Exchange.EventEvolution.updates_independent
+#print axioms RecognitionPhysics.Derivation.Exchange.UnitaryEvents.same_output
+#print axioms RecognitionPhysics.Derivation.Exchange.UnitaryEvents.adjoint_reverse
+#print axioms RecognitionPhysics.Derivation.Exchange.UnitaryEvents.overlap_history
+#print axioms RecognitionPhysics.Derivation.Exchange.UnitaryEvents.total_weight
+#print axioms RecognitionPhysics.Derivation.Exchange.SharedCoordinate.orthogonal
+#print axioms RecognitionPhysics.Derivation.Exchange.SharedCoordinate.not_independent
+
+/- Finite experiments that distinguish histories -/
+#print axioms RecognitionPhysics.Derivation.Exchange.WordPermutations.detects
+#print axioms RecognitionPhysics.Derivation.Exchange.FiniteObservation.separates_iff
+#print axioms RecognitionPhysics.Derivation.Exchange.FiniteObservation.all_reversible_iff
+#print axioms RecognitionPhysics.Derivation.Exchange.OrthogonalObservation.orthogonal_iff

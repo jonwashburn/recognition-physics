@@ -8,12 +8,47 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 36,389 constants across 1242 library modules (26,612 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 36,609 constants across 1253 library modules (26,778 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 566 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 588 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**Can every participant be right about the order of events?** Alice
+remembers CA before AB, Bob remembers AB before BC, and Carol remembers
+BC before CA. Each pair agrees on the whole list it shares. The three
+orders together [form a cycle](RecognitionPhysics/Derivation/Exchange/CircularReports.lean).
+
+* For finitely many participants,
+  [a common history exists exactly under three conditions](RecognitionPhysics/Derivation/Exchange/SharedHistory.lean).
+  Each participant lists only events that involve them. The endpoints
+  agree on how often each event occurred. The orders of the occurrences
+  contain no cycle. We align repeated copies of an identical event by
+  [counting from the end](RecognitionPhysics/Derivation/Exchange/LocalOrder.lean).
+  Every solution gives the same order up to adjacent swaps of disjoint events.
+* [A transfer of one unit](RecognitionPhysics/Derivation/Exchange/BoundaryTransfers.lean)
+  between two members changes both their balances and leaves the total
+  unchanged. Restricting the history to events touching a region preserves
+  every member's balance. The union formula counts overlapping members once.
+* [An evolution depends only on local orders](RecognitionPhysics/Derivation/Exchange/EventEvolution.lean)
+  exactly when disjoint events commute. For
+  [one complex amplitude per participant](RecognitionPhysics/Derivation/Exchange/UnitaryEvents.lean),
+  a two-coordinate unitary at each event gives this commutation, preserves
+  all inner products and admits reversal by the adjoints in reverse order.
+  If two disjoint events instead act on the same pair of amplitudes,
+  [the two orders can give orthogonal outputs](RecognitionPhysics/Derivation/Exchange/SharedCoordinate.lean).
+* **Can any difference in local order have an observable consequence?**
+  For a given pair of histories, a difference at one participant always
+  admits [a finite reversible test](RecognitionPhysics/Derivation/Exchange/FiniteObservation.lean).
+  Label a path by the longer of the two local lists. At each event swap
+  the adjacent positions with that label from right to left. Only the
+  target list can reach the end in that many steps or fewer. Using
+  [permutation matrices](RecognitionPhysics/Derivation/Exchange/OrthogonalObservation.lean)
+  gives orthogonal unit outputs from a common unit input, with disjoint
+  actions commuting. The dimension is at most one plus the length of
+  the longer full history. The test can depend on the pair. This proves
+  mathematical existence and leaves physical realizability open.
 
 **How many comparisons force a common scale?** Take positive readings
 and choose one reference e. Compare m copies of any state x with n copies
@@ -267,7 +302,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1242 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1253 modules plus the audit module
 lake exe cache get
 lake build
 

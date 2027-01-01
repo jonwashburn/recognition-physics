@@ -1240,6 +1240,17 @@ import RecognitionPhysics.Foundation.ComparisonResolution
 import RecognitionPhysics.Foundation.LinkedCircles
 import RecognitionPhysics.Foundation.ObservableComparisons
 import RecognitionPhysics.Foundation.OppositeResiduals
+import RecognitionPhysics.Derivation.Exchange.LocalOrder
+import RecognitionPhysics.Derivation.Exchange.CommonFront
+import RecognitionPhysics.Derivation.Exchange.SharedHistory
+import RecognitionPhysics.Derivation.Exchange.CircularReports
+import RecognitionPhysics.Derivation.Exchange.BoundaryTransfers
+import RecognitionPhysics.Derivation.Exchange.EventEvolution
+import RecognitionPhysics.Derivation.Exchange.UnitaryEvents
+import RecognitionPhysics.Derivation.Exchange.SharedCoordinate
+import RecognitionPhysics.Derivation.Exchange.WordPermutations
+import RecognitionPhysics.Derivation.Exchange.FiniteObservation
+import RecognitionPhysics.Derivation.Exchange.OrthogonalObservation
 
 /-!
 # Recognition Physics
@@ -1273,5 +1284,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1242 modules and every headline theorem.
+1253 modules and every headline theorem.
 -/
