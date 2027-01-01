@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 245 modules depends on",
+    "Two claims are checked. First, every constant declared across all 383 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 245,
-    "constants": 10621,
-    "theorems": 7298,
+    "modules": 383,
+    "constants": 13695,
+    "theorems": 9835,
     "union_axioms": 3
   },
   "modules": [
@@ -265,7 +265,145 @@
     "RecognitionPhysics.Derivation.Quantum.HistoryFiniteObservables",
     "RecognitionPhysics.Derivation.Quantum.HistoryInductiveLimit",
     "RecognitionPhysics.Derivation.Quantum.HistorySeparable",
-    "RecognitionPhysics.Derivation.Quantum.HistoryTail"
+    "RecognitionPhysics.Derivation.Quantum.HistoryTail",
+    "RecognitionPhysics.Derivation.Cost.RawContactDerivative",
+    "RecognitionPhysics.Derivation.Foundation.NativeAtomicCrossing",
+    "RecognitionPhysics.Derivation.Foundation.NativeBoundedFlowComparison",
+    "RecognitionPhysics.Derivation.Foundation.NativeBoundedHamiltonianFlow",
+    "RecognitionPhysics.Derivation.Foundation.NativeComplexLinearDerivative",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonAnnihilationEnergy",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonAnnihilationPairing",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonBosonicSector",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCanonicalDomains",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCanonicalRelation",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCausalLimit",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCoherentExpectation",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCoherentGround",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCoordinateEnergy",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCoupledEnergy",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCoupledOperator",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCreation",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCreationCommutation",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCreationEnergy",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonCreationVacuum",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonDispersion",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonEnergyTruncation",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonExponentialEigenvector",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonExponentialVector",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonFieldCommutator",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonFieldRelativeBound",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonFiniteSectorCompactness",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonFockEnergyBounds",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonFockNumberBounds",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonFockOperators",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonFockShift",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonFreeField",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonFreeResolvent",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonGraphCore",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonGreenIntegrability",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonInfraredIntegrability",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonInsertionCosets",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonInsertionEnergy",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonInsertionPairing",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonMixedSwap",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonMomentumMeasure",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonMultiplier",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonNeumannPerturbation",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonNumberOperator",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonOrthogonalSymmetrization",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonPhysicalField",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonPhysicalProductDensity",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonPhysicalVacuum",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonPolarizationTensor",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonPositiveFormGround",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonPositiveResolvent",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonProductDensity",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonRawContraction",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonRawProductDensity",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonSelfAdjointCriterion",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonSourceForm",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonSourceHamiltonian",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonSourceResolvent",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonSpatialPosting",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonSymmetrization",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonTensorInsertion",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonTransverseSector",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonUnboundedDirectSum",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonUnitChargeEdgeCoulomb",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonUnitEdgeProfile",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonUnitaryLift",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonVacuum",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonVacuumBound",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonWeakExtraction",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonWeakGround",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonWeightedFieldHamiltonian",
+    "RecognitionPhysics.Derivation.Foundation.NativePhotonWeightedInsertion",
+    "RecognitionPhysics.Derivation.Foundation.NativePostingQuantumClock",
+    "RecognitionPhysics.Derivation.Foundation.NativePostingSourceFluxNormalization",
+    "RecognitionPhysics.Derivation.Foundation.NativeRawContactMultiplier",
+    "RecognitionPhysics.Derivation.Foundation.NativeReactivatedHilbertEnergy",
+    "RecognitionPhysics.Derivation.Foundation.NativeReactivatedHilbertLift",
+    "RecognitionPhysics.Derivation.Foundation.NativeRecordedChargeSource",
+    "RecognitionPhysics.Derivation.Foundation.NativeRecordedClockGram",
+    "RecognitionPhysics.Derivation.Foundation.NativeSecondInsertionGram",
+    "RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointCommutation",
+    "RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointFlowContinuity",
+    "RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointFlowDomain",
+    "RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointFlowGenerator",
+    "RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointFlowGroup",
+    "RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointFlowLimit",
+    "RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointRegularization",
+    "RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointStrongApprox",
+    "RecognitionPhysics.Derivation.Quantum.CHSH.PatternPairing",
+    "RecognitionPhysics.Derivation.Quantum.CHSH.Rotation",
+    "RecognitionPhysics.Derivation.Quantum.CHSH.RotationConverse",
+    "RecognitionPhysics.Derivation.Quantum.CubeDensitySeedSpectrum",
+    "RecognitionPhysics.Derivation.Quantum.CubeExactControlBasis",
+    "RecognitionPhysics.Derivation.Quantum.CubeExactControlChart",
+    "RecognitionPhysics.Derivation.Quantum.CubeExactExponentialReachability",
+    "RecognitionPhysics.Derivation.Quantum.CubeExactMatrixReachability",
+    "RecognitionPhysics.Derivation.Quantum.CubeExactOneParameter",
+    "RecognitionPhysics.Derivation.Quantum.CubeExactTangentLie",
+    "RecognitionPhysics.Derivation.Quantum.CubeFiniteControlProduct",
+    "RecognitionPhysics.Derivation.Quantum.CubeMatrixEntryDerivative",
+    "RecognitionPhysics.Derivation.Quantum.CubeReachablePhaseMonoid",
+    "RecognitionPhysics.Derivation.Quantum.CubeSpecialUnitaryLog",
+    "RecognitionPhysics.Derivation.Quantum.CubeUnitaryLog",
+    "RecognitionPhysics.Derivation.Quantum.CubeUnitarySkewChart",
+    "RecognitionPhysics.Derivation.Quantum.Observables",
+    "RecognitionPhysics.Derivation.Quantum.OpenPosting.Frequency",
+    "RecognitionPhysics.Derivation.Quantum.OpenPosting.OneCredit",
+    "RecognitionPhysics.Derivation.Quantum.OpenPosting.PairReads",
+    "RecognitionPhysics.Derivation.Quantum.OpenPosting.PairUnit",
+    "RecognitionPhysics.Derivation.Quantum.OpenPosting.StepReach",
+    "RecognitionPhysics.Derivation.Quantum.OpenPosting.ThirdOrder",
+    "RecognitionPhysics.Derivation.Quantum.OpenPosting.Turn",
+    "RecognitionPhysics.Derivation.Quantum.OpenPosting.TwoEnds",
+    "RecognitionPhysics.Derivation.Quantum.OpenPosting.TwoRecordSteps",
+    "RecognitionPhysics.Derivation.Quantum.OpenPosting.UnreadRecords",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.AxialFourierRefinement",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.EightTickWeyl",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.GaussianCylinderKernel",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.GaussianExponentialKernel",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeCommonClosedControlLie",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeCommonTwoFluxMatrixContinuitySupport20260923",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeCommonTwoFluxPolynomialContinuitySupport20260923",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeCommonUnitaryProductLimit",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeFiniteWeyl",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeHermitianChargeEigenvalue",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeMatrixDuhamelR92",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeMatrixSquareRootIntertwining",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeOperatorMatrixFlattening",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeSpatialTorusFourier",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeSquareRootError",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativeTensorMatrixLifts",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.SchwartzCanonicalOperators",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.SchwartzSelfAdjointMomentum",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.SchwartzSelfAdjointPosition",
+    "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.SourceCanonicalOperators",
+    "RecognitionPhysics.Derivation.Quantum.RegisterOperators",
+    "RecognitionPhysics.Derivation.Quantum.SuLift",
+    "RecognitionPhysics.Derivation.Quantum.TwoChannelLieClosure"
   ],
   "declarations": [
     {
@@ -3781,6 +3919,132 @@
         "propext"
       ],
       "group": "Finite quantum cones and history spaces"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointFlowGenerator.unitaryFlow_derivative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Strong continuity, dynamics and physical scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointFlowGroup.unitaryFlow_add",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Strong continuity, dynamics and physical scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativePostingSourceFluxNormalization.absolute_unit_remains_free",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Strong continuity, dynamics and physical scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativePhotonPhysicalProductDensity.creatorProducts_span_dense",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Vacuum, coherent ground states and coupled fields"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativePhotonPhysicalVacuum.freeEnergy_kernel_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Vacuum, coherent ground states and coupled fields"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativePhotonCoherentGround.exists_normalized_ground",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Vacuum, coherent ground states and coupled fields"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativePhotonWeightedFieldHamiltonian.diagonalPlusBounded_isSelfAdjoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Vacuum, coherent ground states and coupled fields"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CHSH.symm_invol_rotate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Measurements and operator algebras"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CHSH.symm_invol_rotate_iff_anticomm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Measurements and operator algebras"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CubeExactMatrixReachability.unitary_mem_of_full_tangent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Measurements and operator algebras"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CubeSpecialUnitaryLog.specialUnitaryLogarithms",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Measurements and operator algebras"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.SchwartzCanonicalOperators.maximal_canonical_commutator",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Measurements and operator algebras"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.OpenPosting.thirdOrder_single_record",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Measurements and operator algebras"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.TwoChannelLieClosure.mem_twoChannelAlgebra_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Measurements and operator algebras"
     }
   ]
 }

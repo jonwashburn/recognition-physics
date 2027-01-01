@@ -549,3 +549,23 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.positive_map_boundary
 #print axioms RecognitionPhysics.Derivation.Quantum.ChainInterop.PositiveMaps.exists_positive_indecomposable_of_product_gt_six
 #print axioms RecognitionPhysics.Derivation.Quantum.HistoryInductiveLimit.carrier_separable
+
+/- Strong continuity, dynamics and physical scales -/
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointFlowGenerator.unitaryFlow_derivative
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointFlowGroup.unitaryFlow_add
+#print axioms RecognitionPhysics.Derivation.Foundation.NativePostingSourceFluxNormalization.absolute_unit_remains_free
+
+/- Vacuum, coherent ground states and coupled fields -/
+#print axioms RecognitionPhysics.Derivation.Foundation.NativePhotonPhysicalProductDensity.creatorProducts_span_dense
+#print axioms RecognitionPhysics.Derivation.Foundation.NativePhotonPhysicalVacuum.freeEnergy_kernel_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.NativePhotonCoherentGround.exists_normalized_ground
+#print axioms RecognitionPhysics.Derivation.Foundation.NativePhotonWeightedFieldHamiltonian.diagonalPlusBounded_isSelfAdjoint
+
+/- Measurements and operator algebras -/
+#print axioms RecognitionPhysics.Derivation.Quantum.CHSH.symm_invol_rotate
+#print axioms RecognitionPhysics.Derivation.Quantum.CHSH.symm_invol_rotate_iff_anticomm
+#print axioms RecognitionPhysics.Derivation.Quantum.CubeExactMatrixReachability.unitary_mem_of_full_tangent
+#print axioms RecognitionPhysics.Derivation.Quantum.CubeSpecialUnitaryLog.specialUnitaryLogarithms
+#print axioms RecognitionPhysics.Derivation.Quantum.RecognitionFirst.SchwartzCanonicalOperators.maximal_canonical_commutator
+#print axioms RecognitionPhysics.Derivation.Quantum.OpenPosting.thirdOrder_single_record
+#print axioms RecognitionPhysics.Derivation.Quantum.TwoChannelLieClosure.mem_twoChannelAlgebra_iff

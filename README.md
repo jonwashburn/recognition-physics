@@ -8,12 +8,20 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 10,621 constants across 245 library modules (7,298 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 13,695 constants across 383 library modules (9,835 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 394 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 408 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**How does a self-adjoint operator generate motion?** The proofs construct the unitary flow by bounded approximations. They establish the [group law](RecognitionPhysics/Derivation/Foundation/NativeSelfAdjointFlowGroup.lean) on the whole space and [differentiate the orbit](RecognitionPhysics/Derivation/Foundation/NativeSelfAdjointFlowGenerator.lean) for a vector in the domain. The sign convention gives `i U(t) A x` as the derivative.
+
+**What fixes the ground state of a field?** With strictly positive energy scale the [free field](RecognitionPhysics/Derivation/Foundation/NativePhotonPhysicalVacuum.lean) has a one-dimensional kernel spanned by the vacuum. For a [prescribed source](RecognitionPhysics/Derivation/Foundation/NativePhotonCoherentGround.lean) the construction gives a normalized zero-energy state and a nonnegative expectation on the Hamiltonian domain. A [bounded symmetric perturbation](RecognitionPhysics/Derivation/Foundation/NativePhotonWeightedFieldHamiltonian.lean) of the indicated finite family preserves self-adjointness.
+
+**Which measurements rotate together?** Two real symmetric involutions M and N have the property that every combination `c M + s N` on the unit circle squares to the identity [exactly when they anticommute](RecognitionPhysics/Derivation/Quantum/CHSH/RotationConverse.lean). The converse uses the single pair `c = 3/5, s = 4/5`. For [three complex amplitudes](RecognitionPhysics/Derivation/Quantum/OpenPosting/ThirdOrder.lean) the third-order interference expression vanishes by expanding squared norms.
+
+**What suffices for exact reachability?** A [matrix submonoid](RecognitionPhysics/Derivation/Quantum/CubeExactMatrixReachability.lean) of unitaries contains every unitary if its tangent set contains every skew-adjoint matrix. Applying this result to a particular system requires proving the tangent condition.
 
 **Which physical constants follow from a choice of units?** In the [unit convention](RecognitionPhysics/Derivation/Constants.lean) the tick, length step and speed are one. The definitions of the action and gravitational scale give `κ ℏ = 2π / log 2`. The [decimal reference values](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean) enter separately. The [selection criterion](RecognitionPhysics/Derivation/ConstantsOfNature/ParameterTarget.lean) asks whether every admitted world gives the same table of parameters, assuming at least one such world exists. The [exponential](RecognitionPhysics/Derivation/Constants/Alpha.lean) and [additive](RecognitionPhysics/Derivation/Constants/AlphaDerivation.lean) formulas for the inverse coupling are distinct models. The proofs specify their inputs and establish their algebra.
 
@@ -76,7 +84,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 245 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 383 modules plus the audit module
 lake exe cache get
 lake build
 
