@@ -1227,6 +1227,15 @@ import RecognitionPhysics.Derivation.Quantum.SharpCriterion
 import RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions
 import RecognitionPhysics.Derivation.Quantum.SharpMinimum
 import RecognitionPhysics.Derivation.Quantum.ErasedDecision
+import RecognitionPhysics.Derivation.Constants.AtomicRatioCalibration
+import RecognitionPhysics.Derivation.Constants.FiniteCorrectionFreedom
+import RecognitionPhysics.Derivation.Constants.LoopRateCalibration
+import RecognitionPhysics.Derivation.Constants.LoopRateLaw
+import RecognitionPhysics.Derivation.Constants.MassMeasurementPaths
+import RecognitionPhysics.Derivation.Constants.NativeNumericalRelations
+import RecognitionPhysics.Derivation.Constants.SeamDepthOptima
+import RecognitionPhysics.Derivation.Constants.SeamGeometryComparisons
+import RecognitionPhysics.Derivation.Constants.SeamWeightIntervals
 
 /-!
 # Recognition Physics
@@ -1260,5 +1269,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1229 modules and every headline theorem.
+1238 modules and every headline theorem.
 -/

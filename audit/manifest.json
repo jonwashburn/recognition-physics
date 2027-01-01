@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1229 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1238 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1229,
-    "constants": 36153,
-    "theorems": 26411,
+    "modules": 1238,
+    "constants": 36287,
+    "theorems": 26530,
     "union_axioms": 3
   },
   "modules": [
@@ -1249,7 +1249,16 @@
     "RecognitionPhysics.Derivation.Quantum.SharpCriterion",
     "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions",
     "RecognitionPhysics.Derivation.Quantum.SharpMinimum",
-    "RecognitionPhysics.Derivation.Quantum.ErasedDecision"
+    "RecognitionPhysics.Derivation.Quantum.ErasedDecision",
+    "RecognitionPhysics.Derivation.Constants.AtomicRatioCalibration",
+    "RecognitionPhysics.Derivation.Constants.FiniteCorrectionFreedom",
+    "RecognitionPhysics.Derivation.Constants.LoopRateCalibration",
+    "RecognitionPhysics.Derivation.Constants.LoopRateLaw",
+    "RecognitionPhysics.Derivation.Constants.MassMeasurementPaths",
+    "RecognitionPhysics.Derivation.Constants.NativeNumericalRelations",
+    "RecognitionPhysics.Derivation.Constants.SeamDepthOptima",
+    "RecognitionPhysics.Derivation.Constants.SeamGeometryComparisons",
+    "RecognitionPhysics.Derivation.Constants.SeamWeightIntervals"
   ],
   "declarations": [
     {
@@ -5959,6 +5968,222 @@
         "propext"
       ],
       "group": "Binary decisions and exact quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.LoopRateLaw.unique_rate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.LoopRateCalibration.measured_root",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.LoopRateCalibration.kinematic_root",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.LoopRateCalibration.fit_requires",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.LoopRateCalibration.three_reported_rates_fail",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.SeamWeightIntervals.required_weight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.SeamDepthOptima.all_maps_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.SeamDepthOptima.seed_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.SeamDepthOptima.twelve_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.SeamDepthOptima.seed_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.SeamGeometryComparisons.stated_geometry_errors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.SeamGeometryComparisons.needed_shift",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FiniteCorrectionFreedom.tiny_symmetric_completion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling and geometric corrections"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AtomicRatioCalibration.common_factor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AtomicRatioCalibration.ratio_errors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AtomicRatioCalibration.direct_ratio_errors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassMeasurementPaths.electron_rounding",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassMeasurementPaths.ratios_within_tenth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassMeasurementPaths.ladder_errors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.strong_coefficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.gravity_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.strong_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.gauge_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.display_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Shared inputs and dimensional conversions"
     }
   ]
 }

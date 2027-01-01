@@ -716,3 +716,31 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.ErasedDecision.erased_pair
 #print axioms RecognitionPhysics.Derivation.Quantum.ErasedDecision.loss_witness
 #print axioms RecognitionPhysics.Derivation.Quantum.ErasedDecision.pair_loses_decision
+
+/- Inverse coupling and geometric corrections -/
+#print axioms RecognitionPhysics.Derivation.Constants.LoopRateLaw.unique_rate
+#print axioms RecognitionPhysics.Derivation.Constants.LoopRateCalibration.measured_root
+#print axioms RecognitionPhysics.Derivation.Constants.LoopRateCalibration.kinematic_root
+#print axioms RecognitionPhysics.Derivation.Constants.LoopRateCalibration.fit_requires
+#print axioms RecognitionPhysics.Derivation.Constants.LoopRateCalibration.three_reported_rates_fail
+#print axioms RecognitionPhysics.Derivation.Constants.SeamWeightIntervals.required_weight
+#print axioms RecognitionPhysics.Derivation.Constants.SeamDepthOptima.all_maps_minimum
+#print axioms RecognitionPhysics.Derivation.Constants.SeamDepthOptima.seed_minimum
+#print axioms RecognitionPhysics.Derivation.Constants.SeamDepthOptima.twelve_error
+#print axioms RecognitionPhysics.Derivation.Constants.SeamDepthOptima.seed_error
+#print axioms RecognitionPhysics.Derivation.Constants.SeamGeometryComparisons.stated_geometry_errors
+#print axioms RecognitionPhysics.Derivation.Constants.SeamGeometryComparisons.needed_shift
+#print axioms RecognitionPhysics.Derivation.Constants.FiniteCorrectionFreedom.tiny_symmetric_completion
+
+/- Shared inputs and dimensional conversions -/
+#print axioms RecognitionPhysics.Derivation.Constants.AtomicRatioCalibration.common_factor
+#print axioms RecognitionPhysics.Derivation.Constants.AtomicRatioCalibration.ratio_errors
+#print axioms RecognitionPhysics.Derivation.Constants.AtomicRatioCalibration.direct_ratio_errors
+#print axioms RecognitionPhysics.Derivation.Constants.MassMeasurementPaths.electron_rounding
+#print axioms RecognitionPhysics.Derivation.Constants.MassMeasurementPaths.ratios_within_tenth
+#print axioms RecognitionPhysics.Derivation.Constants.MassMeasurementPaths.ladder_errors
+#print axioms RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.strong_coefficient
+#print axioms RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.gravity_interval
+#print axioms RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.strong_interval
+#print axioms RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.gauge_interval
+#print axioms RecognitionPhysics.Derivation.Constants.NativeNumericalRelations.display_interval

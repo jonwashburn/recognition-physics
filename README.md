@@ -8,12 +8,45 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 36,153 constants across 1229 library modules (26,411 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 36,287 constants across 1238 library modules (26,530 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 527 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 551 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**Can the proposed corrections predict the fine-structure constant?**
+The inverse coupling supplied for comparison is A = 137.035999177,
+with width σ = 0.000000021. The proofs compare values with the interval
+from A − 3σ to A + 3σ. A width here is a numerical unit of comparison.
+
+* The [loop expression](RecognitionPhysics/Derivation/Constants/LoopRateLaw.lean)
+  increases strictly with nonnegative exit rate. [Matching A](RecognitionPhysics/Derivation/Constants/LoopRateCalibration.lean)
+  fixes a unique rate between 0.879140439 and 0.879140440. Matching
+  4πφ⁵ − 5 log φ calls for a different rate, between 0.838506815 and
+  0.838506816. A prediction needs an independent way to fix the rate.
+* A correction weighted by the twelve edges of a cube requires a
+  [weight between 11.9274 and 11.9295](RecognitionPhysics/Derivation/Constants/SeamWeightIntervals.lean).
+  Give an edge at depth d the weight φ⁻ᵈ and sum the twelve weights.
+  [Among all nonnegative integer depths](RecognitionPhysics/Derivation/Constants/SeamDepthOptima.lean)
+  the closest inverse occurs when all twelve depths are zero. It falls between 219.11
+  and 219.13 widths below A. Requiring descent to a single seed as in
+  `IsSeedDepth` puts even the best value more than 12,643 widths above A.
+  The [walk and face prescriptions](RecognitionPhysics/Derivation/Constants/SeamGeometryComparisons.lean)
+  miss by more.
+* In a [separate expansion](RecognitionPhysics/Derivation/Constants/FiniteCorrectionFreedom.lean)
+  order n has 102ⁿ real coefficients. Even an arbitrarily small positive uniform
+  bound on each later coefficient allows any limit after a fixed finite
+  prefix. What matters is the sum of the contributions.
+* [Three atomic ratios](RecognitionPhysics/Derivation/Constants/AtomicRatioCalibration.lean)
+  use the same α. In units of the electron rest energy, the Hartree
+  and Rydberg energies are α² and α²/2. Their fractional errors coincide.
+  The Bohr radius in reduced Compton wavelengths is 1/α.
+* [Converting the electron mass](RecognitionPhysics/Derivation/Constants/MassMeasurementPaths.lean)
+  between the listed kilogram and energy values preserves both integer
+  mass exclusions. [Other exact coefficients](RecognitionPhysics/Derivation/Constants/NativeNumericalRelations.lean)
+  include φ⁻³/π and 12π. Comparing the first with a physical strong
+  coupling still requires a scale and a scheme.
 
 **How many binary decisions can certify recovery of a quantum state?**
 [Two suffice for a qubit. Every higher finite dimension needs exactly three.](RecognitionPhysics/Derivation/Quantum/SharpMinimum.lean)
@@ -197,7 +230,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1229 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1238 modules plus the audit module
 lake exe cache get
 lake build
 

@@ -1243,6 +1243,15 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions,
     `RecognitionPhysics.Derivation.Quantum.SharpMinimum,
     `RecognitionPhysics.Derivation.Quantum.ErasedDecision,
+    `RecognitionPhysics.Derivation.Constants.AtomicRatioCalibration,
+    `RecognitionPhysics.Derivation.Constants.FiniteCorrectionFreedom,
+    `RecognitionPhysics.Derivation.Constants.LoopRateCalibration,
+    `RecognitionPhysics.Derivation.Constants.LoopRateLaw,
+    `RecognitionPhysics.Derivation.Constants.MassMeasurementPaths,
+    `RecognitionPhysics.Derivation.Constants.NativeNumericalRelations,
+    `RecognitionPhysics.Derivation.Constants.SeamDepthOptima,
+    `RecognitionPhysics.Derivation.Constants.SeamGeometryComparisons,
+    `RecognitionPhysics.Derivation.Constants.SeamWeightIntervals,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]
