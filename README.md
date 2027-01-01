@@ -2,6 +2,8 @@
 
 Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point discrete Fourier wave algebra, fundamental physics modules, and physical bond-ledger ethics core, together with an offline Python commitment protocol for prospective blind benchmarks. Published by the Recognition Physics Institute.
 
+[What an exchange history determines](#what-an-exchange-history-determines) gives written proofs about local order, closed walks and the information in a spectrum. These proofs are separate from the Lean module counts and audit below.
+
 ## Verification summary
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
@@ -63,6 +65,139 @@ python3 scripts/audit_axioms.py --selftest
 # 4. Run the blind benchmark commitment verifier self-test
 python3 benchmarks/verify_commitment.py self-test
 ```
+
+## What an exchange history determines
+
+Imagine that every participant gives a complete account of their own exchanges, in order. Can we put those accounts together into a history of the whole? There are two possible ambiguities. Events involving different people may have no agreed order. People may also use different coordinates to describe what passed between them. We can say exactly what survives each ambiguity under the assumptions below.
+
+### Local order without a common clock
+
+An event specifies two distinct participants and its full data. A history is a finite list of events. A participant's local history is the subsequence of events involving that participant, with every event retained in full. Allow two neighboring events to trade places when they have no participant in common.
+
+**Theorem.** Two histories give every participant the same local history if and only if a sequence of allowed swaps takes one history to the other.
+
+**Proof.** Each swap leaves every local history unchanged. For the converse, take the first event $e$ of the first history. It is the first entry in the local histories of both its participants. In the second history, every event before the first copy of $e$ must therefore miss both participants. Move that copy to the front by allowed swaps. Remove the matching first event from each history. The two participants lose the same first entry, and everyone else's local history is unchanged. Repeat on the shorter lists. When one list is empty the other must be empty too, since any remaining event would appear in someone's local history. $\square$
+
+This answers a uniqueness question for histories that exist. A collection of proposed local histories may itself be inconsistent. Also, a single participant's history leaves open what other people did among themselves.
+
+### What closed walks determine
+
+Suppose the pattern of exchanges is given as a directed graph. For a directed edge $e$ from $s$ to $t$, assign a complex square matrix $A_e$ of a common finite size. A walk can use an edge in either direction. Forward travel uses $A_e$ and reverse travel uses its conjugate transpose $A_e^\ast$. These two maps need not be inverses. Write $A(p)$ for the product along a walk, with the first step on the right. Reversing a walk gives the adjoint of its product.
+
+Changing coordinates at each vertex by a unitary matrix $K_v$ gives a second description
+
+$$
+B_e=K_t A_e K_s^\ast .
+$$
+
+The same $K_v$ must serve every occurrence of $v$. Choose a base vertex $o$. Assume each vertex $v$ can be reached from $o$ by a walk $p_v$ with invertible $A(p_v)$. Other edges may be singular.
+
+**Theorem.** Two assignments $A,B$ on this graph are related by such changes of coordinates if and only if there is **one** unitary $U$ for which
+
+$$
+B(c)=U A(c) U^\ast
+$$
+
+for every closed walk $c$ starting at $o$.
+
+**Proof.** In a product along a walk the coordinate changes cancel at each intermediate vertex. On returning to $o$ only conjugation by $K_o$ remains.
+
+Conversely, fix the walks $p_v$, taking the empty walk at $o$. Put $P_v=A(p_v)$ and $Q_v=B(p_v)$. Going out by $p_v$ and returning by its reverse gives
+
+$$
+Q_v^\ast Q_v=U P_v^\ast P_v U^\ast .
+$$
+
+Consequently $K_v=Q_v U P_v^{-1}$ satisfies $K_v^\ast K_v=I$ and is unitary. Now go from $o$ to $s$ by $p_s$, traverse $e$, and return by the reverse of $p_t$. The closed-walk hypothesis gives
+
+$$
+Q_t^\ast B_e Q_s=U P_t^\ast A_e P_s U^\ast .
+$$
+
+Substitute $Q_v=K_v P_v U^\ast$ and cancel the invertible outside factors. This leaves $K_t^\ast B_e K_s=A_e$, as required. $\square$
+
+The fixed choice at each vertex matters. If the ends of each occurrence could change coordinates independently, any unitary edge matrix $A_e$ could be made into any other unitary $B_e$ just by multiplying at its target by $B_e A_e^\ast$. The comparison between different encounters would be lost.
+
+For the related group-valued result, where reverse travel uses the inverse, see M. Cavaleri and A. Donno, “On cospectrality of gain graphs” (2022), Theorem 3.3. The out-and-back step above handles the adjoint convention.
+
+### When a scalar reading suffices
+
+For a complex two-by-two matrix $M$ write $\tau(M)=\operatorname{tr}(M)/2$. There are two questions. Can one compare two routes with the same endpoints? Can one compare two entire descriptions of a graph?
+
+**Two routes.** Let $P,Q$ be their matrix products. Expanding the sum of squared absolute values of the entries of $P-Q$ gives
+
+$$
+\frac{1}{2}\lVert P-Q\rVert_F^2
+=\tau(P^\ast P)+\tau(Q^\ast Q)-2\operatorname{Re}\tau(Q^\ast P).
+$$
+
+Each term on the right comes from a closed walk. If both products are unitary, the first two terms each equal one. Thus $P=Q$ exactly when $\tau(Q^\ast P)=1$. Outside that case the two self-comparisons in the formula matter.
+
+**A family of matrices.** Two indexed families of complex two-by-two matrices are related by a single unitary conjugation exactly when they have the same complex $\tau$ on all corresponding products of one, two and three letters. A letter is a family member or its adjoint. Order matters and repetitions are allowed.
+
+**Proof.** Unitary conjugation preserves all these traces. For the converse, replace each $M$ by its two Hermitian parts $(M+M^\ast)/2$ and $(M-M^\ast)/(2i)$. Multilinearity gives equality of the corresponding traces through length three for this enlarged Hermitian family.
+
+Every Hermitian two-by-two matrix is uniquely $aI+S(v)$, where $a$ is real, $v=(x,y,z)$ is real and
+
+$$
+S(v)=\begin{pmatrix}z&x-iy\\ x+iy&-z\end{pmatrix}.
+$$
+
+The single readings give $a$. Subtracting these scalar parts leaves the corresponding product readings of the traceless matrices. Direct multiplication gives
+
+$$
+S(v)S(w)=(v\cdot w)I+iS(v\times w).
+$$
+
+Hence the double readings give $v\cdot w$ and the triple readings give $i(v\times w)\cdot u$. The first data fix all inner products. The second fix the sign of every nonzero oriented volume.
+
+Equal inner products make the correspondence of vectors a linear isometry on their spans. Indeed, any finite linear combination has the same squared length on both sides, so every linear relation is preserved. In dimension three a nonzero triple product forces the isometry to preserve orientation. In smaller dimension we can choose the action on the orthogonal complement to give an orientation-preserving extension.
+
+To see why this rotation comes from one unitary, decompose it into plane reflections through the origin. Reflect the image of a basis vector onto that vector using the plane perpendicular to their difference, skipping the reflection if they coincide. Continue in the orthogonal complement of the fixed vectors. The total number of reflections is even because the determinant is positive. For a unit normal $n$, the product formula shows that $S(n)$ is unitary and
+
+$$
+S(n)S(v)S(n)^\ast=S\big(2(n\cdot v)n-v\big).
+$$
+
+This action on $v$ is the negative of the plane reflection. The minus signs cancel in pairs. The product of the corresponding unitaries therefore implements the rotation on every vector at once. Adding back the scalar parts and recombining the Hermitian parts proves the assertion. $\square$
+
+The third reading has a visible role. Reflect three orthonormal vectors in a plane and take their matrices $S(v)$. All individual and pair readings are unchanged, while the ordered triple reading changes sign.
+
+**The graph.** Under the reachability assumption above, in size two it suffices that $\tau(A(c))=\tau(B(c))$ for every closed walk based at $o$. Apply the family result to the matrices of these walks. Adjoint means reversing a walk, and any ordered product is again the product of a based closed walk by concatenating in the appropriate order. The common unitary then gives the vertex coordinate changes by the preceding theorem. Conversely, these changes preserve every such reading. The length bound of three concerns products of family members. A single member may already describe a walk of arbitrary length.
+
+For the classical trace invariants of two-by-two matrices, see H. Kraft and C. Procesi, *Classical Invariant Theory*, the discussion of simultaneous conjugation.
+
+### A sign fixed by the spectrum
+
+A single return along the same path gives a positive semidefinite matrix $P^\ast P$. More generally, consider any nonzero positive semidefinite Hermitian matrix $H$ of size $n$ and rank $r$. Its spectrum is independent of the choice of orthonormal coordinates. How much does its rank alone tell us about that spectrum?
+
+**Theorem.** If $2r<n$, the third central moment of the eigenvalues, counted with multiplicity, is strictly positive. Equivalently,
+
+$$
+\operatorname{tr}\left(\left(H-\frac{\operatorname{tr} H}{n}I\right)^3\right)>0.
+$$
+
+**Proof.** By the spectral theorem the eigenvalues $v_1,\ldots,v_n$ are nonnegative, with exactly $r$ positive. Set $a=\sum_i v_i$, $b=\sum_i v_i^2$ and $c=\sum_i v_i^3$. Both $a$ and $b$ are positive. Cauchy-Schwarz on the positive entries gives $a^2\le rb$. Applied to the vectors with entries $\sqrt{v_i}$ and $v_i^{3/2}$, it gives $b^2\le ac$. Thus $nb>2a^2$ and
+
+$$
+a(n^2c-3nab+2a^3)
+\ \ge\ n^2b^2-3na^2b+2a^4
+=(nb-a^2)(nb-2a^2)>0.
+$$
+
+Expanding the centered cubes gives
+
+$$
+\sum_i(v_i-a/n)^3=\frac{n^2c-3nab+2a^3}{n^2}>0.
+$$
+
+Dividing by $n$ gives the third central moment. At the boundary $2r=n$, equal numbers of zeros and ones give opposite centered values in equal numbers, so the strict conclusion can fail. $\square$
+
+For a more general skewness bound see D. J. Meer and E. R. Weeks, “Bounded distributions place limits on skewness and larger moments” (2024), doi:10.1371/journal.pone.0297862.
+
+### Scope of the physical interpretation
+
+The local histories recover an order up to the specified swaps. The closed walks recover a matrix description up to the specified coordinate changes. Both results depend on what the participants can distinguish and what their accounts retain. Establishing that a physical exchange supplies those data is a separate question. In particular, agreement of two transports is a statement about the model. Identifying it with agreement about the meaning of an event, or with a shared experience of that event, requires further evidence.
 
 ## License
 
