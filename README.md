@@ -2,16 +2,30 @@
 
 Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point discrete Fourier wave algebra, fundamental physics modules, and physical bond-ledger ethics core, together with an offline Python commitment protocol for prospective blind benchmarks. Published by the Recognition Physics Institute.
 
-[What an exchange history determines](#what-an-exchange-history-determines) gives written proofs about local order, closed walks and the information in a spectrum. These proofs are separate from the Lean module counts and audit below.
+[What an exchange history determines](#what-an-exchange-history-determines) gives written proofs about local order, closed walks and the information in a spectrum. The corresponding [Lean proofs](RecognitionPhysics/Exchange) are included in the audit.
 
 ## Verification summary
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 3,349 constants across 47 library modules (2,281 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 7,859 constants across 134 library modules (5,453 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 344 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 373 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+
+## Where to start
+
+**Why this scale and this cost?** [Golden scaling](RecognitionPhysics/Foundation/GoldenScaling.lean) starts from an additive reading, preservation of positive comparisons and an initial costly join. It derives the common ratio and the additive relation that fix it. [Native reporting](RecognitionPhysics/Foundation/NativeReporting.lean) starts with a function whose values agree with the specified apparatus on ratios of positive integers. With continuity on the positive axis and the unit calibration, the function must equal `Jcost`. The final theorem explains why the continuity premise matters. Changing the value at one positive irrational leaves all the literal reports intact.
+
+**Which differences can a participant observe?** [Local histories](RecognitionPhysics/Exchange/Histories.lean) characterize histories up to interchanging disjoint events. [Closed walks](RecognitionPhysics/Exchange/Walks.lean) determine coordinate equivalence under a reachability condition. There must be an invertible path product from the base to each vertex in the first assignment. The [two-dimensional trace argument](RecognitionPhysics/Exchange/Traces.lean) gives a [scalar criterion](RecognitionPhysics/Exchange/Corollary.lean). The [third central moment](RecognitionPhysics/Exchange/SpectralMoment.lean) has a strict sign for a nonzero positive semidefinite matrix whose rank is less than half the dimension.
+
+**When do decisions determine an entire state?** For a trace-preserving finite quantum channel, [the recovery theorem](RecognitionPhysics/Consciousness/SupremumConsequentialDecisionRecovery.lean) specifies which pairs of states must retain their optimal calibrated scores. The contrast must be nonzero. For a qubit, two decisions suffice. The [recovery channel](RecognitionPhysics/Consciousness/FiniteRecoveryChannel.lean) works with every finite reference, including when the input and reference are correlated. The proof takes the quantum carrier and the scoring model as premises. It leaves the experiential interpretation open.
+
+**How do exchanges affect people?** [Physical effects](RecognitionPhysics/Ethics/Effects.lean) relates two successive changes in incident cost and a signed flow change to the active bonds of the ledger. The observations range over all relevant participant and bond pairs. For a supplied comparison profile, the economic transition gives the same physical ledger as the ethical action. Deriving that profile for a particular exchange is a separate question. See also [resource dynamics](RecognitionPhysics/Economics/Foundation/ResourceDynamics.lean) and [composition of virtues](RecognitionPhysics/Ethics/VirtueComposition.lean).
+
+**What can boundary data determine?** In [two cells sharing a face](RecognitionPhysics/Holography/CellGluedPair.lean), three exterior parities determine the interior parity because every vertex away from the shared face appears twice. The [finite entropy bound](RecognitionPhysics/Information/FiniteEntropyBound.lean) and [cosmological cell model](RecognitionPhysics/Cosmology/FiniteCellBoundary.lean) give separate results with their own assumptions.
+
+The library also includes [stationary phase integrals](RecognitionPhysics/Gravity/SevenGaps/Title1StationaryPhaseFresnel.lean), [exchange positivity](RecognitionPhysics/QFT/ExchangePositivity.lean), [gauge actions](RecognitionPhysics/Unification/NativeExteriorGaugeAction.lean), [spectral limits](RecognitionPhysics/Thermodynamics/NativeChargeWeakConvergence.lean), [mass and spectral evolution](RecognitionPhysics/Masses/JointPositiveTransferGroup.lean), [distance geometry](RecognitionPhysics/Geometry/CayleyMengerN.lean) and [positive eigendirections](RecognitionPhysics/Mathematics/PerronEigendirection.lean). The [fine-structure calculations](RecognitionPhysics/Constants/FineStructureFourLoopAudit.lean) and [entropy per photon](RecognitionPhysics/Cosmology/EntropyPerPhoton.lean) use explicit inputs. Their conclusions depend on those inputs. The [audit manifest](audit/manifest.json) lists every module and the exact axiom dependencies of the selected results.
 
 ## Contents
 
@@ -54,7 +68,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 47 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 134 modules plus the audit module
 lake exe cache get
 lake build
 

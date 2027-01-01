@@ -478,3 +478,47 @@ end DFT8
 #print axioms RecognitionPhysics.Physics.Gravity.stationary_iff_ricci_zero
 #print axioms RecognitionPhysics.Physics.Gravity.minkowski_stationary
 #print axioms RecognitionPhysics.Physics.Gravity.curvedLorentzian_not_stationary
+
+/-! ## Cost and scale -/
+
+#print axioms RecognitionPhysics.Foundation.GoldenScaling.framework_scales_phi
+#print axioms RecognitionPhysics.Foundation.GoldenScaling.similarity_of_additive_reading
+#print axioms RecognitionPhysics.Foundation.GoldenScaling.initialCostlyJoin_additive
+#print axioms RecognitionPhysics.Foundation.NativeReporting.recognition_science_unit_reporting
+#print axioms RecognitionPhysics.Foundation.NativeReporting.reported_normalized_cost_eq_jcost
+#print axioms RecognitionPhysics.Foundation.NativeReporting.native_reporting_allows_irrational_alteration
+#print axioms RecognitionPhysics.Cost.TraceRationalExponent.exponent_is_positive_integer
+
+/-! ## Exchange histories and spectra -/
+
+#print axioms RecognitionPhysics.Exchange.Histories.swapEquiv_iff_localHistory_eq
+#print axioms RecognitionPhysics.Exchange.Walks.equivalent_iff_closedWalks
+#print axioms RecognitionPhysics.Exchange.Walks.equivalent_iff_closedWalkTraces
+#print axioms RecognitionPhysics.Exchange.Walks.routes_eq_iff
+#print axioms RecognitionPhysics.Exchange.Traces.unitary_iff_traces
+#print axioms RecognitionPhysics.Exchange.SpectralMoment.centered_trace_pos
+
+/-! ## Physical bonds and effects -/
+
+#print axioms RecognitionPhysics.Ethics.Effects.active_ledger_recovered
+#print axioms RecognitionPhysics.Ethics.Effects.effect_realizes
+#print axioms RecognitionPhysics.Ethics.Effects.net_harm_telescopes
+#print axioms RecognitionPhysics.Ethics.Effects.incidence_iff_two_probe_response
+
+/-! ## Decisions and finite quantum recovery -/
+
+#print axioms RecognitionPhysics.Consciousness.SupremumConsequentialDecisionRecovery.supremum_sharp_decision_recovery
+#print axioms RecognitionPhysics.Consciousness.SupremumConsequentialDecisionRecovery.two_qubit_consequence_suprema_fullRecovery
+#print axioms RecognitionPhysics.Consciousness.FiniteRecoveryChannel.fullRecoveryTarget_CPTP
+#print axioms RecognitionPhysics.Consciousness.FiniteDecisionRecoveryExamples.two_calibrated_qubit_decisions_fullRecovery
+#print axioms RecognitionPhysics.Consciousness.CalibratedDecisionRecovery.not_preserves_zero_contrast
+
+/-! ## Boundary data and quantum structure -/
+
+#print axioms RecognitionPhysics.Holography.CellGluedPair.seam_readable
+#print axioms RecognitionPhysics.Holography.CellGluedPair.seam_determined
+#print axioms RecognitionPhysics.QFT.ExchangePositivity.involution_eq_id_of_nonneg
+#print axioms RecognitionPhysics.Quantum.RecognitionFirst.NativeMassShellClock.lattice_clock_strict_slowing
+#print axioms RecognitionPhysics.Quantum.PureTwoQubit.EntropyConcurrence.pure_two_qubit_entropy_positive_unconditional
+#print axioms RecognitionPhysics.ConstantsOfNature.NeutrinoReadout.endpoint_and_gaps_injective
+#print axioms RecognitionPhysics.Masses.JointPositiveTransferGroup.spectral_pairing_conserved

@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 47 modules depends on",
+    "Two claims are checked. First, every constant declared across all 134 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 47,
-    "constants": 3349,
-    "theorems": 2281,
+    "modules": 134,
+    "constants": 7859,
+    "theorems": 5453,
     "union_axioms": 3
   },
   "modules": [
@@ -67,7 +67,94 @@
     "RecognitionPhysics.Physics.MassTable",
     "RecognitionPhysics.Physics.Motion",
     "RecognitionPhysics.Physics.Standalone",
-    "RecognitionPhysics.Spectral.DFT8"
+    "RecognitionPhysics.Spectral.DFT8",
+    "RecognitionPhysics.Consciousness.CalibratedDecisionRecovery",
+    "RecognitionPhysics.Consciousness.ConsequentialDecisionRecovery",
+    "RecognitionPhysics.Consciousness.FiniteDecisionFamily",
+    "RecognitionPhysics.Consciousness.FiniteDecisionRecovery",
+    "RecognitionPhysics.Consciousness.FiniteDecisionRecoveryExamples",
+    "RecognitionPhysics.Consciousness.FiniteRecoveryChannel",
+    "RecognitionPhysics.Consciousness.JointRecordRecovery",
+    "RecognitionPhysics.Consciousness.KrausScalarGramRecovery",
+    "RecognitionPhysics.Consciousness.ParticipantEffectSpanBoundary",
+    "RecognitionPhysics.Consciousness.PerfectEffectRecovery",
+    "RecognitionPhysics.Consciousness.PositiveFrequencyQuadratureUniqueness",
+    "RecognitionPhysics.Consciousness.SharpDecisionRecovery",
+    "RecognitionPhysics.Consciousness.SpectralKrausNormalization",
+    "RecognitionPhysics.Consciousness.SupremumConsequentialDecisionRecovery",
+    "RecognitionPhysics.Consciousness.SupremumDecisionRecovery",
+    "RecognitionPhysics.Constants.FineStructureFourLoopAudit",
+    "RecognitionPhysics.Constants.FineStructureOnTheRecord",
+    "RecognitionPhysics.ConstantsOfNature.NativeSemiboundedFormCompletion",
+    "RecognitionPhysics.ConstantsOfNature.NeutrinoReadout",
+    "RecognitionPhysics.Cosmology.EntropyPerPhoton",
+    "RecognitionPhysics.Cosmology.FiniteCellBoundary",
+    "RecognitionPhysics.Cost.RawContactTail",
+    "RecognitionPhysics.Cost.RealTraceRoot",
+    "RecognitionPhysics.Cost.TraceRationalExponent",
+    "RecognitionPhysics.Economics.Foundation.ResourceDynamics",
+    "RecognitionPhysics.Economics.Recognition.FreeUnit",
+    "RecognitionPhysics.Ethics.DecisionRecoveryAlgebra",
+    "RecognitionPhysics.Ethics.Effects",
+    "RecognitionPhysics.Ethics.OperationalEffectClosure",
+    "RecognitionPhysics.Ethics.SigmaEquilibrationAsDrive",
+    "RecognitionPhysics.Ethics.VirtueComposition",
+    "RecognitionPhysics.Exchange.Corollary",
+    "RecognitionPhysics.Exchange.Histories",
+    "RecognitionPhysics.Exchange.SpectralMoment",
+    "RecognitionPhysics.Exchange.Traces",
+    "RecognitionPhysics.Exchange.Walks",
+    "RecognitionPhysics.Foundation.CoupledRecognitionCores",
+    "RecognitionPhysics.Foundation.GoldenScaling",
+    "RecognitionPhysics.Foundation.LineKeepingUnitaries",
+    "RecognitionPhysics.Foundation.NativeCurrentQuantumInstrument",
+    "RecognitionPhysics.Foundation.NativePhotonSectorOperator",
+    "RecognitionPhysics.Foundation.NativePositiveSpectralCut",
+    "RecognitionPhysics.Foundation.NativeReporting",
+    "RecognitionPhysics.Foundation.NativeSelfAdjointResolvent",
+    "RecognitionPhysics.Foundation.PreTemporalForcingOrder",
+    "RecognitionPhysics.Geometry.CayleyMengerN",
+    "RecognitionPhysics.Geometry.CayleyMengerPolynomial",
+    "RecognitionPhysics.Gravity.SevenGaps.CompactSourcePZeroWeights",
+    "RecognitionPhysics.Gravity.SevenGaps.LedgerCountedConvergence",
+    "RecognitionPhysics.Gravity.SevenGaps.LocalDiscreteTimeParity",
+    "RecognitionPhysics.Gravity.SevenGaps.Title1DGravHypLinear",
+    "RecognitionPhysics.Gravity.SevenGaps.Title1DMoments",
+    "RecognitionPhysics.Gravity.SevenGaps.Title1DPinchCauchy",
+    "RecognitionPhysics.Gravity.SevenGaps.Title1QuantumGaussian",
+    "RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel",
+    "RecognitionPhysics.Holography.CellGluedPair",
+    "RecognitionPhysics.Holography.HorizonOneSidedCut",
+    "RecognitionPhysics.Holography.InfiniteChainSeamLocation",
+    "RecognitionPhysics.Holography.LatticeCauchyShadowIdentity",
+    "RecognitionPhysics.Information.FiniteEntropyBound",
+    "RecognitionPhysics.Information.HelmholtzDecomposition",
+    "RecognitionPhysics.Information.NESSConditionalIndependenceMeasure",
+    "RecognitionPhysics.Masses.FluxRecoil",
+    "RecognitionPhysics.Masses.JointPositiveTransferGroup",
+    "RecognitionPhysics.Masses.ReturnClockArithmetic",
+    "RecognitionPhysics.Mathematics.PerronEigendirection",
+    "RecognitionPhysics.Physics.HandCount.Triangle",
+    "RecognitionPhysics.Physics.HeldLevels.Whole",
+    "RecognitionPhysics.Physics.Running.Carry",
+    "RecognitionPhysics.Physics.ThreeMirrors.Survival",
+    "RecognitionPhysics.Physics.WeakRead.Turn",
+    "RecognitionPhysics.Physics.WholeSteps.OneLoop",
+    "RecognitionPhysics.QFT.ExchangePositivity",
+    "RecognitionPhysics.Quantum.HilbertFiberOperators",
+    "RecognitionPhysics.Quantum.OpenPosting.Basic",
+    "RecognitionPhysics.Quantum.PureTwoQubit.EntropyConcurrence",
+    "RecognitionPhysics.Quantum.RecognitionFirst.LocalizedWeylRefinement",
+    "RecognitionPhysics.Quantum.RecognitionFirst.NativeMassShellClock",
+    "RecognitionPhysics.Quantum.SuGeneration",
+    "RecognitionPhysics.Thermodynamics.NativeChargeLogMomentLimit",
+    "RecognitionPhysics.Thermodynamics.NativeChargeSpectralGoldenRule",
+    "RecognitionPhysics.Thermodynamics.NativeChargeWeakConvergence",
+    "RecognitionPhysics.Unification.NativeBlockGaugeCommutant",
+    "RecognitionPhysics.Unification.NativeExteriorChargeSelection",
+    "RecognitionPhysics.Unification.NativeExteriorGaugeAction",
+    "RecognitionPhysics.Unification.NativeGaugeCocycleRigidity",
+    "RecognitionPhysics.Unification.NativeSharedClockCoupling"
   ],
   "declarations": [
     {
@@ -3138,6 +3225,263 @@
         "propext"
       ],
       "group": "Fundamental physics: calibration-free Born forcing, premise independence, J-cost Gibbs bridge, and DFT-8 Parseval"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.GoldenScaling.framework_scales_phi",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cost and scale"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.GoldenScaling.similarity_of_additive_reading",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cost and scale"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.GoldenScaling.initialCostlyJoin_additive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cost and scale"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.NativeReporting.recognition_science_unit_reporting",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cost and scale"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.NativeReporting.reported_normalized_cost_eq_jcost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cost and scale"
+    },
+    {
+      "name": "RecognitionPhysics.Foundation.NativeReporting.native_reporting_allows_irrational_alteration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cost and scale"
+    },
+    {
+      "name": "RecognitionPhysics.Cost.TraceRationalExponent.exponent_is_positive_integer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Cost and scale"
+    },
+    {
+      "name": "RecognitionPhysics.Exchange.Histories.swapEquiv_iff_localHistory_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exchange histories and spectra"
+    },
+    {
+      "name": "RecognitionPhysics.Exchange.Walks.equivalent_iff_closedWalks",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exchange histories and spectra"
+    },
+    {
+      "name": "RecognitionPhysics.Exchange.Walks.equivalent_iff_closedWalkTraces",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exchange histories and spectra"
+    },
+    {
+      "name": "RecognitionPhysics.Exchange.Walks.routes_eq_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exchange histories and spectra"
+    },
+    {
+      "name": "RecognitionPhysics.Exchange.Traces.unitary_iff_traces",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exchange histories and spectra"
+    },
+    {
+      "name": "RecognitionPhysics.Exchange.SpectralMoment.centered_trace_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exchange histories and spectra"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Effects.active_ledger_recovered",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical bonds and effects"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Effects.effect_realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical bonds and effects"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Effects.net_harm_telescopes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical bonds and effects"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.Effects.incidence_iff_two_probe_response",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical bonds and effects"
+    },
+    {
+      "name": "RecognitionPhysics.Consciousness.SupremumConsequentialDecisionRecovery.supremum_sharp_decision_recovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Decisions and finite quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Consciousness.SupremumConsequentialDecisionRecovery.two_qubit_consequence_suprema_fullRecovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Decisions and finite quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Consciousness.FiniteRecoveryChannel.fullRecoveryTarget_CPTP",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Decisions and finite quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Consciousness.FiniteDecisionRecoveryExamples.two_calibrated_qubit_decisions_fullRecovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Decisions and finite quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Consciousness.CalibratedDecisionRecovery.not_preserves_zero_contrast",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Decisions and finite quantum recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Holography.CellGluedPair.seam_readable",
+      "axioms": [
+        "propext"
+      ],
+      "group": "Boundary data and quantum structure"
+    },
+    {
+      "name": "RecognitionPhysics.Holography.CellGluedPair.seam_determined",
+      "axioms": [
+        "propext"
+      ],
+      "group": "Boundary data and quantum structure"
+    },
+    {
+      "name": "RecognitionPhysics.QFT.ExchangePositivity.involution_eq_id_of_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Boundary data and quantum structure"
+    },
+    {
+      "name": "RecognitionPhysics.Quantum.RecognitionFirst.NativeMassShellClock.lattice_clock_strict_slowing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Boundary data and quantum structure"
+    },
+    {
+      "name": "RecognitionPhysics.Quantum.PureTwoQubit.EntropyConcurrence.pure_two_qubit_entropy_positive_unconditional",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Boundary data and quantum structure"
+    },
+    {
+      "name": "RecognitionPhysics.ConstantsOfNature.NeutrinoReadout.endpoint_and_gaps_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Boundary data and quantum structure"
+    },
+    {
+      "name": "RecognitionPhysics.Masses.JointPositiveTransferGroup.spectral_pairing_conserved",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Boundary data and quantum structure"
     }
   ]
 }
