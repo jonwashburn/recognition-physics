@@ -1227,6 +1227,16 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Constants.ScaleReconstruction,
     `RecognitionPhysics.Derivation.Constants.ThermalCalibration,
     `RecognitionPhysics.Derivation.Constants.UnitQuotient,
+    `RecognitionPhysics.Derivation.Constants.AlphaFormulaResiduals,
+    `RecognitionPhysics.Derivation.Constants.AlphaInputIntervals,
+    `RecognitionPhysics.Derivation.Constants.AlphaSeriesFreedom,
+    `RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant,
+    `RecognitionPhysics.Derivation.Constants.ElectronRungExclusion,
+    `RecognitionPhysics.Derivation.Constants.ElectronScaleTest,
+    `RecognitionPhysics.Derivation.Constants.ElectronUnitConventions,
+    `RecognitionPhysics.Derivation.Constants.FineStructureJointFit,
+    `RecognitionPhysics.Derivation.Constants.MassLadderResiduals,
+    `RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]

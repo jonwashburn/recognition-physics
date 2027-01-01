@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1213 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1223 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1213,
-    "constants": 35868,
-    "theorems": 26163,
+    "modules": 1223,
+    "constants": 36045,
+    "theorems": 26323,
     "union_axioms": 3
   },
   "modules": [
@@ -1233,7 +1233,17 @@
     "RecognitionPhysics.Derivation.Constants.NormalizationCalibration",
     "RecognitionPhysics.Derivation.Constants.ScaleReconstruction",
     "RecognitionPhysics.Derivation.Constants.ThermalCalibration",
-    "RecognitionPhysics.Derivation.Constants.UnitQuotient"
+    "RecognitionPhysics.Derivation.Constants.UnitQuotient",
+    "RecognitionPhysics.Derivation.Constants.AlphaFormulaResiduals",
+    "RecognitionPhysics.Derivation.Constants.AlphaInputIntervals",
+    "RecognitionPhysics.Derivation.Constants.AlphaSeriesFreedom",
+    "RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant",
+    "RecognitionPhysics.Derivation.Constants.ElectronRungExclusion",
+    "RecognitionPhysics.Derivation.Constants.ElectronScaleTest",
+    "RecognitionPhysics.Derivation.Constants.ElectronUnitConventions",
+    "RecognitionPhysics.Derivation.Constants.FineStructureJointFit",
+    "RecognitionPhysics.Derivation.Constants.MassLadderResiduals",
+    "RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility"
   ],
   "declarations": [
     {
@@ -5619,6 +5629,204 @@
         "propext"
       ],
       "group": "Time, energy and standards"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility.exact_pair_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility.exact_pair_forces_tick",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility.sharp_fixed_tick_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ElectronScaleTest.exact_calibration_mass_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant.calibration_cancels",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant.native_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant.reference_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant.no_joint_calibration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ElectronRungExclusion.best_rung",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ElectronRungExclusion.no_choice_of_rung",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ElectronUnitConventions.no_counted_calibration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassLadderResiduals.proton_electron_best",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassLadderResiduals.electron_muon_best",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassLadderResiduals.no_common_ladder",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Physical interpretation and dimensionless ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaInputIntervals.exponential_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling formulas and their inputs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaFormulaResiduals.opposite_signs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling formulas and their inputs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaFormulaResiduals.signed_width_intervals",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling formulas and their inputs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaSeriesFreedom.any_limit_after_prefix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling formulas and their inputs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaSeriesFreedom.distinct_limit_with_same_prefix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling formulas and their inputs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FineStructureJointFit.unit_width_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling formulas and their inputs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FineStructureJointFit.sharp_joint_fit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling formulas and their inputs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FineStructureJointFit.least_joint_width",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Inverse coupling formulas and their inputs"
     }
   ]
 }

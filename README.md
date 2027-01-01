@@ -8,12 +8,49 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 35,868 constants across 1213 library modules (26,163 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 36,045 constants across 1223 library modules (26,323 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 491 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 513 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**Can gravity, reduced action and the assigned electron mass share a
+calibration?** [The units cancel](RecognitionPhysics/Derivation/Constants/ElectronGravityInvariant.lean)
+in Gm²/(ℏc). With the native definitions and m = E φ², this gives
+φ⁴/(4 log 2), between 2.47209 and 2.47210. The value from the
+[supplied inputs](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean)
+lies between 1.7516 × 10⁻⁴⁵ and 1.7520 × 10⁻⁴⁵. This comparison allows
+G to vary by three listed uncertainty units, fixes the electron mass
+at the listed value and varies reduced action from its rounded value
+through h/(2π). It excludes this simultaneous interpretation. Assigning
+a real number to a mass level leaves its physical identification open.
+
+* [Fitting action and gravity](RecognitionPhysics/Derivation/Constants/NativeScaleCompatibility.lean)
+  at their central values fixes the scales. The resulting
+  [mass](RecognitionPhysics/Derivation/Constants/ElectronScaleTest.lean)
+  is between 3.7565 × 10²² and 3.7566 × 10²² times the reference.
+  [Changing units](RecognitionPhysics/Derivation/Constants/ElectronUnitConventions.lean)
+  consistently leaves the dimensionless test unchanged.
+* [All integer exponents](RecognitionPhysics/Derivation/Constants/ElectronRungExclusion.lean)
+  in m = E φʳ fail the same test. The closest coupling occurs at
+  r = −106 and exceeds the reference by 1.90% to 1.94%. In a separate
+  [mass ratio test](RecognitionPhysics/Derivation/Constants/MassLadderResiduals.lean),
+  the nearest integer powers of φ miss the proton to electron and
+  electron to muon ratios by about 20.20% and 3.90%, respectively.
+* [The exponential formula](RecognitionPhysics/Derivation/Constants/AlphaInputIntervals.lean)
+  for the inverse fine-structure constant gives a value between
+  137.0367660070 and 137.0367660072. The
+  [two additive formulas](RecognitionPhysics/Derivation/Constants/AlphaFormulaResiduals.lean)
+  apply the same correction with opposite signs. Both give values below
+  the supplied 137.035999177. With an unrestricted tail,
+  [the series can reach any target](RecognitionPhysics/Derivation/Constants/AlphaSeriesFreedom.lean)
+  after any fixed finite prefix. A predictive series would need an
+  independent rule for those terms.
+* The [two-input fit](RecognitionPhysics/Derivation/Constants/FineStructureJointFit.lean)
+  starts from the measured inverse coupling. It determines exactly which
+  inputs bring both alternatives within one propagated width. Interpreting
+  the widths statistically would require an additional error model.
 
 **What can two readings determine?** With the speed of light fixed, two
 unit readings determine the time and energy scales exactly when the
@@ -133,7 +170,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1213 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1223 modules plus the audit module
 lake exe cache get
 lake build
 

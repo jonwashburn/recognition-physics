@@ -1211,6 +1211,16 @@ import RecognitionPhysics.Derivation.Constants.NormalizationCalibration
 import RecognitionPhysics.Derivation.Constants.ScaleReconstruction
 import RecognitionPhysics.Derivation.Constants.ThermalCalibration
 import RecognitionPhysics.Derivation.Constants.UnitQuotient
+import RecognitionPhysics.Derivation.Constants.AlphaFormulaResiduals
+import RecognitionPhysics.Derivation.Constants.AlphaInputIntervals
+import RecognitionPhysics.Derivation.Constants.AlphaSeriesFreedom
+import RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant
+import RecognitionPhysics.Derivation.Constants.ElectronRungExclusion
+import RecognitionPhysics.Derivation.Constants.ElectronScaleTest
+import RecognitionPhysics.Derivation.Constants.ElectronUnitConventions
+import RecognitionPhysics.Derivation.Constants.FineStructureJointFit
+import RecognitionPhysics.Derivation.Constants.MassLadderResiduals
+import RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility
 
 /-!
 # Recognition Physics
@@ -1244,5 +1254,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1213 modules and every headline theorem.
+1223 modules and every headline theorem.
 -/

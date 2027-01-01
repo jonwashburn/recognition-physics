@@ -674,3 +674,29 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Constants.DisplayAgreement.anchored_bound
 #print axioms RecognitionPhysics.Derivation.Constants.UnitQuotient.unique_speed_function
 #print axioms RecognitionPhysics.Derivation.Constants.ThermalCalibration.thermal_match_iff
+
+/- Physical interpretation and dimensionless ratios -/
+#print axioms RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility.exact_pair_exists
+#print axioms RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility.exact_pair_forces_tick
+#print axioms RecognitionPhysics.Derivation.Constants.NativeScaleCompatibility.sharp_fixed_tick_error
+#print axioms RecognitionPhysics.Derivation.Constants.ElectronScaleTest.exact_calibration_mass_interval
+#print axioms RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant.calibration_cancels
+#print axioms RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant.native_interval
+#print axioms RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant.reference_interval
+#print axioms RecognitionPhysics.Derivation.Constants.ElectronGravityInvariant.no_joint_calibration
+#print axioms RecognitionPhysics.Derivation.Constants.ElectronRungExclusion.best_rung
+#print axioms RecognitionPhysics.Derivation.Constants.ElectronRungExclusion.no_choice_of_rung
+#print axioms RecognitionPhysics.Derivation.Constants.ElectronUnitConventions.no_counted_calibration
+#print axioms RecognitionPhysics.Derivation.Constants.MassLadderResiduals.proton_electron_best
+#print axioms RecognitionPhysics.Derivation.Constants.MassLadderResiduals.electron_muon_best
+#print axioms RecognitionPhysics.Derivation.Constants.MassLadderResiduals.no_common_ladder
+
+/- Inverse coupling formulas and their inputs -/
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaInputIntervals.exponential_interval
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaFormulaResiduals.opposite_signs
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaFormulaResiduals.signed_width_intervals
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaSeriesFreedom.any_limit_after_prefix
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaSeriesFreedom.distinct_limit_with_same_prefix
+#print axioms RecognitionPhysics.Derivation.Constants.FineStructureJointFit.unit_width_iff
+#print axioms RecognitionPhysics.Derivation.Constants.FineStructureJointFit.sharp_joint_fit
+#print axioms RecognitionPhysics.Derivation.Constants.FineStructureJointFit.least_joint_width
