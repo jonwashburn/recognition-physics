@@ -139,9 +139,9 @@ Each term on the right comes from a closed walk. If both products are unitary, t
 
 Every Hermitian two-by-two matrix is uniquely $aI+S(v)$, where $a$ is real, $v=(x,y,z)$ is real and
 
-$$
+```math
 S(v)=\begin{pmatrix}z&x-iy\\ x+iy&-z\end{pmatrix}.
-$$
+```
 
 The single readings give $a$. Subtracting these scalar parts leaves the corresponding product readings of the traceless matrices. Direct multiplication gives
 
@@ -171,13 +171,13 @@ For the classical trace invariants of two-by-two matrices, see H. Kraft and C. P
 
 A single return along the same path gives a positive semidefinite matrix $P^\ast P$. More generally, consider any nonzero positive semidefinite Hermitian matrix $H$ of size $n$ and rank $r$. Its spectrum is independent of the choice of orthonormal coordinates. How much does its rank alone tell us about that spectrum?
 
-**Theorem.** If $2r<n$, the third central moment of the eigenvalues, counted with multiplicity, is strictly positive. Equivalently,
+**Theorem.** If $2r\lt n$, the third central moment of the eigenvalues, counted with multiplicity, is strictly positive. Equivalently,
 
 $$
 \operatorname{tr}\left(\left(H-\frac{\operatorname{tr} H}{n}I\right)^3\right)>0.
 $$
 
-**Proof.** By the spectral theorem the eigenvalues $v_1,\ldots,v_n$ are nonnegative, with exactly $r$ positive. Set $a=\sum_i v_i$, $b=\sum_i v_i^2$ and $c=\sum_i v_i^3$. Both $a$ and $b$ are positive. Cauchy-Schwarz on the positive entries gives $a^2\le rb$. Applied to the vectors with entries $\sqrt{v_i}$ and $v_i^{3/2}$, it gives $b^2\le ac$. Thus $nb>2a^2$ and
+**Proof.** By the spectral theorem the eigenvalues $v_1,\ldots,v_n$ are nonnegative, with exactly $r$ positive. Set $a=\sum_i v_i$, $b=\sum_i v_i^2$ and $c=\sum_i v_i^3$. Both $a$ and $b$ are positive. Cauchy-Schwarz on the positive entries gives $a^2\le rb$. Applied to the vectors with entries $\sqrt{v_i}$ and $v_i^{3/2}$, it gives $b^2\le ac$. Thus $nb\gt 2a^2$ and
 
 $$
 a(n^2c-3nab+2a^3)
