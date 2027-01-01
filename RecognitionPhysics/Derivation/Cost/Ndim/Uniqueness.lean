@@ -1,0 +1,33 @@
+import RecognitionPhysics.Derivation.Cost.Ndim.Core
+
+namespace RecognitionPhysics.Derivation
+namespace Cost
+namespace Ndim
+
+def FactorsThrough {n : ℕ} (F : Vec n → ℝ) (α : Vec n) : Prop :=
+  ∃ G : ℝ → ℝ, ∀ x : Vec n, F x = G (aggregate α x)
+
+theorem forced_of_scalar_uniqueness {n : ℕ}
+    (F : Vec n → ℝ) (α : Vec n) (G : ℝ → ℝ)
+    (hfactor : ∀ x : Vec n, F x = G (aggregate α x))
+    (hscalar : ∀ {u : ℝ}, 0 < u → G u = Jcost u) :
+    ∀ x : Vec n, F x = JcostN α x := by
+  intro x
+  calc
+    F x = G (aggregate α x) := hfactor x
+    _ = Jcost (aggregate α x) := hscalar (aggregate_pos α x)
+    _ = JcostN α x := by simp [JcostN_eq_Jcost_aggregate]
+
+theorem forced_of_factorization {n : ℕ}
+    (F : Vec n → ℝ) (α : Vec n)
+    (hfac : FactorsThrough F α)
+    (hscalar_unique : ∀ G : ℝ → ℝ,
+      (∀ x : Vec n, F x = G (aggregate α x)) →
+      (∀ {u : ℝ}, 0 < u → G u = Jcost u)) :
+    ∀ x : Vec n, F x = JcostN α x := by
+  rcases hfac with ⟨G, hG⟩
+  exact forced_of_scalar_uniqueness F α G hG (hscalar_unique G hG)
+
+end Ndim
+end Cost
+end RecognitionPhysics.Derivation

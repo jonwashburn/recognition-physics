@@ -1,0 +1,2 @@
+import RecognitionPhysics.Derivation.Foundation.NativePhotonRawSlopeMultiplier
+import RecognitionPhysics.Derivation.Foundation.NativePhotonRawPhaseSlope

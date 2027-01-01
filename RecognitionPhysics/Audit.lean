@@ -569,3 +569,25 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.RecognitionFirst.SchwartzCanonicalOperators.maximal_canonical_commutator
 #print axioms RecognitionPhysics.Derivation.Quantum.OpenPosting.thirdOrder_single_record
 #print axioms RecognitionPhysics.Derivation.Quantum.TwoChannelLieClosure.mem_twoChannelAlgebra_iff
+
+/- What the calibration determines -/
+#print axioms RecognitionPhysics.Derivation.Cost.FunctionalEquation.composition_logCurvature_forces_jcost_unconditional
+#print axioms RecognitionPhysics.Derivation.Cost.uniform_split_cheapest
+#print axioms RecognitionPhysics.Derivation.Cost.Ndim.zero_cost_iff_aggregate_one
+#print axioms RecognitionPhysics.Derivation.Cost.Ndim.quadraticHessian_eq
+
+/- Mode locality and joint measurements -/
+#print axioms RecognitionPhysics.Derivation.Foundation.BornRuleForcing.modeLocal_born_unique
+#print axioms RecognitionPhysics.Derivation.Foundation.BornRuleForcing.mode_locality_load_bearing
+#print axioms RecognitionPhysics.Derivation.Foundation.BornLawCarrierScope.count_of_countable_reading
+#print axioms RecognitionPhysics.Derivation.Foundation.JointReadingIsCommuting.symmetricInvolutions_admitsJointReading_iff_comm
+#print axioms RecognitionPhysics.Derivation.Foundation.JointReadingIsCommuting.joint_reading_separates
+#print axioms RecognitionPhysics.Derivation.Verification.TwoOutcomeBorn.P_cos_eq
+#print axioms RecognitionPhysics.Derivation.Verification.TwoOutcomeBorn.P_sin_eq
+
+/- From occupation sectors to field operators -/
+#print axioms RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativePhotonExponentialGram.exponentialVector_inner
+#print axioms RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativePhotonExponentialSectorTotality.exponentialSectors_span_dense
+#print axioms RecognitionPhysics.Derivation.Quantum.RecognitionFirst.NativePhotonExponentialTotality.fullWeyl_comp
+#print axioms RecognitionPhysics.Derivation.Foundation.NativePhotonFiniteModeGround.exists_normalized_ground_of_number_coercivity
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeSelfAdjointProductLimit.bounded_dense_tendsto

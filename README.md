@@ -8,12 +8,18 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 13,695 constants across 383 library modules (9,835 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 19,689 constants across 660 library modules (14,627 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 408 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 424 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**Which assumption fixes a cost?** On positive arguments the [composition law and unit logarithmic curvature](RecognitionPhysics/Derivation/Cost/FunctionalEquationStrict.lean) determine the function. Both hypotheses matter. Given a fixed sum of logarithmic changes, [equal steps minimize the total cost](RecognitionPhysics/Derivation/Cost/JensenSplit.lean). In the [weighted model](RecognitionPhysics/Derivation/Cost/Ndim/Hessian.lean), the second derivative along a direction is the hyperbolic cosine of the weighted coordinate times the square of its directional change. Directions orthogonal to the weights contribute zero.
+
+**Why does locality matter for probabilities?** On eight modes, suppose one function of the magnitude of each amplitude gives that mode’s contribution to the total. With normalization and the stated two-branch calibration, the [result is the sum of squared magnitudes](RecognitionPhysics/Derivation/Foundation/BornRuleForcing.lean). The same file constructs a rule that passes the calibration, respects phases and adds over disjoint sets, yet differs on a mixed signal. Its weight for a mode can depend on the other modes. For [countably many orthogonal outcomes](RecognitionPhysics/Derivation/Foundation/BornLawCarrierScope.lean), finite dimension makes the support finite.
+
+**How do the field operators act on the whole space?** The inner product of two [exponential vectors](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativePhotonExponentialGram.lean) is the exponential of the one-particle inner product. The [sector density proof](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativePhotonExponentialSectorTotality.lean) feeds into the extension of the [Weyl operators](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativePhotonExponentialTotality.lean). Composing two displacements adds their arguments and multiplies the result by the stated phase. The [continuum calculation](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativeWeylStrongLimit.lean) gives the phase relating translation and modulation.
 
 **How does a self-adjoint operator generate motion?** The proofs construct the unitary flow by bounded approximations. They establish the [group law](RecognitionPhysics/Derivation/Foundation/NativeSelfAdjointFlowGroup.lean) on the whole space and [differentiate the orbit](RecognitionPhysics/Derivation/Foundation/NativeSelfAdjointFlowGenerator.lean) for a vector in the domain. The sign convention gives `i U(t) A x` as the derivative.
 
@@ -84,7 +90,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 383 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 660 modules plus the audit module
 lake exe cache get
 lake build
 
