@@ -3,26 +3,21 @@ import Mathlib
 /-!
 # Two numerical evaluations of the inverse fine-structure constant
 
-See *The Fine-Structure Constant from the Recognition Ledger*, v1.9.2,
-16 November 2026, sections 2.5, 3 and 4.
-https://recognitionphysics.org/publications/fine-structure-constant/FineStructureFromTheLedger-v1.9.2.pdf
+The formula uses a measured reference inverse coupling of 137.035999177.
+For stiffness K = 1.040396 and a count of eight, the cell value is
+8K = 8.323168. The two choices of reference cell value differ in how
+they treat contributions of equal length. Both are inputs.
 
-The two alternatives differ in where a contribution ends when two stretches
-have the same length. The paper reports both. The arithmetic below uses
-the central long-wave stiffness K = 1.040396 (reported uncertainty 0.000002)
-and a count of 8, giving 8K = 8.323168. The reference inverse coupling at
-rest is 137.035999177 (CODATA 2022 central value). The linear conversion
-uses the printed slope 0.0794553 directly. The rounded inputs to the
-paper's slope calculation give 10.888 / 137.036, about 0.07945357.
-The theorem does not identify that quotient with the supplied slope.
+The proofs use the slope 0.0794553 directly. The quotient of the rounded
+numbers 10.888 and 137.036 is about 0.07945357. The proof does not
+identify that quotient with the supplied slope.
 
-The reference cell values are 8.32381334 plus 0.00026390 or 0.00067978,
-respectively. Their quoted errors are 0.0005744 and 0.0005766.
-These numbers incorporate the paper's running and matching calculation
-with hadronic input 0.027821. The count, stiffness, reference values,
-slope and errors are supplied. The proofs evaluate the stated linear
-model at those inputs. They neither reproduce the running calculation
-nor choose a matching rule. The measurement enters the reference value.
+The two reference cell values are 8.32381334 plus 0.00026390 or
+0.00067978. Their supplied errors are 0.0005744 and 0.0005766.
+Only those two cell errors enter the uncertainty calculation. The
+proofs evaluate the linear model for a fixed stiffness, slope and
+reference inverse coupling. An independent prediction would also
+require a derivation of the inputs and a choice of matching rule.
 -/
 
 namespace RecognitionPhysics.Physics.FineStructure
@@ -61,8 +56,8 @@ def alphaInvSigmaV192First : ℝ := photonSigmaV192First / carrySlope
 def alphaInvSigmaV192Second : ℝ := photonSigmaV192Second / carrySlope
 
 /-- Dividing the two quoted cell errors by 0.0794553 puts the respective
-errors in (0.00715, 0.00725) and (0.00725, 0.00735). These are the paper's
-propagated errors, distinct from the rounding intervals above. -/
+errors in (0.00715, 0.00725) and (0.00725, 0.00735). These propagated
+errors differ from the rounding intervals above. -/
 theorem alphaInvSigmaV192_values :
     |alphaInvSigmaV192First - 72 / 10000| < 1 / 20000 ∧ |alphaInvSigmaV192Second - 73 / 10000| < 1 / 20000 := by
   unfold alphaInvSigmaV192First alphaInvSigmaV192Second photonSigmaV192First photonSigmaV192Second carrySlope
