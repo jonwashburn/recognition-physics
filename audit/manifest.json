@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 660 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1203 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 660,
-    "constants": 19689,
-    "theorems": 14627,
+    "modules": 1203,
+    "constants": 35667,
+    "theorems": 25983,
     "union_axioms": 3
   },
   "modules": [
@@ -680,7 +680,550 @@
     "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.WeylStepDensity",
     "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.WeylStepEmbedding",
     "RecognitionPhysics.Derivation.Quantum.RecognitionFirst.WeylStepL2",
-    "RecognitionPhysics.Derivation.Verification.TwoOutcomeBornCert"
+    "RecognitionPhysics.Derivation.Verification.TwoOutcomeBornCert",
+    "RecognitionPhysics.Derivation.Constants.AlphaExponentialForm",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaCheckpointRateBandCoverageProbe",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaCorrectionCorrespondenceProbe",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaFiniteBalanceBridgeProbe",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaIdentificationCriterion",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaInteractingResponseBridgeProbe",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.AlphaStatus",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.CalibrationForcing",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainNativeStepInternalMixing",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainPhotonGaussBoundedPerturbation",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainPhotonGaussDecomposedPerturbation",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainPhotonOccupationGenericConjugateAction",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainPhotonOccupationGenericConjugateSum",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainPhotonOccupationGenericIntertwining",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainPhotonOccupationGenericPerturbedFrame",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainPhotonOccupationGenericSingle",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainPhotonOccupationGenericSiteTransport",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ChainPulseSignAlgebra",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ClosingLoadEpsStability",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.CorrectedEqualStepDropDiminish",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.CouplingNormalizationOrbit",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.CouplingStrengthGenesis",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.KappaGammaIrreducibility",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.KappaStabilityNoGo",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.LnZKnifeEdge",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.LogDisplayLoadStability",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.LogDisplayTwoBudgetSumStability",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.LoopCertificate",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.PatternForcing",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ResidualLoadStability",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ResidualTarget",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ResponseWeights",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.ResummationForcing",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeamCandidateTest",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeamGrammar",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeamGrammarVerdict",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SecondMomentLoad",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeedDepthExclusion",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeedDepthNearPairL1Rate",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeedDepthNearPairRate",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeedMeasureTwoEdgeLipschitz",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeedSeam",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SpectralForcing",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.StrengthIdentificationTarget",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.U1Normalization",
+    "RecognitionPhysics.Derivation.Constants.AlphaGenesis.WalkSeedDepthEpsStability",
+    "RecognitionPhysics.Derivation.Constants.AlphaHigherOrder",
+    "RecognitionPhysics.Derivation.Constants.AlphaModelBounds",
+    "RecognitionPhysics.Derivation.Constants.AlphaPrecision",
+    "RecognitionPhysics.Derivation.Constants.BalanceApproxMinimizerStability",
+    "RecognitionPhysics.Derivation.Constants.BalanceApproxMinimizerTwoBudgetSum",
+    "RecognitionPhysics.Derivation.Constants.BoltzmannConstant",
+    "RecognitionPhysics.Derivation.Constants.Consistency",
+    "RecognitionPhysics.Derivation.Constants.CurvatureSpaceDerivation",
+    "RecognitionPhysics.Derivation.Constants.Derivation",
+    "RecognitionPhysics.Derivation.Constants.DimensionMatrix",
+    "RecognitionPhysics.Derivation.Constants.Dimensions",
+    "RecognitionPhysics.Derivation.Constants.ElectronRung",
+    "RecognitionPhysics.Derivation.Constants.EnergyCalibrationTarget",
+    "RecognitionPhysics.Derivation.Constants.EulerMascheroni",
+    "RecognitionPhysics.Derivation.Constants.ExtremumResidualStability",
+    "RecognitionPhysics.Derivation.Constants.FineStructureConstant",
+    "RecognitionPhysics.Derivation.Constants.GapWeight.Formula",
+    "RecognitionPhysics.Derivation.Constants.GapWeight.Projection",
+    "RecognitionPhysics.Derivation.Constants.GapWeight.ProjectionAlgebra",
+    "RecognitionPhysics.Derivation.Constants.GapWeight.ProjectionEquality",
+    "RecognitionPhysics.Derivation.Constants.GapWeightBounds",
+    "RecognitionPhysics.Derivation.Constants.GapWeightDerivation",
+    "RecognitionPhysics.Derivation.Constants.GravitationalConstant",
+    "RecognitionPhysics.Derivation.Constants.HartreeRydbergScoreCard",
+    "RecognitionPhysics.Derivation.Constants.ILG",
+    "RecognitionPhysics.Derivation.Constants.KDisplay",
+    "RecognitionPhysics.Derivation.Constants.KDisplayCore",
+    "RecognitionPhysics.Derivation.Constants.LambdaRecApproxRootStability",
+    "RecognitionPhysics.Derivation.Constants.LambdaRecBalanceStability",
+    "RecognitionPhysics.Derivation.Constants.LambdaRecDerivation",
+    "RecognitionPhysics.Derivation.Constants.MassRungComparison",
+    "RecognitionPhysics.Derivation.Constants.MassRungRatios",
+    "RecognitionPhysics.Derivation.Constants.PhiLadderDecoding",
+    "RecognitionPhysics.Derivation.Constants.PhiLadderFibonacci",
+    "RecognitionPhysics.Derivation.Constants.PhiLadderSeparation",
+    "RecognitionPhysics.Derivation.Constants.PhiTightBracket",
+    "RecognitionPhysics.Derivation.Constants.PlanckScaleMatching",
+    "RecognitionPhysics.Derivation.Constants.RSNativeUnits",
+    "RecognitionPhysics.Derivation.Constants.RSNovelMeasures",
+    "RecognitionPhysics.Derivation.Constants.RSUnitsHelpers",
+    "RecognitionPhysics.Derivation.Constants.ResidualNearApproximantDiameter",
+    "RecognitionPhysics.Derivation.Constants.SolidAngleExclusivity",
+    "RecognitionPhysics.Derivation.Constants.StrongCoupling",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeCompactLpFlattening",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeIndependentReservoir",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeIndependentReservoirEndpoint",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeNegativeSelfAdjointFlow",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeNestedImageFubini",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeOddRawGaussianLimits",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativePositiveSelfAdjointHeatBasic",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativePositiveSelfAdjointHeatDomain",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativePositiveSelfAdjointHeatLimit",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeRetainedHeatDuhamelCore",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeRetainedHeatPhaseVariationCore",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeRetainedSecondOrderedRecoveryCore",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeRetainedStrongDuhamelCore",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeSemiboundedFormCharacterization",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeSemiboundedFormLowerBound",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeSemiboundedFormOperator",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeSemiboundedFormRepresentation",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeSpatialGreenImaginary",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NativeSpatialInjectedResolvent",
+    "RecognitionPhysics.Derivation.Foundation.ArithmeticFromLogic",
+    "RecognitionPhysics.Derivation.Foundation.ArithmeticOf",
+    "RecognitionPhysics.Derivation.Foundation.AtomicForms",
+    "RecognitionPhysics.Derivation.Foundation.ClosedObservableFramework",
+    "RecognitionPhysics.Derivation.Foundation.CompactRecognitionBondCurrent",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.Counterexamples",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.CurvatureGate",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.DegreeExclusion",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.EntanglementGate",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.FactorizationForcing",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.FourthGate",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.Inevitability",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.LedgerFactorization",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.NecessityGates",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.Proof",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.RightAffineFromFactorization",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.Stability",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.TriangulatedProof",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.Ultimate",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.Unconditional",
+    "RecognitionPhysics.Derivation.Foundation.DAlembert.WLOGAlphaOne",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.CarrierRestSpectrum",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.ChainRate",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.ComplexPairTurn",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.EventVolume",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.GenerationTurn",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.HeldColumnRest",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.HeldCubicChart",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.HeldPairStill",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.HeldSelfRead",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.HeldStability",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.LeastCostTurns",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.LightAxis",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.LightMixing",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.NoFreePotential",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.OneHandTurn",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.PairRest",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.PlaceMirror",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.PotentialClimbs",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.PotentialPeak",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.PullIsPotential",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.RestedCarrierStatic",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.RowStrength",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.ScreenedFalls",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.ScreenedFromCost",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.ScreenedReach",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.StayAsHeldWeight",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.TailSummation",
+    "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.TurnPotentialSign",
+    "RecognitionPhysics.Derivation.Foundation.HeliumBoundedBelow",
+    "RecognitionPhysics.Derivation.Foundation.HeliumCertTools",
+    "RecognitionPhysics.Derivation.Foundation.HeliumCrude",
+    "RecognitionPhysics.Derivation.Foundation.HeliumCutoff",
+    "RecognitionPhysics.Derivation.Foundation.HeliumHamPoly",
+    "RecognitionPhysics.Derivation.Foundation.HeliumLineLaplacian",
+    "RecognitionPhysics.Derivation.Foundation.HeliumSlices",
+    "RecognitionPhysics.Derivation.Foundation.HeliumTrial13",
+    "RecognitionPhysics.Derivation.Foundation.HeliumTrialGlue",
+    "RecognitionPhysics.Derivation.Foundation.HeliumTrialIBP",
+    "RecognitionPhysics.Derivation.Foundation.HeliumUpper",
+    "RecognitionPhysics.Derivation.Foundation.HierarchyDynamics",
+    "RecognitionPhysics.Derivation.Foundation.HierarchyEmergence",
+    "RecognitionPhysics.Derivation.Foundation.HierarchyForcing",
+    "RecognitionPhysics.Derivation.Foundation.HierarchyMinimality",
+    "RecognitionPhysics.Derivation.Foundation.HierarchyRealization",
+    "RecognitionPhysics.Derivation.Foundation.HierarchyRealizationFromScale",
+    "RecognitionPhysics.Derivation.Foundation.HierarchyRealizationObstruction",
+    "RecognitionPhysics.Derivation.Foundation.HydrogenBoundAssembly",
+    "RecognitionPhysics.Derivation.Foundation.HydrogenFieldReg",
+    "RecognitionPhysics.Derivation.Foundation.HydrogenGap1D",
+    "RecognitionPhysics.Derivation.Foundation.HydrogenGapRadial",
+    "RecognitionPhysics.Derivation.Foundation.HydrogenLowerBound",
+    "RecognitionPhysics.Derivation.Foundation.HydrogenLowerBoundEps",
+    "RecognitionPhysics.Derivation.Foundation.HydrogenTrial",
+    "RecognitionPhysics.Derivation.Foundation.HydrogenTrialIntegrals",
+    "RecognitionPhysics.Derivation.Foundation.HydrogenUpperBound",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasCertificate",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasEnergy",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasIterated",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasKinetic",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasLogConstants",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasMoments",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasOuter",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasPlanar",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasPolyAlg",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasPolyIntegral",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasPolyList",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasSTU",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasSingularMoments",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasSix",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasSpatial",
+    "RecognitionPhysics.Derivation.Foundation.HylleraasTrial",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.AdditiveReading",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.AxisLight",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.AxisOrder",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.BodyDir",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.BodyFour",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.BodyIso",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.BodySize",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.BodySpeed",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.BondFlux",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.BondFluxStrain",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.CliffordTurn",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.CornerTransfer",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.CostAndRate",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.CrossLimit",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.CrossModes",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.CrossSpace",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.Departure",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.DiagOrder",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.FaceOrder",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.FiniteReach",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.FiniteReachLocal",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.FourStateDispersion",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.FourStateEnergy",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.FrequencySum",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.LightDir",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.LightGroup",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.LightGroupN",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.LightScales",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.OhmicBath",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.PairingWave",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.PlateChain",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.PlateExchange",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.PlatePull",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.PlateResponse",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.PlateSpace",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.RestTransfer",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.RingPlates",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.RingTemperature",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.RingTicks",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.SixthShape",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.SixthThree",
+    "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.ZeroMode",
+    "RecognitionPhysics.Derivation.Foundation.LatticeIsotropyBound",
+    "RecognitionPhysics.Derivation.Foundation.LedgerCanonicality",
+    "RecognitionPhysics.Derivation.Foundation.LocalReachFromCurves",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.AnalyticCounterexample",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.BooleanRatioBridge",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.Canonicality",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.CountOnceComparison",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.DirectProof",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.FiniteLogicalComparison",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.LinearLogicBridge",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.MainTheorem",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.NoHiddenState",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.OperativeDomain",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.PositiveRatioForcing",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.QuarticLogCounterexample",
+    "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.RealityStructure",
+    "RecognitionPhysics.Derivation.Foundation.LogicRealization",
+    "RecognitionPhysics.Derivation.Foundation.MaximalForcing.AdmissibleRealization",
+    "RecognitionPhysics.Derivation.Foundation.MaximalForcing.ForcedInvariant",
+    "RecognitionPhysics.Derivation.Foundation.MaximalForcing.ForcingClosure",
+    "RecognitionPhysics.Derivation.Foundation.MaximalForcing.IndependenceWitness",
+    "RecognitionPhysics.Derivation.Foundation.MaximalForcing.Primitive",
+    "RecognitionPhysics.Derivation.Foundation.MaximalForcing.RSClosureExtension",
+    "RecognitionPhysics.Derivation.Foundation.MaximalForcing.RealityClosure",
+    "RecognitionPhysics.Derivation.Foundation.MaxwellConstraintOffset",
+    "RecognitionPhysics.Derivation.Foundation.MaxwellLocalExchange",
+    "RecognitionPhysics.Derivation.Foundation.ObservableFloorWitness",
+    "RecognitionPhysics.Derivation.Foundation.OperatorCore.ComplexStructureForcing",
+    "RecognitionPhysics.Derivation.Foundation.OperatorCore.CoupledRecognitionCores",
+    "RecognitionPhysics.Derivation.Foundation.OperatorCore.RecognitionHamiltonian",
+    "RecognitionPhysics.Derivation.Foundation.OperatorCore.RecognitionOperator",
+    "RecognitionPhysics.Derivation.Foundation.OperatorCore.RecognitionProjective",
+    "RecognitionPhysics.Derivation.Foundation.PostingExtensivity",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.FreeSpread",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.HeldCeiling",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.HeldFloor",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.HeldSpread",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.HopRun",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.LongWave",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.MeansAlongRun",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.NearLeastSpread",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.OneCellRun",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.OneCellRunSpread",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.OneCellRunStart",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.OneCellWalk",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.PacketTracksHop",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.PascalRow",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.Reach",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.ReachTail",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.RecordCone",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.ShiftAndPlace",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.SteadyPush",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.TwoStepHop",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.WideWindowSpread",
+    "RecognitionPhysics.Derivation.Foundation.PostingSpread.WindowEnds",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.AllDimensionalCubicalBoundary",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Basic",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.CertifiedAnalyticProtocols",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.CertifiedAnalyticTransformers",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.ChoicePrinciples",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.CompletionConservativity",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.CubicalChainComplex",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.DeltaAmplitude",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.DeltaForced",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.DeltaProbability",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.DeltaReal",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.DeltaRealCalibration",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.FRSCarrier",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.FRSComplexAmplitude",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.FiniteCertificateTransfer",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.FormalSystem",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.GenerableReal",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.DeltaForcedNoEnumeration",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.EtaCompletionM0a",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.ForcedTrichotomy",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.IntegerDivisibility",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitDenseMediant",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitLeNeg",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitLeReflTotal",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitLeTransAntisymm",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitLeWellDef",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitLtAddRight",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitLtMulPosRight",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitLtTrichotomy",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitMulPos",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitOrderAddMono",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitOrderMulNonneg",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitRecipPos",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.RatioOrbitZeroLtOne",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitLeCongrLeftOfBalancedChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitLeCongrOfBalancedChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitLeCongrRightOfBalancedChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitLeMulRightIffOfNonnegFlagOfNotBalancedZeroChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitLeOfProductRightFactorIffOfBalancedChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitLeProductRightFactorIffOfBalancedChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitMulBalancedZeroOfBalancedZeroRightChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitNonnegFlagMulOfOrbitRightOfNeZeroChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitNonnegFlagSubIffLeChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitOrderChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Grow.SignedOrbitZeroLeIffNonnegFlagChoiceFree",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.HilbertDisplayCompletion",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Inevitability",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.IntegerOrder",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.IntegerRational",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.MultiDistinctionGeometry",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Omniscience",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Orbit",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.OrbitArithmetic",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCCalibrationIndependence",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCCalibrationTarget",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCChainBridge",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCCompletenessIndependence",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCCostOnField",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCDistinctionDichotomy",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCExpLogField",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCFullZFCParse",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCInevitabilityInstances",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCMinimalField",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCModelTheoryNonForcing",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCMonotoneDAlembert",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCSetTheoryParse",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCSyntacticArithmeticQ",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCSyntacticFoundations",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCSyntacticHOL",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCSyntacticSTLC",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCSyntacticZF",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.PRCTypeTheoryParse",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Quotient",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.QuotientExamples",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.QuotientSelection",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.RealLineNonNativity",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.SameDiff",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Strength",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.TraceLogic",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.ValidComparison",
+    "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.ValidComparisonExamples",
+    "RecognitionPhysics.Derivation.Foundation.RecognitionProjective",
+    "RecognitionPhysics.Derivation.Foundation.SimplicialLedger",
+    "RecognitionPhysics.Derivation.Foundation.SimplicialLedger.ContinuumBridge",
+    "RecognitionPhysics.Derivation.Foundation.SimplicialLedger.DirichletAction",
+    "RecognitionPhysics.Derivation.Foundation.SimplicialLedger.LorentzEmergence",
+    "RecognitionPhysics.Derivation.Foundation.SingularMayerVietoris",
+    "RecognitionPhysics.Derivation.Foundation.SingularPair",
+    "RecognitionPhysics.Derivation.Foundation.SingularPrism",
+    "RecognitionPhysics.Derivation.Foundation.SingularSphere",
+    "RecognitionPhysics.Derivation.Foundation.SingularSphereGeometry",
+    "RecognitionPhysics.Derivation.Foundation.SingularSubdivision",
+    "RecognitionPhysics.Derivation.Foundation.SpatialAlternatingResponse",
+    "RecognitionPhysics.Derivation.Foundation.SpatialCrossProductWitness",
+    "RecognitionPhysics.Derivation.Foundation.SpatialOrientationMemory",
+    "RecognitionPhysics.Derivation.Foundation.SpatialRotationBracket",
+    "RecognitionPhysics.Derivation.Foundation.SpectralOperator",
+    "RecognitionPhysics.Derivation.Foundation.TopologyChangeCost",
+    "RecognitionPhysics.Derivation.Foundation.TurningKept.CubeOnly",
+    "RecognitionPhysics.Derivation.Foundation.TurningKept.CubeSectors",
+    "RecognitionPhysics.Derivation.Foundation.TurningKept.LightBodyCoefficient",
+    "RecognitionPhysics.Derivation.Foundation.TurningKept.LightTurning",
+    "RecognitionPhysics.Derivation.Foundation.TurningKept.NoQuadrupole",
+    "RecognitionPhysics.Derivation.Foundation.TurningKept.NoSplit",
+    "RecognitionPhysics.Derivation.Foundation.TurningKept.ShellTurning",
+    "RecognitionPhysics.Derivation.Foundation.TurningKept.Torque",
+    "RecognitionPhysics.Derivation.Foundation.TurningKept.TurnPairing",
+    "RecognitionPhysics.Derivation.Foundation.TurningKept.WholeSteps",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.CanonicalForcing",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.CanonicalIso",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.CanonicalSemiringIso",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.ContinuousRealization",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.ForcedIntegers",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.ForcedSemiring",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.ModularRealization",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.NaturalNumberObject",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.OrderRealization",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.Strict.DiscreteBoolean",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.Strict.Modular",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.Strict.Ordered",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.Strict.PositiveRatio",
+    "RecognitionPhysics.Derivation.Foundation.UniversalForcing.StrictRealization",
+    "RecognitionPhysics.Derivation.Foundation.VariationalGround",
+    "RecognitionPhysics.Derivation.Foundation.WilsonAffineLowEvent",
+    "RecognitionPhysics.Derivation.Foundation.WilsonAffineMomentGram",
+    "RecognitionPhysics.Derivation.Foundation.WilsonAffineSourceResponse",
+    "RecognitionPhysics.Derivation.Foundation.WilsonBesselK0Bound",
+    "RecognitionPhysics.Derivation.Foundation.WilsonBesselK0Moment",
+    "RecognitionPhysics.Derivation.Foundation.WilsonCommonPathSupremum",
+    "RecognitionPhysics.Derivation.Foundation.WilsonCompletionReferenceLaw",
+    "RecognitionPhysics.Derivation.Foundation.WilsonCompressedClippingInstantiation",
+    "RecognitionPhysics.Derivation.Foundation.WilsonCompressedClippingMoment",
+    "RecognitionPhysics.Derivation.Foundation.WilsonCompressedPrecision",
+    "RecognitionPhysics.Derivation.Foundation.WilsonConditionalInverseComparison",
+    "RecognitionPhysics.Derivation.Foundation.WilsonExponentialVariance",
+    "RecognitionPhysics.Derivation.Foundation.WilsonFiniteCharacterExpansion",
+    "RecognitionPhysics.Derivation.Foundation.WilsonFiniteGaussianConstruction",
+    "RecognitionPhysics.Derivation.Foundation.WilsonFiniteGaussianSupport",
+    "RecognitionPhysics.Derivation.Foundation.WilsonFiniteGibbsLaw",
+    "RecognitionPhysics.Derivation.Foundation.WilsonFiniteProductReferenceDisintegration",
+    "RecognitionPhysics.Derivation.Foundation.WilsonFourierCompletion",
+    "RecognitionPhysics.Derivation.Foundation.WilsonGaussianCompletion",
+    "RecognitionPhysics.Derivation.Foundation.WilsonGaussianCovarianceRealization",
+    "RecognitionPhysics.Derivation.Foundation.WilsonGaussianLinearIndependence",
+    "RecognitionPhysics.Derivation.Foundation.WilsonGaussianPrecisionDisintegration",
+    "RecognitionPhysics.Derivation.Foundation.WilsonGaussianProductLaw",
+    "RecognitionPhysics.Derivation.Foundation.WilsonGaussianTheta",
+    "RecognitionPhysics.Derivation.Foundation.WilsonGaussianThetaBounds",
+    "RecognitionPhysics.Derivation.Foundation.WilsonGibbsExponentialMoment",
+    "RecognitionPhysics.Derivation.Foundation.WilsonGraphLocalization",
+    "RecognitionPhysics.Derivation.Foundation.WilsonHartmanWatsonGaussianIdentity",
+    "RecognitionPhysics.Derivation.Foundation.WilsonHartmanWatsonStieltjes",
+    "RecognitionPhysics.Derivation.Foundation.WilsonHartmanWatsonTaylorCancellation",
+    "RecognitionPhysics.Derivation.Foundation.WilsonIntegerCircuitSourceRatio",
+    "RecognitionPhysics.Derivation.Foundation.WilsonIntegerConstraintInterpolation",
+    "RecognitionPhysics.Derivation.Foundation.WilsonIntegerMinorBounds",
+    "RecognitionPhysics.Derivation.Foundation.WilsonIntegerProjectionNorm",
+    "RecognitionPhysics.Derivation.Foundation.WilsonInverseMomentBounds",
+    "RecognitionPhysics.Derivation.Foundation.WilsonIteratedLowEvents",
+    "RecognitionPhysics.Derivation.Foundation.WilsonMarkedAnimalSeries",
+    "RecognitionPhysics.Derivation.Foundation.WilsonNativeBadComponentEvents",
+    "RecognitionPhysics.Derivation.Foundation.WilsonNativeBadPlaquetteGraph",
+    "RecognitionPhysics.Derivation.Foundation.WilsonNativeClippingComparison",
+    "RecognitionPhysics.Derivation.Foundation.WilsonNativeClippingGap",
+    "RecognitionPhysics.Derivation.Foundation.WilsonNativeClusterTail",
+    "RecognitionPhysics.Derivation.Foundation.WilsonNativeComponentContainment",
+    "RecognitionPhysics.Derivation.Foundation.WilsonNativeConditionalDensity",
+    "RecognitionPhysics.Derivation.Foundation.WilsonNativeDualEdgeGraph",
+    "RecognitionPhysics.Derivation.Foundation.WilsonNativeLeaveOneFaceBound",
+    "RecognitionPhysics.Derivation.Foundation.WilsonOneDimensionalInverse",
+    "RecognitionPhysics.Derivation.Foundation.WilsonPositiveCharacterComparison",
+    "RecognitionPhysics.Derivation.Foundation.WilsonPrecisionConditionalDisintegration",
+    "RecognitionPhysics.Derivation.Foundation.WilsonPrecisionLocalityObstruction",
+    "RecognitionPhysics.Derivation.Foundation.WilsonPrecisionResampling",
+    "RecognitionPhysics.Derivation.Foundation.WilsonRootedAnimalEnumeration",
+    "RecognitionPhysics.Derivation.Foundation.WilsonRootedBinaryEncoder",
+    "RecognitionPhysics.Derivation.Foundation.WilsonRootedTraversalConstruction",
+    "RecognitionPhysics.Derivation.Foundation.WilsonRootedTreeSerialization",
+    "RecognitionPhysics.Derivation.Foundation.WilsonSingleFaceDisintegration",
+    "RecognitionPhysics.Derivation.Foundation.WilsonSourceConditionalTransfer",
+    "RecognitionPhysics.Derivation.Foundation.WilsonSourceMomentTransfer",
+    "RecognitionPhysics.Derivation.Foundation.WilsonSparseCompressedPrecision",
+    "RecognitionPhysics.Derivation.Foundation.WilsonSparseCovarianceBound",
+    "RecognitionPhysics.Derivation.Foundation.WilsonSparseProjectionGap",
+    "RecognitionPhysics.Derivation.Foundation.WilsonTiltedReferenceLaw",
+    "RecognitionPhysics.Derivation.Foundation.WilsonUnclippedSourceLocalizationLimit",
+    "RecognitionPhysics.Derivation.Foundation.WilsonWeightedAdjugateExpansion",
+    "RecognitionPhysics.Derivation.Foundation.WilsonWeightedCovarianceExpansion",
+    "RecognitionPhysics.Derivation.Foundation.WilsonWeightedMinorExpansion",
+    "RecognitionPhysics.Derivation.Foundation.WilsonWeightedProjectionBounds",
+    "RecognitionPhysics.Derivation.Foundation.WilsonWeightedSubspaceProjection",
+    "RecognitionPhysics.Derivation.Foundation.WilsonWeightedVolumeProjection",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorCauchyFourier",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorCauchyIntegral",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorCauchyLaplaceBridge",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorCauchyLaplaceRelation",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorCauchySpatial",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorContourEndpoint",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorContourKernel",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorDensityBound",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorFourierInversion",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianAnalyticRemovable",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianBoundaryEnvelope",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianContourLimit",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianDenominatorBound",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianExtensionOneSidedVertical",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianHorizontalDenominator",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianHorizontalExtension",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianHorizontalPairedTail",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianHorizontalPairedTailLimit",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianHorizontalPrincipalPair",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianHorizontalPrincipalPairBound",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianHorizontalRegularized",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianHorizontalShift",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianLeftVerticalEdge",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianOneSidedPrincipalPart",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianOneSidedVerticalEdge",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianPrincipalPartVerticalTail",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianQuotientBoundary",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianRawEdgeAgreement",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianRectangleAnalytic",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianRegularizedAnalyticExtension",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianRegularizedLeftExtension",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianRegularizedLeftVertical",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianRegularizedOneSidedVertical",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianRegularizedVerticalTail",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianRemovable",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianResidueReality",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianResidues",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianStripZeros",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianUpperRectangle",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorGaussianVerticalEdgeLimit",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorHariyaKernelIdentity",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorKernelTonelli",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorRadialKernelFactor",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorRadialLaplace",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorRectangleCauchy",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorRegularizedResidue",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorSimplePoles",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeArithmetic",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeEnvelope",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeMoments",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeThetaEnvelope",
+    "RecognitionPhysics.Derivation.Foundation.WilsonYorTaylorRemainder"
   ],
   "declarations": [
     {
@@ -4466,6 +5009,471 @@
         "propext"
       ],
       "group": "From occupation sectors to field operators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.alphaInv_model_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.alphaInv_model_exceeds_supplied_references",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaExponentialForm.constant_log_derivative_uniqueness",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GapWeight.ProjectionEquality.normalized_eight_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GapWeight.ProjectionEquality.w8_projection_equality",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.KappaGamma.alphaInv_irreducible_under_closure",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.KappaGamma.stable_closure_cannot_pin",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.StrengthIdentificationTarget.physicalAlphaClosureTarget_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.DimensionMatrix.dimMatrix_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.EnergyCalibrationTarget.joules_need_calibration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.EulerMascheroni.gamma_ne_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "An inverse coupling and the limits of normalization"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.DistinctionNat.equivNat",
+      "axioms": [
+        "propext"
+      ],
+      "group": "Arithmetic, calibration and the limits of a description"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.UniversalForcing.peanoEquiv_unique",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Arithmetic, calibration and the limits of a description"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.Calibration.calibration_is_the_only_hypothesis_pinning_J",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Arithmetic, calibration and the limits of a description"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LogicAsFunctionalEquation.rcl_is_scale_free_counted_once_logic_on_positive_ratios",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Arithmetic, calibration and the limits of a description"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.GenerableReal.display_exceeds_generation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Arithmetic, calibration and the limits of a description"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.FiniteCertificateTransfer.no_sound_faithful_certification_of_reals",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Arithmetic, calibration and the limits of a description"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.PrimitiveRecognitionCalculus.ModelTheoryNonForcing.real_first_order_underdetermined",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Arithmetic, calibration and the limits of a description"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.HierarchyForcing.hierarchy_forced_gives_phi",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Arithmetic, calibration and the limits of a description"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.HierarchyRealizationObstruction.closedFramework_does_not_force_realizedHierarchy_fields",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Arithmetic, calibration and the limits of a description"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SingularSphereGeometry.sphere_dim_eq_of_homotopyEquiv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Geometry and propagation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ForceFromComparisons.screened_comparison",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Geometry and propagation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.PostingSpread.one_cell_run_width",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Geometry and propagation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.KeptEnergyMomentum.long_wave_dispersion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Geometry and propagation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.TurningKept.quart_not_round",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Geometry and propagation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.corrected_at_loadFor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Corrections and calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.seam_candidate_fails",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Corrections and calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeamGrammarVerdict.closingLoad_between",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Corrections and calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeamGrammarVerdict.no_signed_integer_seam_count_closes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Corrections and calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeamGrammarVerdict.miss_band",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Corrections and calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeamGrammarVerdict.miss_exceeds_codata_window",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Corrections and calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.HartreeRydbergScoreCard.row_hartree_over_rest_bracket",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Corrections and calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaGenesis.SeedDepthExclusion.all_depths_miss",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Corrections and calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassRungComparison.suppliedRatio_between_powers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Corrections and calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassRungComparison.suppliedRatio_ne_ladder_ratio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Corrections and calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.HydrogenUpperBound.hydrogen_ground_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Atomic variational energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.HydrogenGapRadial.radial_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Atomic variational energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.HeliumBoundedBelow.helium_ground_ge",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Atomic variational energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.HeliumBoundedBelow.helium_ground_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Atomic variational energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.HeliumTrial13.trial_numerator",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Atomic variational energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.HeliumTrial13.planted_negative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Atomic variational energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.HeliumUpper.helium_upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Atomic variational energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialOrientationMemory.dimension_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Dimensions and symmetry"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialRotationBracket.nonzero_equivariant_bracket_forces_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Dimensions and symmetry"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MaxwellLocalExchange.reciprocal_three_dimensional_witness",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Dimensions and symmetry"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.WilsonYorCauchyIntegral.cauchyCosine_integral",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Transforms, covariance and uniformity"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.WilsonHartmanWatsonTaylorCancellation.gaussian_cosh_pow_sinh_sine_integral_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Transforms, covariance and uniformity"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.WilsonYorSmallTimeThetaEnvelope.integrableOn_yorTheta_inverse_moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Transforms, covariance and uniformity"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.WilsonFiniteGaussianSupport.gaussian_full_support",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Transforms, covariance and uniformity"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.WilsonGaussianLinearIndependence.gaussian_linear_images_independent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Transforms, covariance and uniformity"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.WilsonPrecisionLocalityObstruction.surrogate_distance_ge_one_sixteenth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Transforms, covariance and uniformity"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.WilsonCommonPathSupremum.no_volume_independent_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Transforms, covariance and uniformity"
     }
   ]
 }

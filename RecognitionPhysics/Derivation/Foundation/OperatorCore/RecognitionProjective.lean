@@ -1,0 +1,41 @@
+import RecognitionPhysics.Derivation.Foundation.OperatorCore.RecognitionHamiltonian
+import RecognitionPhysics.Derivation.Foundation.RecognitionProjective
+
+namespace RecognitionPhysics.Derivation
+namespace Foundation
+namespace OperatorCore
+
+noncomputable section
+
+abbrev quadraticDefect := RecognitionPhysics.Derivation.Foundation.RecognitionProjective.quadraticDefect
+abbrev rankOneDefectVec := RecognitionPhysics.Derivation.Foundation.RecognitionProjective.rankOneDefectVec
+abbrev QuarterTurnRay := RecognitionPhysics.Derivation.Foundation.RecognitionProjective.QuarterTurnRay
+abbrev transitionProbability := RecognitionPhysics.Derivation.Foundation.RecognitionProjective.transitionProbability
+abbrev rankOneDefect := RecognitionPhysics.Derivation.Foundation.RecognitionProjective.rankOneDefect
+abbrev quarterTurnTimeTranslation :=
+  RecognitionPhysics.Derivation.Foundation.RecognitionProjective.quarterTurnTimeTranslation
+abbrev RayDefectPreserving := RecognitionPhysics.Derivation.Foundation.RecognitionProjective.RayDefectPreserving
+abbrev RayTransitionProbabilityPreserving :=
+  RecognitionPhysics.Derivation.Foundation.RecognitionProjective.RayTransitionProbabilityPreserving
+abbrev ImplementedByUnitary := RecognitionPhysics.Derivation.Foundation.RecognitionProjective.ImplementedByUnitary
+abbrev ImplementedByAntiunitary := RecognitionPhysics.Derivation.Foundation.RecognitionProjective.ImplementedByAntiunitary
+abbrev quadraticDefect_recognitionUpdate_zero :=
+  RecognitionPhysics.Derivation.Foundation.RecognitionProjective.quadraticDefect_recognitionUpdate_zero
+abbrev propagation_commit_split := RecognitionPhysics.Derivation.Foundation.RecognitionProjective.propagation_commit_split
+abbrev rankOneDefect_self := RecognitionPhysics.Derivation.Foundation.RecognitionProjective.rankOneDefect_self
+abbrev rankOneDefect_quarterTurnTimeTranslation :=
+  RecognitionPhysics.Derivation.Foundation.RecognitionProjective.rankOneDefect_quarterTurnTimeTranslation
+abbrev quarterTurnTimeTranslation_preserves_transitionProbability :=
+  RecognitionPhysics.Derivation.Foundation.RecognitionProjective.quarterTurnTimeTranslation_preserves_transitionProbability
+abbrev wignerClosure {F : QuarterTurnRay → QuarterTurnRay} :=
+  RecognitionPhysics.Derivation.Foundation.RecognitionProjective.wignerClosure (F := F)
+abbrev wignerTransitionClosure {F : QuarterTurnRay → QuarterTurnRay} :=
+  RecognitionPhysics.Derivation.Foundation.RecognitionProjective.wignerTransitionClosure (F := F)
+abbrev quarterTurnTimeTranslation_wignerClosure :=
+  RecognitionPhysics.Derivation.Foundation.RecognitionProjective.quarterTurnTimeTranslation_wignerClosure
+
+end
+
+end OperatorCore
+end Foundation
+end RecognitionPhysics.Derivation
