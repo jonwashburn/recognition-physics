@@ -1939,6 +1939,50 @@ import RecognitionPhysics.Derivation.Quantum.BornThreshold
 import RecognitionPhysics.Derivation.Quantum.BornUnpadded
 import RecognitionPhysics.Derivation.Quantum.ModeFlow
 import RecognitionPhysics.Derivation.Quantum.ModeShift
+import RecognitionPhysics.Derivation.Constants.ExitBalance
+import RecognitionPhysics.Derivation.Constants.NativeSphere
+import RecognitionPhysics.Derivation.Constants.ExitCalibration
+import RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile
+import RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds
+import RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison
+import RecognitionPhysics.Derivation.Cosmology.FermionNumbers
+import RecognitionPhysics.Derivation.Cosmology.BathReadings
+import RecognitionPhysics.Derivation.Cosmology.EnergySeparation
+import RecognitionPhysics.Gravity.SevenGaps.GaussianModes
+import RecognitionPhysics.Gravity.SevenGaps.GaussianBoundary
+import RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery
+import RecognitionPhysics.Derivation.Quantum.QubitGram
+import RecognitionPhysics.Derivation.Quantum.QubitSeparator
+import RecognitionPhysics.Derivation.Quantum.QubitComponent
+import RecognitionPhysics.Derivation.Quantum.QubitPositive
+import RecognitionPhysics.Derivation.Quantum.QubitMinimax
+import RecognitionPhysics.Derivation.Quantum.QubitSaddle
+import RecognitionPhysics.Derivation.Quantum.QubitThreshold
+import RecognitionPhysics.Derivation.Quantum.QubitBranches
+import RecognitionPhysics.Derivation.Quantum.QubitSlack
+import RecognitionPhysics.Derivation.Quantum.QubitSpectrum
+import RecognitionPhysics.Derivation.Quantum.QubitMixed
+import RecognitionPhysics.Derivation.Quantum.QubitTilt
+import RecognitionPhysics.Derivation.Quantum.QubitAxis
+import RecognitionPhysics.Derivation.Quantum.QubitJoint
+import RecognitionPhysics.Derivation.Quantum.QubitQuadratic
+import RecognitionPhysics.Derivation.Quantum.QubitCurvature
+import RecognitionPhysics.Derivation.Constants.EdgeLoad
+import RecognitionPhysics.Derivation.Constants.NeighborLoad
+import RecognitionPhysics.Derivation.Constants.RadialWeight
+import RecognitionPhysics.Derivation.Constants.RadialSolution
+import RecognitionPhysics.Derivation.Quantum.QubitFrame
+import RecognitionPhysics.Derivation.Quantum.QubitSplitting
+import RecognitionPhysics.Derivation.Quantum.QubitKrausRank
+import RecognitionPhysics.Derivation.Quantum.QubitBlock
+import RecognitionPhysics.Derivation.Quantum.QubitSix
+import RecognitionPhysics.Derivation.Quantum.QubitMoments
+import RecognitionPhysics.Derivation.Quantum.QubitFixed
+import RecognitionPhysics.Derivation.Quantum.QubitTwelve
+import RecognitionPhysics.Derivation.Quantum.QubitCompact
+import RecognitionPhysics.Derivation.Quantum.QubitOptimalReadout
+import RecognitionPhysics.Derivation.Quantum.QubitSaturated
+import RecognitionPhysics.Derivation.Quantum.QubitExact
 
 /-!
 # Recognition Physics
@@ -1972,5 +2016,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1941 modules and every headline theorem.
+1985 modules and every headline theorem.
 -/

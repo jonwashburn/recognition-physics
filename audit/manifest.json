@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1941 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1985 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1941,
-    "constants": 122328,
-    "theorems": 109910,
+    "modules": 1985,
+    "constants": 122924,
+    "theorems": 110394,
     "union_axioms": 3
   },
   "modules": [
@@ -1961,7 +1961,51 @@
     "RecognitionPhysics.Derivation.Quantum.BornThreshold",
     "RecognitionPhysics.Derivation.Quantum.BornUnpadded",
     "RecognitionPhysics.Derivation.Quantum.ModeFlow",
-    "RecognitionPhysics.Derivation.Quantum.ModeShift"
+    "RecognitionPhysics.Derivation.Quantum.ModeShift",
+    "RecognitionPhysics.Derivation.Constants.ExitBalance",
+    "RecognitionPhysics.Derivation.Constants.NativeSphere",
+    "RecognitionPhysics.Derivation.Constants.ExitCalibration",
+    "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile",
+    "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds",
+    "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison",
+    "RecognitionPhysics.Derivation.Cosmology.FermionNumbers",
+    "RecognitionPhysics.Derivation.Cosmology.BathReadings",
+    "RecognitionPhysics.Derivation.Cosmology.EnergySeparation",
+    "RecognitionPhysics.Gravity.SevenGaps.GaussianModes",
+    "RecognitionPhysics.Gravity.SevenGaps.GaussianBoundary",
+    "RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery",
+    "RecognitionPhysics.Derivation.Quantum.QubitGram",
+    "RecognitionPhysics.Derivation.Quantum.QubitSeparator",
+    "RecognitionPhysics.Derivation.Quantum.QubitComponent",
+    "RecognitionPhysics.Derivation.Quantum.QubitPositive",
+    "RecognitionPhysics.Derivation.Quantum.QubitMinimax",
+    "RecognitionPhysics.Derivation.Quantum.QubitSaddle",
+    "RecognitionPhysics.Derivation.Quantum.QubitThreshold",
+    "RecognitionPhysics.Derivation.Quantum.QubitBranches",
+    "RecognitionPhysics.Derivation.Quantum.QubitSlack",
+    "RecognitionPhysics.Derivation.Quantum.QubitSpectrum",
+    "RecognitionPhysics.Derivation.Quantum.QubitMixed",
+    "RecognitionPhysics.Derivation.Quantum.QubitTilt",
+    "RecognitionPhysics.Derivation.Quantum.QubitAxis",
+    "RecognitionPhysics.Derivation.Quantum.QubitJoint",
+    "RecognitionPhysics.Derivation.Quantum.QubitQuadratic",
+    "RecognitionPhysics.Derivation.Quantum.QubitCurvature",
+    "RecognitionPhysics.Derivation.Constants.EdgeLoad",
+    "RecognitionPhysics.Derivation.Constants.NeighborLoad",
+    "RecognitionPhysics.Derivation.Constants.RadialWeight",
+    "RecognitionPhysics.Derivation.Constants.RadialSolution",
+    "RecognitionPhysics.Derivation.Quantum.QubitFrame",
+    "RecognitionPhysics.Derivation.Quantum.QubitSplitting",
+    "RecognitionPhysics.Derivation.Quantum.QubitKrausRank",
+    "RecognitionPhysics.Derivation.Quantum.QubitBlock",
+    "RecognitionPhysics.Derivation.Quantum.QubitSix",
+    "RecognitionPhysics.Derivation.Quantum.QubitMoments",
+    "RecognitionPhysics.Derivation.Quantum.QubitFixed",
+    "RecognitionPhysics.Derivation.Quantum.QubitTwelve",
+    "RecognitionPhysics.Derivation.Quantum.QubitCompact",
+    "RecognitionPhysics.Derivation.Quantum.QubitOptimalReadout",
+    "RecognitionPhysics.Derivation.Quantum.QubitSaturated",
+    "RecognitionPhysics.Derivation.Quantum.QubitExact"
   ],
   "declarations": [
     {
@@ -21325,6 +21369,3415 @@
         "propext"
       ],
       "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitBalance.required",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What the first shell contributes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitBalance.beyond",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What the first shell contributes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitBalance.forward",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What the first shell contributes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitBalance.unit_exit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What the first shell contributes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitBalance.neighbor_ratio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What the first shell contributes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitBalance.beyond_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What the first shell contributes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitBalance.outward_positive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What the first shell contributes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitBalance.loop_from_returns",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What the first shell contributes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitBalance.required_decreases",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What the first shell contributes"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.Point",
+      "axioms": [],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.Site",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.origin",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.sites",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.directions",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.directions_six",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.adjacent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.shell",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.symmetric",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.inner_six",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.shell_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.origin_away",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.shell_five",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.no_triangle",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.links",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.native",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.profile",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.on_first",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.at_center",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.at_neighbor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NativeSphere.realizing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The radius two ball"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitCalibration.AtRate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing the central weights"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitCalibration.necessary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing the central weights"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitCalibration.sufficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing the central weights"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitCalibration.attainable_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing the central weights"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitCalibration.fit_load",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing the central weights"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitCalibration.first_shell_test",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing the central weights"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitCalibration.fit_available",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing the central weights"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ExitCalibration.fit_and_miss",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing the central weights"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.logValue",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.density",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.density_formula",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.reference",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.sample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.sample_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.bend",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.det_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.bend_sample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.slope",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.two_points",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.fit_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.inferParams",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.inverse_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.finite_cutoff_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityProfile.power_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Luminosity profiles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.within",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.valid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.width",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.width_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.bend_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.tilt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.tilt_bend",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.tilt_within",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.multiplier",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.range_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.possible_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityBounds.equal_width",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Uncertainty about the cutoff"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.matched",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.symmetric",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.strict",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.golden",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.radius",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.radius_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.radius_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.score_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.radii",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.valid_radii",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.passes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.passes_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.fixed_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.positive_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Astrophysics.LuminosityComparison.common_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Allowing a comparison cost"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.number_integrable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.fermi_number",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.population",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.population_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.conservation_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.numberRatio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.energyRatio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.number_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.energy_eq_ratio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.entropy_iff_number",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.relation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.FermionNumbers.energy_of_entropy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Counting decoupled particles"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.BathReadings.realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Reading the populations"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.BathReadings.temperature",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Reading the populations"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.BathReadings.recover",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Reading the populations"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.BathReadings.witness",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Reading the populations"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.BathReadings.empty",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Reading the populations"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.BathReadings.realizes_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Reading the populations"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.BathReadings.cooling_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Reading the populations"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.BathReadings.positive_identifies",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Reading the populations"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.compatible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.target_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.value",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.value_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.value_cube",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.energy_at",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.attained",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.spectrum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.decreasing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.next_fraction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.first_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.gap_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.EnergySeparation.tolerance_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separating the energy ratios"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.form",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.zeroMode",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.pole",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.dual",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.form_apply",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.form_symmetric",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.form_diag",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.form_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.dual_twice",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.pole_orthogonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.dual_complement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.pole_fixed_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianModes.pole_zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Zero modes and reciprocals"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianBoundary.mode_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Removing the damping"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianBoundary.scaled",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Removing the damping"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianBoundary.expansion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Removing the damping"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianBoundary.finite_imaginary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Removing the damping"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianBoundary.residue",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Removing the damping"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianBoundary.entry_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Removing the damping"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianBoundary.finite_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Removing the damping"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery.response",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovering a scaled form"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery.unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovering a scaled form"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery.exists_response",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovering a scaled form"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery.reverse_response",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovering a scaled form"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery.attainable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovering a scaled form"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery.same_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovering a scaled form"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery.damping_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovering a scaled form"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery.zero_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovering a scaled form"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianRecovery.native_product",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovering a scaled form"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.Slots",
+      "axioms": [],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.Frame",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.mass",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.marginal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.cross",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.feasible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.body",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.pairRows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.part",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.size",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.mass_rows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.marginal_rows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.cross_rows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.rows_feasible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.part_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.realize",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.discard",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.discard_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.zero_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.body_convex",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.factor_entry",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.factor_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.body_compact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.evaluate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.small_parameter",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.distance_expansion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.separate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.leakage",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.deviation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.scaled_split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.recover_part",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.recover_body",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.coiso",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.post",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.post_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.post_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.polar_trace",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.density_separates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.fidelity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.probe_fidelity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.probe_floor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.trace_part",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.normalized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.failure",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.Passes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.Works",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.passes_of_works",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.body_of_passes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.minimax",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.gram_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.works_mono",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.test_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.closed_works",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.works_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.least_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.density_compact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.closed_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.Obstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.obstruction_closed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.saddle",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.admissible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.signal_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.costs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.budget_costs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.optimum_least",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.optimum_lub",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.optimum_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.GramBound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.budget_gram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.sharp_gram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.witness_below",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Minimax.exact_reduction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The least qubit recovery budget"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.pull",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.pull_dual",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.pull_sub",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.pull_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.branch",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.branch_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.branch_trace",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.branch_value",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.two_branches",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.line",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.line_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.top_state",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.Limited",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.slack",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.trace_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.line_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.state_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.SpectrumData",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.spectrum_data",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.slack_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.trace_real",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.mixed_trace",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.negative_product",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.compress",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.combination",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.Axis",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.tilt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.tilt_hermitian",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.tilt_trace",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.tilt_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.tilt_scalar",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.tilt_compress",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.tilt_pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.transport",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.axis_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.signed_score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.components",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.directions",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.bias",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.bias_score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.joint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.constraint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.polynomial",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.quadratic_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.quadratic_binary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.quadratic_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.second",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.remainder",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.full_remainder",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.coefficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.full_coefficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Curvature.restricted_coefficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The second coefficient for a weak signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.EdgeLoad.cutoff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A bound from the two shells"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.level",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.near",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.level_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.at_origin",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.two_steps",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.return_subset",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.smaller",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.residual",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.ratio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.center",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.sum_beyond",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.large",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.NeighborLoad.small",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Distances and normalized loads"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RadialWeight.FirstBound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A necessary loss of weight"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RadialWeight.Geometric",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A necessary loss of weight"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RadialWeight.low_second",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A necessary loss of weight"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RadialWeight.fails_if_floor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A necessary loss of weight"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RadialWeight.geometric_misses",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A necessary loss of weight"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RadialSolution.weights",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing a geometric law"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RadialSolution.center",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing a geometric law"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RadialSolution.geometric",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing a geometric law"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RadialSolution.solution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Testing a geometric law"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.spectral_rows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.swap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.swap_effect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.rows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.rows_mass",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.rows_swap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.pair_frame",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.reflect_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.score_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.sharp_score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.output_nonempty",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.transport_score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.split_channel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.Four",
+      "axioms": [],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.sameGram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.compress",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.sameGram.budget_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.sameGram.report_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.sameGram.size_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.sameGram.channel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.sameGram.decoder",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.tp_compact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.best_block",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.Moments",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.dependence",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.six_moments",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.Block",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.scale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.scale_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.scale_score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.scale_fidelity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.scale_moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.recover_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.Label",
+      "axioms": [],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.Branches",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.Readout",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.feasible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.test",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.budget_split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.conditional_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.conditional_fidelity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.make_test",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.test_of_channel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.Output",
+      "axioms": [],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.embed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.embed_pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.embed_total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.embed_same",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.direct",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.direct_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.total_effect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.total_embed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.direct_score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.direct_restrict",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.direct_fidelity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.realize",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.blocks_compact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.readout_compact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.totalScore",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.totalFidelity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.continuous_scores",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.continuous_fidelities",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.test_closed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.test_down",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.test_iff_optimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.test_iff_full",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Six branches determine the recovery threshold"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.bounded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.boundedSum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.split_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.individual_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.make_saturated",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.reduce_saturated",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.direct_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.reduce_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.match_signal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.exact_twelve",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.ExactCurve",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.exact_curve_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attaining the exact signal in twelve coordinates"
     }
   ]
 }
