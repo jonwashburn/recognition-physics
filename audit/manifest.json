@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1891 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1908 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1891,
-    "constants": 121407,
-    "theorems": 109156,
+    "modules": 1908,
+    "constants": 121769,
+    "theorems": 109462,
     "union_axioms": 3
   },
   "modules": [
@@ -1911,7 +1911,24 @@
     "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope",
     "RecognitionPhysics.Derivation.Constants.CorrectionCapacity",
     "RecognitionPhysics.Derivation.Constants.GeometricCorrection",
-    "RecognitionPhysics.Derivation.Constants.InverseCouplingEnvelope"
+    "RecognitionPhysics.Derivation.Constants.InverseCouplingEnvelope",
+    "RecognitionPhysics.Derivation.Constants.SharedCorrectionWindows",
+    "RecognitionPhysics.Physics.Electromagnetism.HodgeRigidity",
+    "RecognitionPhysics.Physics.Electromagnetism.TotalEnergy",
+    "RecognitionPhysics.Derivation.Exchange.GainInterval",
+    "RecognitionPhysics.Derivation.Foundation.ConservingReadings",
+    "RecognitionPhysics.Derivation.Foundation.MissingCut",
+    "RecognitionPhysics.Derivation.Foundation.PairPrecision",
+    "RecognitionPhysics.Derivation.Foundation.SharpUncertainty",
+    "RecognitionPhysics.Derivation.Quantum.QubitAlignment",
+    "RecognitionPhysics.Derivation.Quantum.QubitAdjustment",
+    "RecognitionPhysics.Derivation.Quantum.QubitCenter",
+    "RecognitionPhysics.Derivation.Quantum.QubitReadout",
+    "RecognitionPhysics.Derivation.Quantum.QubitWeakSignal",
+    "RecognitionPhysics.Derivation.Quantum.QubitTangent",
+    "RecognitionPhysics.Thermodynamics.ChargeSpectrum",
+    "RecognitionPhysics.Thermodynamics.ChargeConcentration",
+    "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation"
   ],
   "declarations": [
     {
@@ -16064,6 +16081,1977 @@
         "propext"
       ],
       "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.empty_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.energy_formula",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.middle",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.middle_identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.middle_rigidity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.negative_square_impossible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.pointwise_diagonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.pointwise_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.scalarHodge",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.signature_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.unit_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Hodge maps and energy at individual sites"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.sizeSq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.sizeSq_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.on_line",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.zero_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.positive_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.nonnegative_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.mapped",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.negative_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.turn",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.turn_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Energy summed over a finite set"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.Shared",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One correction series for two targets"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.bounded_shared_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One correction series for two targets"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.commonRadius",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One correction series for two targets"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.divergent_shared_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One correction series for two targets"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.least_common_radius",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One correction series for two targets"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.shared_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One correction series for two targets"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.shared_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One correction series for two targets"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.shared_radius_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One correction series for two targets"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.Exchange",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.Pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.attainment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.bound_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.calibrated_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.column_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.column_form",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.column_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.completed_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.crossTerm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.endpoints_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.exact_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.gain_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.gains",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.left",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.necessity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.of_nonzero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.orbit_comparison",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.price",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.radius",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.radius_sq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.reciprocal_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.report_at_maximum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.reversible_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.right",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.same_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.scale_size",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.shear",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.shear_price",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.shear_reporting",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.shear_shortfall",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.shear_twice",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.sizeSq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.stretch",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.stretch_orbit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.GainInterval.stretch_price",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Attainable gains and repeated exchange"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.shift",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.balanced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.conserved",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.reading",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.jump",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.reflected",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.jump_as_response",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.increasing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.reading_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.Crosses",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.Agrees",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.edge_order",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.no_increase",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.recover",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Conserving changes on connected bonds"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.assign",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.flow_assign",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.total_assign",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.same_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.same_incident_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.inverted",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.differs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.missing_total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.splitFlow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.sum_split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.missing_cut",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.Identifies",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.identifies_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What an uncrossed cut permits"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.centered",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separation in one comparison"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.increment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separation in one comparison"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.increment_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separation in one comparison"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.midpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separation in one comparison"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.discrepancy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separation in one comparison"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.separation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separation in one comparison"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.straddling",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separation in one comparison"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.Within",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Sharp uncertainty in relative log flows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.separated",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Sharp uncertainty in relative log flows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.relative_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Sharp uncertainty in relative log flows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.examplePair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Sharp uncertainty in relative log flows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.pair_total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Sharp uncertainty in relative log flows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.pair_diff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Sharp uncertainty in relative log flows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.exact_reading",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Sharp uncertainty in relative log flows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.ConservingReadings.possible_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Sharp uncertainty in relative log flows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.strength",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.rotate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment_trace",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment_unital",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.maximize",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment_optimal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment_pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.mass",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.pair_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.pair_unit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.aligned_moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.alignment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.leak",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.split_term",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.split_channel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.adjusted_recovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.shift",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.both",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.shift_hermitian",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.both_hermitian",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.shift_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.both_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.both_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.chart",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.positive_chart",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.Blocks",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.piece",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.rows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.pieces",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.rows_entry",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.rows_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.target",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.rows_report",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.mean_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.decoder_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.alternate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.strength_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.strength_report",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.z_value",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.x_value",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.alt_value",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.score_trace",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.target_trace",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.decoder_strength",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.tangent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.recovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.uniform",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.sharper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.binary_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.upper_optimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.near_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.restricted_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.full_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.sharp_full_slope",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.sharp_slope",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Recovery near zero qubit signal"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.ramp_integral",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.triangle_integral",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.coefficient_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.response",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.rate_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.response_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.sinc_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.fixed_time",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.sinc_decay",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.atom_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.spectral_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.no_atom",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeSpectrum.joint_rate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Fixed laws and time windows"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.blend",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.blend_integral",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.blend_charFun",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.blend_weak",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.window",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.window_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.window_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.weight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.weight_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.narrow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated_weak",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated_integrable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.response_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.response_blend",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.response_narrow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated_rate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.shifted_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.no_common_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated_charFun_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated_tight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Concentration near one frequency"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_norm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_integrable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_first_moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_exp_integrable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rareWeight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_weak",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_joint_rate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_exp_integrable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_growth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.weak_growth_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.attainable_growth_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What spectral limits leave open"
     }
   ]
 }

@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 121,407 constants across 1891 library modules (109,156 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 121,769 constants across 1908 library modules (109,462 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 1579 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 1798 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -169,6 +169,23 @@ permitted reading of a [golden join](RecognitionPhysics/Derivation/Foundation/Mi
 exceeds ε exactly when *U*(ε + δ) < φ − 3/2. The converse that infers
 golden scaling from a reading still requires exact addition of levels
 and comparisons against every reference.
+
+**Does one-step golden gain fix later growth?**
+Take a complex 2 × 2 matrix *A*. Let *p* be the mean squared output
+on the two coordinate vectors, minus one. A unit input attains squared
+gain *y* [exactly when](RecognitionPhysics/Derivation/Exchange/GainInterval.lean#L133)
+
+    y² − 2(p + 1)y + |det A|² ≤ 0.
+
+The shear (*x*, *y*) ↦ (*x* + *y*, *y*) and the stretch
+(*x*, *y*) ↦ (φ*x*, *y*/φ) both have price 1/2 and
+[the same interval of squared gains](RecognitionPhysics/Derivation/Exchange/GainInterval.lean#L286)
+from φ⁻² to φ². For the shear the two-step maximum
+[is 3 + √8, below φ⁴](RecognitionPhysics/Derivation/Exchange/GainInterval.lean#L314). It [falls short at every power from two on](RecognitionPhysics/Derivation/Exchange/GainInterval.lean#L324).
+For the stretch, [one fixed input attains φ²ⁿ](RecognitionPhysics/Derivation/Exchange/GainInterval.lean#L344)
+at every step *n*. The golden scaling theorem fixes a ratio of readings.
+[Identifying it with amplitude gain](RecognitionPhysics/Derivation/Exchange/GainInterval.lean#L362)
+requires a physical reason for that choice.
 
 **How much arithmetic follows from a succession of distinctions?** The [inductive construction](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/Orbit.lean) is equivalent to the natural numbers. An observation can still identify different steps. [Countably many generators](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/GenerableReal.lean) leave out reals that unrestricted sequences can represent. In a countable first-order language, [a countable model can satisfy the same sentences](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/PRCModelTheoryNonForcing.lean) as the real structure. For a positive hierarchy, a common ratio above one and an additive third level [give φ](RecognitionPhysics/Derivation/Foundation/HierarchyForcing.lean). A [counterexample](RecognitionPhysics/Derivation/Foundation/HierarchyRealizationObstruction.lean) shows which conditions the weaker framework fails to supply.
 
@@ -609,6 +626,23 @@ give different *P* and hence different tests at the supplied precision
 value. A prediction still needs an independent choice of subtraction
 and a physical reason for the coefficient bounds.
 
+**Can one series satisfy both readings?**
+Fix the rows through order *n* ≥ 1, with the prescribed first sum δ.
+Use the same later rows under both subtraction conventions. If the
+precision limit is *x*, the spectral limit is *x* − *D*, where
+*D* = *f* − δ. The targets *a* and *b* therefore ask for *x* near
+*a* and near *b* + *D*.
+
+When the independent bounds give finite allowance *B* about the precision
+value *P*, [three intervals must intersect](RecognitionPhysics/Derivation/Constants/SharedCorrectionWindows.lean#L63).
+The [smallest common tolerance](RecognitionPhysics/Derivation/Constants/SharedCorrectionWindows.lean#L108) is
+
+    max( |D − (a − b)| / 2, |P − a| − B, |P − D − b| − B ).
+
+One series attains it. Even with [unbounded total allowance](RecognitionPhysics/Derivation/Constants/SharedCorrectionWindows.lean#L79),
+the separation still matters. For equal targets at least half of |*D*|
+must fit inside the common tolerance.
+
 **Does the exponential formula reproduce the two supplied inverse couplings?** It misses both. Set φ = (1 + √5)/2, w = (348 + 210√2 − (204 + 130√2)φ)/7 and A = 44π exp(−w log(φ)/(44π)). The [interval proof](RecognitionPhysics/Derivation/Constants/AlphaModelBounds.lean) gives **137.0367 < A < 137.0368**. Each reference decimal, [137.035999206](RecognitionPhysics/Derivation/Constants/AlphaHigherOrder.lean) and [137.035999177](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaCheckpointRateBandCoverageProbe.lean), lies more than 0.0007 below A. Lean compares the two supplied numbers with the expression. The data sources and experimental uncertainties require separate verification. The earlier linear calculation uses a reference value as an input.
 
 **Can the proposed corrections predict the fine-structure constant?**
@@ -821,6 +855,24 @@ stationarity under all the original variations is equivalent to
 for every nonzero real *q*. Taking *q* negative reverses the overall
 metric sign. The example distinguishes the two tests without assigning
 a numerical value to Λ in nature.
+
+**Which Hodge maps can have nonnegative energy at every site?**
+In the four-dimensional [discrete model](RecognitionPhysics/Physics/Electromagnetism/MaxwellDEC.lean),
+the map *H* on degree-two forms is real linear and satisfies *H*² = σ*I*.
+Suppose every site *i* has *xᵢ* (*Hx*)ᵢ ≥ 0 for every field *x*.
+On nonempty labels the interface [admits exactly σ ≥ 0](RecognitionPhysics/Physics/Electromagnetism/HodgeRigidity.lean#L113).
+At every site [*H* multiplies by √σ](RecognitionPhysics/Physics/Electromagnetism/HodgeRigidity.lean#L60).
+In particular σ = 1 forces the identity. The existence proof constructs an
+algebraic map. It makes no assertion about a metric realizing it.
+
+What changes if we require only the sum of these products to be
+nonnegative for every field on a finite set? For σ ≥ 0
+[the same scalar is forced](RecognitionPhysics/Physics/Electromagnetism/TotalEnergy.lean#L91).
+For σ < 0 [every sum vanishes](RecognitionPhysics/Physics/Electromagnetism/TotalEnergy.lean#L117)
+and applying *H* multiplies the sum of squares by −σ. A
+[quarter turn on two sites](RecognitionPhysics/Physics/Electromagnetism/TotalEnergy.lean#L141)
+has square −*I*. The two terms can have opposite signs and cancel,
+so this example fails the test at individual sites.
 
 ### Quantum states and fields
 
@@ -1288,6 +1340,29 @@ As *q* increases to one, the ratio of the lower bound to *D* approaches
 two. The exact optimum is known at the five deficits listed above.
 At a deficit of 1/2 the upper and lower bounds still differ.
 
+**How quickly does recovery improve when a little signal survives?**
+For the two qubit tests, divide each score by the absolute value of its
+nonzero contrast. Let *D* be the sum of the two deficits from one and
+write *q* = |1 − *D*|. For any finite trace-preserving Kraus channel with
+a qubit input, [one decoder](RecognitionPhysics/Derivation/Quantum/QubitWeakSignal.lean#L114)
+bounds the absolute error in event probability by
+
+    T(q) = 3/4 − q/(4√2).
+
+The channel determines the decoder before we choose the scoring sets,
+the finite reference, the joint state or the event. The scoring sets
+must admit the specified suprema. They do not limit the decoder.
+
+For 0 ≤ *q* ≤ 1/(2√2), the infimum of uniform error budgets lies
+between *T(q)* − *q*²/4 and *T(q)*, both for
+[restricted scoring at *D*](RecognitionPhysics/Derivation/Quantum/QubitTangent.lean#L62)
+and for [full access at 1 − *q*](RecognitionPhysics/Derivation/Quantum/QubitTangent.lean#L67).
+At *q* = 1/(8√2), for instance, the interval is [375/512, 376/512].
+A line starting at 3/4 can improve by
+[at most 1/(4√2) per unit signal](RecognitionPhysics/Derivation/Quantum/QubitTangent.lean#L105),
+even with [full access over an arbitrarily short interval](RecognitionPhysics/Derivation/Quantum/QubitTangent.lean#L80)
+starting at zero. The exact optimum at general positive signal remains open.
+
 ### Histories and participation
 
 **How much cost can two participants remove by balancing an exchange?**
@@ -1406,6 +1481,31 @@ person loses the option to consume and their incident cost rises by 1/4.
 The transfer fails the ledger inequality used for consent. The example
 specifies both the calibration and the meaning of that inequality.
 
+**What do cost changes reveal if total log flow must stay fixed?**
+Give the active bonds and their total log flow. Raise the log flow on
+one bond by *t* > 0 and lower it by the same amount on another.
+[Read the change in whole-ledger cost](RecognitionPhysics/Derivation/Foundation/ConservingReadings.lean#L65),
+counting each bond once. Think of the bonds as points. Join two points
+when the comparison is available in either direction.
+[These readings determine every multiplier exactly when the graph is connected](RecognitionPhysics/Derivation/Foundation/MissingCut.lean#L125).
+
+A [missing connection across a cut](RecognitionPhysics/Derivation/Foundation/MissingCut.lean#L90)
+permits opposite assignments that agree on every reading and on every
+participant’s initial cost. [Without the total](RecognitionPhysics/Derivation/Foundation/MissingCut.lean#L59),
+even all pair comparisons can miss a difference.
+
+For the error bound, suppose two ledgers have the same active bonds and
+total. On each unordered pair, readings in at least one direction differ
+by at most ε ≥ 0. How much can a difference of two log flows change?
+An absolute change *w* ≥ 0 is
+[possible exactly when](RecognitionPhysics/Derivation/Foundation/SharpUncertainty.lean#L101)
+
+    8 sinh(t/2) sinh(w/4) ≤ ε.
+
+[Two bonds attain equality](RecognitionPhysics/Derivation/Foundation/SharpUncertainty.lean#L87).
+The bound uses every pair. Access to these comparisons is a premise.
+The readings alone confer no authority to change a participant’s bonds.
+
 ### Estimates and limits
 
 **What survives a large-window or long-wave limit?** A [single central starting cell](RecognitionPhysics/Derivation/Foundation/PostingSpread/WideWindowSpread.lean) gives limiting width √2 |κ| T / |ℏ| for T ≥ 0 and ℏ ≠ 0. In the [four-state dispersion model](RecognitionPhysics/Derivation/Foundation/KeptEnergyMomentum/FourStateDispersion.lean) the squared rescaled rate tends to |d|² + (μ/3)² as the scale approaches zero from above. Equal lengths need not give equal fourth-order corrections. The [axis and diagonal](RecognitionPhysics/Derivation/Foundation/TurningKept/NoQuadrupole.lean) yield 2/5 and −4/15 for the displayed quartic residual.
@@ -1415,6 +1515,35 @@ specifies both the calibration and the meaning of that inequality.
 **Where do the integral estimates apply?** The [Cauchy cosine integral](RecognitionPhysics/Derivation/Foundation/WilsonYorCauchyIntegral.lean) evaluates to 2π exp(−a|r|) for the kernel 2a/(a² + y²) and a > 0. A [small-time estimate](RecognitionPhysics/Derivation/Foundation/WilsonYorSmallTimeThetaEnvelope.lean) proves integrability of t^(−s) times the displayed kernel on (0,1] for any real s and positive parameter. A separate [finite counterexample](RecognitionPhysics/Derivation/Foundation/WilsonCommonPathSupremum.lean) explains why the order of operations matters. Choosing a separate maximizing row at each coordinate can increase the sum of fourth powers by an arbitrarily large factor relative to using one row for the whole sum.
 
 **How much does a local measurement determine?** A [finite balance equation](RecognitionPhysics/Derivation/Constants/AlphaGenesis/FiniteBalanceSolvability.lean) has a unique positive solution for positive weights and a symmetric nonnegative coupling. Two [examples](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaVacuumHistoryProbe.lean) agree on an immediate return rate and differ at four steps.
+
+**When does the observation time change a limiting rate?**
+Suppose the correlation is the characteristic function of a probability
+law μ. For time *T* > 0 and frequency ω the
+[window coefficient](RecognitionPhysics/Thermodynamics/ChargeSpectrum.lean#L88) is
+
+    A(ω,T) = T² ∫ sinc²(T(x+ω)/2) dμ(x).
+
+Here sinc(*u*) = sin(*u*)/*u* and sinc(0) = 1.
+[Weak convergence suffices at fixed time](RecognitionPhysics/Thermodynamics/ChargeSpectrum.lean#L172).
+For a fixed law, [*A* divided by *T*²](RecognitionPhysics/Thermodynamics/ChargeSpectrum.lean#L201)
+tends to the mass at −ω.
+
+Let time grow while the law changes. A
+[common integrable bound](RecognitionPhysics/Thermodynamics/ChargeSpectrum.lean#L248)
+on the absolute characteristic functions gives convergence of *A*/*T*
+to the same rate for every sequence of times tending to infinity.
+Integrability for each law separately leaves room for
+[different answers at zero frequency](RecognitionPhysics/Thermodynamics/ChargeMomentSeparation.lean#L51).
+Give weight 1/*N* to a copy of a centered Gaussian compressed by 1/*N*²,
+and the remaining weight to the original Gaussian. At time *aN* the
+limiting rate increases by *a*, for every *a* > 0.
+
+Even with one common bound, the same Gaussian weak limit and identical
+limiting rates at every fixed frequency, the possible finite limits
+of log E[exp(*x*)] divided by the sequence index are
+[exactly the nonnegative reals](RecognitionPhysics/Thermodynamics/ChargeMomentSeparation.lean#L158).
+The example concerns probability laws. Identifying a physical charge
+process with one of those laws requires further evidence.
 
 ### Further topics
 
@@ -1469,7 +1598,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1891 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1908 modules plus the audit module
 lake exe cache get
 # On a memory-limited machine, build the matrix modules sequentially here.
 lake build

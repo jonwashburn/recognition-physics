@@ -1962,3 +1962,246 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.recover_above
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.budget_iff
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.optimum_eq
+
+/- Hodge maps and energy at individual sites -/
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.empty_example
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.energy_formula
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.middle
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.middle_identity
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.middle_rigidity
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.negative_square_impossible
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.pointwise_diagonal
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.pointwise_square
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.scalarHodge
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.signature_iff
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.unit_example
+
+/- Energy summed over a finite set -/
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.energy
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.sizeSq
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.sizeSq_zero
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.on_line
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.zero_square
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.positive_square
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.nonnegative_iff
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.mapped
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.negative_iff
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.turn
+#print axioms RecognitionPhysics.Physics.Electromagnetism.MaxwellDEC.TotalEnergy.turn_example
+
+/- One correction series for two targets -/
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.Shared
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.bounded_shared_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.commonRadius
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.divergent_shared_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.least_common_radius
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.shared_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.shared_interval
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.shared_radius_iff
+
+/- Attainable gains and repeated exchange -/
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.Exchange
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.Pair
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.attainment
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.bound_all
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.calibrated_interval
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.column_det
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.column_form
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.column_sum
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.completed_square
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.crossTerm
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.endpoints_iff
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.exact_interval
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.gain_iff
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.gains
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.left
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.necessity
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.of_nonzero
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.orbit_comparison
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.price
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.radius
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.radius_sq
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.reciprocal_iff
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.report_at_maximum
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.reversible_interval
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.right
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.same_interval
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.scale_size
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.shear
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.shear_price
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.shear_reporting
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.shear_shortfall
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.shear_twice
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.sizeSq
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.stretch
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.stretch_orbit
+#print axioms RecognitionPhysics.Derivation.Exchange.GainInterval.stretch_price
+
+/- Conserving changes on connected bonds -/
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.shift
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.balanced
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.total
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.conserved
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.reading
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.jump
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.reflected
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.jump_as_response
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.increasing
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.reading_eq
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.Crosses
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.Agrees
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.edge_order
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.no_increase
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.recover
+
+/- What an uncrossed cut permits -/
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.assign
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.flow_assign
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.total_assign
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.same_cost
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.same_incident_cost
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.inverted
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.differs
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.missing_total
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.splitFlow
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.sum_split
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.missing_cut
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.Identifies
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.identifies_iff
+
+/- Separation in one comparison -/
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.centered
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.increment
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.increment_le
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.midpoint
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.discrepancy
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.separation
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.straddling
+
+/- Sharp uncertainty in relative log flows -/
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.Within
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.separated
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.relative_bound
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.examplePair
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.pair_total
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.pair_diff
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.exact_reading
+#print axioms RecognitionPhysics.Derivation.Foundation.ConservingReadings.possible_iff
+
+/- Recovery near zero qubit signal -/
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.strength
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.rotate
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment_trace
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment_one
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment_unital
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.maximize
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment_optimal
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.pair
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.moment_pair
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.mass
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.pair_square
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.pair_unit
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.aligned_moment
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.alignment
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.leak
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.split_term
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.split_channel
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.adjusted_recovery
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.shift
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.both
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.shift_hermitian
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.both_hermitian
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.shift_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.both_square
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.both_sum
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.chart
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.positive_chart
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.Blocks
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.piece
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.rows
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.pieces
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.rows_entry
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.rows_tp
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.target
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.rows_report
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.mean_exists
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.decoder_exists
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.alternate
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.strength_one
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.strength_report
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.z_value
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.x_value
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.alt_value
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.score_trace
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.target_trace
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.decoder_strength
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.tangent
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.recovery
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.uniform
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.sharper
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.binary_gap
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.upper_optimum
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.near_zero
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.restricted_interval
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.full_interval
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.sharp_full_slope
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.WeakSignal.sharp_slope
+
+/- Fixed laws and time windows -/
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.ramp_integral
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.triangle_integral
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.coefficient_eq
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.response
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.rate_eq
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.response_nonneg
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.sinc_bound
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.fixed_time
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.sinc_decay
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.atom_limit
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.spectral_nonneg
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.no_atom
+#print axioms RecognitionPhysics.Thermodynamics.ChargeSpectrum.joint_rate
+
+/- Concentration near one frequency -/
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.blend
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.blend_integral
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.blend_charFun
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.blend_weak
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.window
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.window_pos
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.window_limit
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.weight
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.weight_limit
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.narrow
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated_weak
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated_integrable
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.response_zero
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.response_blend
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.response_narrow
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated_rate
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.shifted_limit
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.no_common_bound
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated_charFun_bound
+#print axioms RecognitionPhysics.Thermodynamics.ChargeConcentration.concentrated_tight
+
+/- What spectral limits leave open -/
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_norm
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_integrable
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_first_moment
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_exp_integrable
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_moment
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.normal_counterexample
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rareWeight
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_weak
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_bound
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_joint_rate
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_exp_integrable
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.moment
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_moment
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.rare_growth
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.weak_growth_nonneg
+#print axioms RecognitionPhysics.Thermodynamics.ChargeMomentSeparation.attainable_growth_iff

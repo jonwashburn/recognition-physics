@@ -1889,6 +1889,23 @@ import RecognitionPhysics.Derivation.Constants.CorrectionEnvelope
 import RecognitionPhysics.Derivation.Constants.CorrectionCapacity
 import RecognitionPhysics.Derivation.Constants.GeometricCorrection
 import RecognitionPhysics.Derivation.Constants.InverseCouplingEnvelope
+import RecognitionPhysics.Derivation.Constants.SharedCorrectionWindows
+import RecognitionPhysics.Physics.Electromagnetism.HodgeRigidity
+import RecognitionPhysics.Physics.Electromagnetism.TotalEnergy
+import RecognitionPhysics.Derivation.Exchange.GainInterval
+import RecognitionPhysics.Derivation.Foundation.ConservingReadings
+import RecognitionPhysics.Derivation.Foundation.MissingCut
+import RecognitionPhysics.Derivation.Foundation.PairPrecision
+import RecognitionPhysics.Derivation.Foundation.SharpUncertainty
+import RecognitionPhysics.Derivation.Quantum.QubitAlignment
+import RecognitionPhysics.Derivation.Quantum.QubitAdjustment
+import RecognitionPhysics.Derivation.Quantum.QubitCenter
+import RecognitionPhysics.Derivation.Quantum.QubitReadout
+import RecognitionPhysics.Derivation.Quantum.QubitWeakSignal
+import RecognitionPhysics.Derivation.Quantum.QubitTangent
+import RecognitionPhysics.Thermodynamics.ChargeSpectrum
+import RecognitionPhysics.Thermodynamics.ChargeConcentration
+import RecognitionPhysics.Thermodynamics.ChargeMomentSeparation
 
 /-!
 # Recognition Physics
@@ -1922,5 +1939,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1891 modules and every headline theorem.
+1908 modules and every headline theorem.
 -/
