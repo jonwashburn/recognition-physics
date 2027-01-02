@@ -1129,3 +1129,84 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.pair_iff_agree
 #print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.family_selection
 #print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.uniform_recovery_iff
+
+/- Which calibrations meet the three targets, and what is the smallest common tolerance? -/
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.tick_pos
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.action_pos
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.gravity_pos
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.balance_pos
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.balance_lt_one
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.product
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.tick_eq_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.pair_ext
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.triple_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.action_tick_unique
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.gravity_tick_unique
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.Band.positive
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.product_band
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.tick_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.three_bands
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.balanced_at_tick
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.anchor_le
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.error_bound
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.error_equality
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.tick_upper
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.sharp_tick_allowance
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.joint_identity
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.joint_interval
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.joint_bound
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.joint_equality
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.unique_minimum
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.tolerance_iff
+
+/- How many calibration rows suffice to detect incompatible targets? -/
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.passes_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.convex_strip
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.common_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.finite_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.native_passes
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.native_table_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.nominal_passes
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.two_insufficient
+
+/- When do endpoint comparisons alone determine feasibility and uniqueness? -/
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.lower_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.upper_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.flat_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.admissible_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.extreme
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.bounds_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.bounds_unique_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.direct_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.paired_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.projection_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.plane_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.strip_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.fits_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.time_range
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.energy_range
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.feasibility_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.identified_iff
+#print axioms RecognitionPhysics.Derivation.Constants.JointCalibration.finite_endpoint_test
+
+/- How do branch amplitudes give the probability of a binary outcome? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.complete_singleton
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.padded_sq
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.ReadLaw.born
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.branch_energy
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.preparation
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.selectors
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.read_eq_effect
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.density_of_preparation
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.density_iff_amplitudes
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.effect_of_selectors
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.effect_iff_selectors
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.binary_probabilities
+
+/- Which branch scores certify recovery with every finite reference? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.branchScores_eq
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.data_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.full_recovery
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.quantitative_recovery
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.exists_reading
+#print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.branch_criterion

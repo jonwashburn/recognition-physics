@@ -1388,6 +1388,19 @@ import RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables
 import RecognitionPhysics.Derivation.ConstantsOfNature.ReadoutBlocks
 import RecognitionPhysics.Derivation.ConstantsOfNature.SelectionByEntries
 import RecognitionPhysics.Derivation.ConstantsOfNature.UniformTableRecovery
+import RecognitionPhysics.Derivation.Constants.AnchorCoordinates
+import RecognitionPhysics.Derivation.Constants.CalibrationEndpoints
+import RecognitionPhysics.Derivation.Constants.CalibrationIdentificationTest
+import RecognitionPhysics.Derivation.Constants.CalibrationTriples
+import RecognitionPhysics.Derivation.Constants.FiniteLinearBounds
+import RecognitionPhysics.Derivation.Constants.IntervalProjection
+import RecognitionPhysics.Derivation.Constants.MovingTickError
+import RecognitionPhysics.Derivation.Constants.NativeCalibrationTable
+import RecognitionPhysics.Derivation.Constants.SharedAnchorIntervals
+import RecognitionPhysics.Derivation.Constants.ThreeAnchorMinimum
+import RecognitionPhysics.Derivation.Quantum.BornResponse
+import RecognitionPhysics.Derivation.Quantum.BornTrace
+import RecognitionPhysics.Derivation.Quantum.BornDecision
 
 /-!
 # Recognition Physics
@@ -1421,5 +1434,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1390 modules and every headline theorem.
+1403 modules and every headline theorem.
 -/

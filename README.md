@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 38,862 constants across 1390 library modules (28,445 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 39,097 constants across 1403 library modules (28,579 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 862 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 933 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -100,6 +100,29 @@ reveal a reversal. So every reading changes by the
 **What can a cycle tell us?** A [reflected Gray cycle](RecognitionPhysics/Derivation/Patterns/GrayCycleBRGC.lean) visits every binary pattern with one bit changing per step. The [dimension test](RecognitionPhysics/Derivation/Foundation/DimensionForcing.lean) separates the condition of having eight binary configurations from the topological test of linking. The shift on eight coordinates has a full [eigenbasis over the complex numbers](RecognitionPhysics/Derivation/Foundation/ComplexStructureForcing.lean) and no such basis over the reals.
 
 ### Units and mass
+
+**Can a calibration match any two targets and still miss the third?**
+Fix the conversion to the speed of light. Divide the converted reduced
+action and gravitational constant by their reference values to obtain
+*x* and *y*. Divide seconds per tick by the nominal tick to obtain *t*.
+The nominal tick is calculated from those same reference values.
+
+The [possible positive triples](RecognitionPhysics/Derivation/Constants/AnchorCoordinates.lean)
+are exactly those with *xy* = *t*²/(4π log 2), using the natural logarithm.
+Any two ratios can equal one. All three cannot. If we minimize the
+largest of the three absolute deviations from one, the
+[smallest tolerance](RecognitionPhysics/Derivation/Constants/ThreeAnchorMinimum.lean)
+lies strictly between 49.383% and 49.385%. At that unique calibration
+the first two ratios fall short by the same fraction that the third
+exceeds one. This compares the specified formulas and targets. It gives
+no estimate of experimental error.
+
+More generally, a finite table of positive interval constraints of the
+[stated dimensional form](RecognitionPhysics/Derivation/Constants/CalibrationTriples.lean)
+fits one calibration exactly when every group of at most three rows
+fits. The example above shows why pairs can miss a conflict.
+[Endpoint comparisons](RecognitionPhysics/Derivation/Constants/CalibrationIdentificationTest.lean)
+also decide whether the calibration is unique.
 
 **Which physical constants follow from a choice of units?** In the [unit convention](RecognitionPhysics/Derivation/Constants.lean) the tick, length step and speed are one. The definitions of the action and gravitational scale give `κ ℏ = 2π / log 2`. The [decimal reference values](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean) enter separately. The [selection criterion](RecognitionPhysics/Derivation/ConstantsOfNature/ParameterTarget.lean) asks whether every admitted world gives the same table of parameters, assuming at least one such world exists. The [exponential](RecognitionPhysics/Derivation/Constants/Alpha.lean) and [additive](RecognitionPhysics/Derivation/Constants/AlphaDerivation.lean) formulas for the inverse coupling are distinct models. The proofs specify their inputs and establish their algebra.
 
@@ -438,6 +461,25 @@ a numerical value to Λ in nature.
 
 ### Recovering quantum information
 
+**Why do branch readings give the same decisions as trace probabilities?**
+A preparation matrix *B* describes the density matrix *BB*†. For each
+channel matrix *K* and outcome selector *C*, form the entries of *CKB*.
+The [branch law](RecognitionPhysics/Derivation/Quantum/BornResponse.lean)
+sums their squared magnitudes. The eight-mode arguments use the same
+response function on every additional coordinate. A separate geometric
+argument assumes the orthogonal splitting law on the indicated space.
+
+For a trace-preserving finite channel and a complete pair of selectors,
+the [two readings](RecognitionPhysics/Derivation/Quantum/BornTrace.lean)
+sum to one. Each equals the trace probability for its effect. The
+[entire sets of attainable scores](RecognitionPhysics/Derivation/Quantum/BornDecision.lean)
+agree for equal priors and the specified affine scoring rule, even if
+the supremum is never attained. With nonzero contrast, perfect suprema
+for sharp tests force recovery through every finite reference exactly
+when only scalar matrices commute with all the tests. This criterion
+ranges over channels and available measurements. The quantitative
+bound additionally uses a positive gap for the test family.
+
 **When do decisions determine an entire state?** For a trace-preserving finite quantum channel, [the recovery theorem](RecognitionPhysics/Consciousness/SupremumConsequentialDecisionRecovery.lean) specifies which pairs of states must retain their optimal calibrated scores. The contrast must be nonzero. For a qubit, two decisions suffice. The [recovery channel](RecognitionPhysics/Consciousness/FiniteRecoveryChannel.lean) works with every finite reference, including when the input and reference are correlated. The proof takes the quantum carrier and the scoring model as premises. It leaves the experiential interpretation open.
 
 **How many binary decisions can certify recovery of a quantum state?**
@@ -707,7 +749,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1390 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1403 modules plus the audit module
 lake exe cache get
 lake build
 

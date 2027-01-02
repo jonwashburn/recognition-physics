@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1390 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1403 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1390,
-    "constants": 38862,
-    "theorems": 28445,
+    "modules": 1403,
+    "constants": 39097,
+    "theorems": 28579,
     "union_axioms": 3
   },
   "modules": [
@@ -1410,7 +1410,20 @@
     "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables",
     "RecognitionPhysics.Derivation.ConstantsOfNature.ReadoutBlocks",
     "RecognitionPhysics.Derivation.ConstantsOfNature.SelectionByEntries",
-    "RecognitionPhysics.Derivation.ConstantsOfNature.UniformTableRecovery"
+    "RecognitionPhysics.Derivation.ConstantsOfNature.UniformTableRecovery",
+    "RecognitionPhysics.Derivation.Constants.AnchorCoordinates",
+    "RecognitionPhysics.Derivation.Constants.CalibrationEndpoints",
+    "RecognitionPhysics.Derivation.Constants.CalibrationIdentificationTest",
+    "RecognitionPhysics.Derivation.Constants.CalibrationTriples",
+    "RecognitionPhysics.Derivation.Constants.FiniteLinearBounds",
+    "RecognitionPhysics.Derivation.Constants.IntervalProjection",
+    "RecognitionPhysics.Derivation.Constants.MovingTickError",
+    "RecognitionPhysics.Derivation.Constants.NativeCalibrationTable",
+    "RecognitionPhysics.Derivation.Constants.SharedAnchorIntervals",
+    "RecognitionPhysics.Derivation.Constants.ThreeAnchorMinimum",
+    "RecognitionPhysics.Derivation.Quantum.BornResponse",
+    "RecognitionPhysics.Derivation.Quantum.BornTrace",
+    "RecognitionPhysics.Derivation.Quantum.BornDecision"
   ],
   "declarations": [
     {
@@ -9126,6 +9139,645 @@
         "propext"
       ],
       "group": "Which hypotheses suffice when physical constraints couple the blocks?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.tick_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.action_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.gravity_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.balance_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.balance_lt_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.product",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.tick_eq_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.pair_ext",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.triple_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.action_tick_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.gravity_tick_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.Band.positive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.product_band",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.tick_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.three_bands",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.balanced_at_tick",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.anchor_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.error_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.error_equality",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.tick_upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.sharp_tick_allowance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.joint_identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.joint_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.joint_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.joint_equality",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.unique_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.tolerance_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which calibrations meet the three targets, and what is the smallest common tolerance?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.passes_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many calibration rows suffice to detect incompatible targets?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.convex_strip",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many calibration rows suffice to detect incompatible targets?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.common_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many calibration rows suffice to detect incompatible targets?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.finite_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many calibration rows suffice to detect incompatible targets?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.native_passes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many calibration rows suffice to detect incompatible targets?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.native_table_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many calibration rows suffice to detect incompatible targets?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.nominal_passes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many calibration rows suffice to detect incompatible targets?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.two_insufficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many calibration rows suffice to detect incompatible targets?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.lower_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.upper_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.flat_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.admissible_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.extreme",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.bounds_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.bounds_unique_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.direct_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.paired_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.projection_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.plane_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.strip_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.fits_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.time_range",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.energy_range",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.feasibility_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.identified_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointCalibration.finite_endpoint_test",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do endpoint comparisons alone determine feasibility and uniqueness?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.complete_singleton",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.padded_sq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.ReadLaw.born",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.branch_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.preparation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.selectors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.read_eq_effect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.density_of_preparation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.density_iff_amplitudes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.effect_of_selectors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.effect_iff_selectors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.binary_probabilities",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do branch amplitudes give the probability of a binary outcome?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.branchScores_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which branch scores certify recovery with every finite reference?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.data_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which branch scores certify recovery with every finite reference?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.full_recovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which branch scores certify recovery with every finite reference?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.quantitative_recovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which branch scores certify recovery with every finite reference?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.exists_reading",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which branch scores certify recovery with every finite reference?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.BornBridge.branch_criterion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which branch scores certify recovery with every finite reference?"
     }
   ]
 }
