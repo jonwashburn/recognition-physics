@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1481 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1488 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1481,
-    "constants": 40331,
-    "theorems": 29582,
+    "modules": 1488,
+    "constants": 40578,
+    "theorems": 29793,
     "union_axioms": 3
   },
   "modules": [
@@ -1501,7 +1501,14 @@
     "RecognitionPhysics.Derivation.Quantum.QubitFrontier",
     "RecognitionPhysics.Derivation.Foundation.AttainedCosts",
     "RecognitionPhysics.Derivation.Foundation.CostRepresentatives",
-    "RecognitionPhysics.Derivation.Quantum.SharpUpdate"
+    "RecognitionPhysics.Derivation.Quantum.SharpUpdate",
+    "RecognitionPhysics.Ethics.ConservingPair",
+    "RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration",
+    "RecognitionPhysics.Geometry.CayleyMengerGram",
+    "RecognitionPhysics.Geometry.CayleyMengerVolume",
+    "RecognitionPhysics.Derivation.Cosmology.Radiation",
+    "RecognitionPhysics.Derivation.Cosmology.Bath",
+    "RecognitionPhysics.Derivation.Cosmology.Degrees"
   ],
   "declarations": [
     {
@@ -12952,6 +12959,708 @@
         "propext"
       ],
       "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.ConservingPair.projection",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ledger change minimizes the cost of two bonds?"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.ConservingPair.unique_outcome",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ledger change minimizes the cost of two bonds?"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.ConservingPair.removable_sign",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ledger change minimizes the cost of two bonds?"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.ConservingPair.participant_change",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ledger change minimizes the cost of two bonds?"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.ConservingPair.total_flow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ledger change minimizes the cost of two bonds?"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.ConservingPair.total_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ledger change minimizes the cost of two bonds?"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.ConservingPair.split_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ledger change minimizes the cost of two bonds?"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.ConservingPair.four_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ledger change minimizes the cost of two bonds?"
+    },
+    {
+      "name": "RecognitionPhysics.Ethics.ConservingPair.parallel_bond",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ledger change minimizes the cost of two bonds?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Radiation.moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the thermal moments arise?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Radiation.bose_number",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the thermal moments arise?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Radiation.bose_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the thermal moments arise?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Radiation.split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the thermal moments arise?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Radiation.fermi_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the thermal moments arise?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Bath.entropy_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does entropy conservation fix?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Bath.fermi_entropy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does entropy conservation fix?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Bath.balance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does entropy conservation fix?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Bath.conserved_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does entropy conservation fix?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Bath.difference",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does entropy conservation fix?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Bath.tolerance_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does entropy conservation fix?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Bath.ratio_iff_balance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does entropy conservation fix?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Bath.bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does entropy conservation fix?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Degrees.balance_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which fermion counts give the same entropy per photon?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Degrees.ratio_iff_product",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which fermion counts give the same entropy per photon?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Degrees.counts_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which fermion counts give the same entropy per photon?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Degrees.attained",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which fermion counts give the same entropy per photon?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Cosmology.Degrees.identified",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which fermion counts give the same entropy per photon?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.cmDetN_eq_gram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.simplexVolumeSqN_eq_gram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.realizable_iff_posSemidef",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.independent_realization_iff_posDef",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.Realizes.volume_pos_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.cmDetN_eq_cm3",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.volume_tetrahedron",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.impossible_cubic",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.impossible_minor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.impossible_unrealizable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.positive_volume_insufficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which squared distances admit a Euclidean realization?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.volume_coordinateSimplex",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does the determinant give Lebesgue volume?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.volume_convexHull",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does the determinant give Lebesgue volume?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.Realizes.ambient_volume_criterion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does the determinant give Lebesgue volume?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.Realizes.volume_convexHull_pos_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does the determinant give Lebesgue volume?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.Realizes.simplexVolumeSqN_eq_volume_of_finrank",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does the determinant give Lebesgue volume?"
+    },
+    {
+      "name": "RecognitionPhysics.Geometry.CayleyMengerN.Realizes.cubic_eq_volume",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does the determinant give Lebesgue volume?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.recover",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which scale do the damped moments determine?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.moments_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which scale do the damped moments determine?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.same_integrals",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which scale do the damped moments determine?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.native_calibration",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which scale do the damped moments determine?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.scale_family",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which scale do the damped moments determine?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.calibrated_pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which scale do the damped moments determine?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Gravity.QuantumChannel.AmplitudeLinearForced.eq_zero_of_isAmplitudeLinear_isDensityOnly",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.CompactSourcePZero.exponent_zero_of_term_dvd",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.CompactSourcePZero.facet_split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.CompactSourcePZero.same_type",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.LedgerCountedConvergence.attainment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.LedgerCountedConvergence.detailed_balance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.LedgerCountedConvergence.stationary_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.LedgerCountedConvergence.uniform_not_stationary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.LocalDiscreteTimeParity.axisTwo_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.LocalDiscreteTimeParity.axisTwo_long_wave",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.LocalDiscreteTimeParity.diagonal_weight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.LocalDiscreteTimeParity.rangeOne_axisEnds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1DGravHypLinear.inv_col_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1DGravHypLinear.key_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1DMoments.mom2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1DMoments.mom4",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1DPinchCauchy.integral_lin_res",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1DPinchCauchy.norm_cauchy_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1DPinchCauchy.norm_sameSide_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1QuantumGaussian.gaussTwoPoint_eq_regInv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1QuantumGaussian.norm_fresnelZ0_sq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1QuantumGaussian.tendsto_gaussTwoPoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1QuantumGaussian.tendsto_gaussZ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.fresnelConst_polar",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.gaussian_nonvacuous",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.oscInt_remainder",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.tendsto_oscInt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.tendsto_ratio_oscIntMB",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which premises enter the gravity calculations?"
     }
   ]
 }

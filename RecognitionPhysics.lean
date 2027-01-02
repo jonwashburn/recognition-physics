@@ -1479,6 +1479,13 @@ import RecognitionPhysics.Derivation.Quantum.QubitFrontier
 import RecognitionPhysics.Derivation.Foundation.AttainedCosts
 import RecognitionPhysics.Derivation.Foundation.CostRepresentatives
 import RecognitionPhysics.Derivation.Quantum.SharpUpdate
+import RecognitionPhysics.Ethics.ConservingPair
+import RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration
+import RecognitionPhysics.Geometry.CayleyMengerGram
+import RecognitionPhysics.Geometry.CayleyMengerVolume
+import RecognitionPhysics.Derivation.Cosmology.Radiation
+import RecognitionPhysics.Derivation.Cosmology.Bath
+import RecognitionPhysics.Derivation.Cosmology.Degrees
 
 /-!
 # Recognition Physics
@@ -1512,5 +1519,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1481 modules and every headline theorem.
+1488 modules and every headline theorem.
 -/

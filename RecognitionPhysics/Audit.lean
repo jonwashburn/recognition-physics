@@ -1606,3 +1606,97 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Corner.read_eq_weight
 #print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Repeatable.again
 #print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Example.repeatability_insufficient
+
+/- Which ledger change minimizes the cost of two bonds? -/
+#print axioms RecognitionPhysics.Ethics.ConservingPair.projection
+#print axioms RecognitionPhysics.Ethics.ConservingPair.unique_outcome
+#print axioms RecognitionPhysics.Ethics.ConservingPair.removable_sign
+#print axioms RecognitionPhysics.Ethics.ConservingPair.participant_change
+#print axioms RecognitionPhysics.Ethics.ConservingPair.total_flow
+#print axioms RecognitionPhysics.Ethics.ConservingPair.total_cost
+#print axioms RecognitionPhysics.Ethics.ConservingPair.split_cost
+#print axioms RecognitionPhysics.Ethics.ConservingPair.four_one
+#print axioms RecognitionPhysics.Ethics.ConservingPair.parallel_bond
+
+/- How do the thermal moments arise? -/
+#print axioms RecognitionPhysics.Derivation.Cosmology.Radiation.moment
+#print axioms RecognitionPhysics.Derivation.Cosmology.Radiation.bose_number
+#print axioms RecognitionPhysics.Derivation.Cosmology.Radiation.bose_energy
+#print axioms RecognitionPhysics.Derivation.Cosmology.Radiation.split
+#print axioms RecognitionPhysics.Derivation.Cosmology.Radiation.fermi_energy
+
+/- What does entropy conservation fix? -/
+#print axioms RecognitionPhysics.Derivation.Cosmology.Bath.entropy_eq
+#print axioms RecognitionPhysics.Derivation.Cosmology.Bath.fermi_entropy
+#print axioms RecognitionPhysics.Derivation.Cosmology.Bath.balance
+#print axioms RecognitionPhysics.Derivation.Cosmology.Bath.conserved_iff
+#print axioms RecognitionPhysics.Derivation.Cosmology.Bath.difference
+#print axioms RecognitionPhysics.Derivation.Cosmology.Bath.tolerance_iff
+#print axioms RecognitionPhysics.Derivation.Cosmology.Bath.ratio_iff_balance
+#print axioms RecognitionPhysics.Derivation.Cosmology.Bath.bounds
+
+/- Which fermion counts give the same entropy per photon? -/
+#print axioms RecognitionPhysics.Derivation.Cosmology.Degrees.balance_iff
+#print axioms RecognitionPhysics.Derivation.Cosmology.Degrees.ratio_iff_product
+#print axioms RecognitionPhysics.Derivation.Cosmology.Degrees.counts_iff
+#print axioms RecognitionPhysics.Derivation.Cosmology.Degrees.attained
+#print axioms RecognitionPhysics.Derivation.Cosmology.Degrees.identified
+
+/- Which squared distances admit a Euclidean realization? -/
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.cmDetN_eq_gram
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.simplexVolumeSqN_eq_gram
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.realizable_iff_posSemidef
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.independent_realization_iff_posDef
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.Realizes.volume_pos_iff
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.cmDetN_eq_cm3
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.volume_tetrahedron
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.impossible_cubic
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.impossible_minor
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.impossible_unrealizable
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.positive_volume_insufficient
+
+/- When does the determinant give Lebesgue volume? -/
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.volume_coordinateSimplex
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.volume_convexHull
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.Realizes.ambient_volume_criterion
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.Realizes.volume_convexHull_pos_iff
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.Realizes.simplexVolumeSqN_eq_volume_of_finrank
+#print axioms RecognitionPhysics.Geometry.CayleyMengerN.Realizes.cubic_eq_volume
+
+/- Which scale do the damped moments determine? -/
+#print axioms RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.recover
+#print axioms RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.moments_iff
+#print axioms RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.same_integrals
+#print axioms RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.native_calibration
+#print axioms RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.scale_family
+#print axioms RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration.calibrated_pair
+
+/- Which premises enter the gravity calculations? -/
+#print axioms RecognitionPhysics.Derivation.Gravity.QuantumChannel.AmplitudeLinearForced.eq_zero_of_isAmplitudeLinear_isDensityOnly
+#print axioms RecognitionPhysics.Gravity.SevenGaps.CompactSourcePZero.exponent_zero_of_term_dvd
+#print axioms RecognitionPhysics.Gravity.SevenGaps.CompactSourcePZero.facet_split
+#print axioms RecognitionPhysics.Gravity.SevenGaps.CompactSourcePZero.same_type
+#print axioms RecognitionPhysics.Gravity.SevenGaps.LedgerCountedConvergence.attainment
+#print axioms RecognitionPhysics.Gravity.SevenGaps.LedgerCountedConvergence.detailed_balance
+#print axioms RecognitionPhysics.Gravity.SevenGaps.LedgerCountedConvergence.stationary_unique
+#print axioms RecognitionPhysics.Gravity.SevenGaps.LedgerCountedConvergence.uniform_not_stationary
+#print axioms RecognitionPhysics.Gravity.SevenGaps.LocalDiscreteTimeParity.axisTwo_counterexample
+#print axioms RecognitionPhysics.Gravity.SevenGaps.LocalDiscreteTimeParity.axisTwo_long_wave
+#print axioms RecognitionPhysics.Gravity.SevenGaps.LocalDiscreteTimeParity.diagonal_weight
+#print axioms RecognitionPhysics.Gravity.SevenGaps.LocalDiscreteTimeParity.rangeOne_axisEnds
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1DGravHypLinear.inv_col_bound
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1DGravHypLinear.key_bound
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1DMoments.mom2
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1DMoments.mom4
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1DPinchCauchy.integral_lin_res
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1DPinchCauchy.norm_cauchy_le
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1DPinchCauchy.norm_sameSide_le
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1QuantumGaussian.gaussTwoPoint_eq_regInv
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1QuantumGaussian.norm_fresnelZ0_sq
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1QuantumGaussian.tendsto_gaussTwoPoint
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1QuantumGaussian.tendsto_gaussZ
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.fresnelConst_polar
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.gaussian_nonvacuous
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.oscInt_remainder
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.tendsto_oscInt
+#print axioms RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.tendsto_ratio_oscIntMB

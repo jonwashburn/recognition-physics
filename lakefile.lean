@@ -1495,6 +1495,13 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Foundation.AttainedCosts,
     `RecognitionPhysics.Derivation.Foundation.CostRepresentatives,
     `RecognitionPhysics.Derivation.Quantum.SharpUpdate,
+    `RecognitionPhysics.Ethics.ConservingPair,
+    `RecognitionPhysics.Gravity.SevenGaps.GaussianCalibration,
+    `RecognitionPhysics.Geometry.CayleyMengerGram,
+    `RecognitionPhysics.Geometry.CayleyMengerVolume,
+    `RecognitionPhysics.Derivation.Cosmology.Radiation,
+    `RecognitionPhysics.Derivation.Cosmology.Bath,
+    `RecognitionPhysics.Derivation.Cosmology.Degrees,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]

@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 40,331 constants across 1481 library modules (29,582 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 40,578 constants across 1488 library modules (29,793 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 1277 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 1355 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -350,6 +350,36 @@ uncertainties.
 
 ### Couplings and neutrinos
 
+**What can entropy per photon tell us about particle counts?**
+In an ideal gas at temperature *T* > 0, the
+[radiation integrals](RecognitionPhysics/Derivation/Cosmology/Radiation.lean)
+give 2ζ(3)*T*³ and π⁴*T*⁴/15 for the second and third Bose moments.
+Subtracting twice the Bose function at half the temperature gives the
+Fermi function. For the energy integral that leaves 1 − 2/16 = 7/8.
+
+The [two-temperature calculation](RecognitionPhysics/Derivation/Cosmology/Bath.lean)
+uses the radial density factor 1/(2π²), zero chemical potential and
+pressure equal to one third of the energy density. Start with two photon
+degrees of freedom, four coupled fermion degrees and six decoupled
+fermion degrees. Suppose the decoupled gas cools according to
+*V*₀*T*₀³ = *V U*³, with positive volumes and temperatures. Here *U* is
+its final temperature and *T* the final photon temperature. Conserving
+entropy in the coupled gas as its fermions disappear is equivalent to
+(*U*/*T*)³ = 4/11. Each condition gives total entropy per photon strictly
+between 7.0393 and 7.0396.
+
+Even the exact predicted entropy per photon leaves an ambiguity.
+Under the cooling and entropy equations, the
+[count theorem](RecognitionPhysics/Derivation/Cosmology/Degrees.lean)
+gives all possible pairs of coupled and decoupled fermion counts.
+
+> (4 + 22*k*, 6 + 21*k*) for any natural number *k*, including zero.
+
+Every pair admits positive parameters in this model. An independent
+cubed temperature ratio of 4/11 singles out (4, 6). The larger pairs
+illustrate what the equations allow. Establishing the particle content
+of nature needs independent evidence.
+
 **What do the strong, gravity and thermal formulas have in common?**
 With the stated numerical conventions, π times the proposed strong
 coefficient equals twice the cost at φ, four times the square of the
@@ -533,6 +563,37 @@ or all reach *B* together. The possible sums of the masses fill exactly
 measured mass.
 
 ### Geometry and gravity
+
+**When do six numbers give the volume of a tetrahedron?**
+Put 3, 15, 35, 2, 14 and 2 into the squared edge slots 01, 02, 03,
+12, 13 and 23. The Cayley–Menger cubic gives 440, hence a formal squared
+volume of 55/36. No Euclidean tetrahedron has these edges. A principal
+minor of its proposed edge Gram matrix is −19.
+
+For *n* + 1 labelled points, a symmetric table with zero diagonal
+comes from squared distances in real *n*-space exactly when the
+[edge Gram matrix](RecognitionPhysics/Geometry/CayleyMengerGram.lean)
+is positive semidefinite. The formal squared volume is its determinant
+divided by (*n*!)². The [volume proof](RecognitionPhysics/Geometry/CayleyMengerVolume.lean)
+slices the coordinate simplex, then transports the measure to the
+convex hull. In dimension *n* this proves the formula even for repeated
+vertices. In any other finite ambient dimension it agrees with squared
+ambient volume exactly when the vertices are affinely dependent and
+their affine span is proper. Both sides then vanish.
+
+**Can the quadratic integral distinguish the action from its scale?**
+For a finite nonempty real symmetric matrix *A*, the damped weight
+has exponent (i*a* *x*ᵀ*A x* − ε *x*ᵀ*x*)/2 with ε > 0.
+Its [normalized second moments](RecognitionPhysics/Gravity/SevenGaps/Title1QuantumGaussian.lean)
+form the matrix (ε*I* − i*aA*)⁻¹. Inverting it
+[recovers](RecognitionPhysics/Gravity/SevenGaps/GaussianCalibration.lean)
+exactly ε and *aA*, even for singular *A*.
+
+Set *a* = 1/ℏ and suppose κℏ = 2π/log 2. The moments determine κ*A*.
+Multiplying both *A* and ℏ by the same positive factor and dividing κ
+by it leaves the entire weight unchanged. One independently fixed
+nonzero entry of *A* removes this freedom. The physical identification
+of the form and the scale still requires a calibration.
 
 **Which symmetries force three directions?**
 Take a real bilinear map from two vectors to another vector in the same
@@ -918,6 +979,23 @@ At a deficit of 1/2 the upper and lower bounds still differ.
 
 ### Histories and participation
 
+**How much cost can two participants remove by balancing an exchange?**
+Take two active bonds with positive multipliers 4 and 1, directed
+oppositely between the same participants. A change confined to these
+bonds with zero total log change preserves their product. Changing both
+multipliers to 2 lowers the ledger cost from 9/8 to 1/2. Each endpoint
+sees a drop of 5/8 in its incident cost. The ledger counts the drop once.
+
+For any two distinct active bonds with multipliers *x* and *y*, the
+[balancing action](RecognitionPhysics/Ethics/ConservingPair.lean)
+puts both at √(*xy*). Among changes on those bonds with zero total log
+change, this gives the unique minimizing ledger. The two bonds retain a
+cost of 2*J*(√(*xy*)). The proof uses the same ledger for the whole
+exchange and each participant's change in harm. With a third parallel
+bond the pair can start with zero aggregate skew and end with nonzero
+skew even while the cost falls. Whether the actor has the authority
+and means to make the change is a separate question.
+
 **Which differences can a participant observe?** [Local histories](RecognitionPhysics/Exchange/Histories.lean) characterize histories up to interchanging disjoint events. [Closed walks](RecognitionPhysics/Exchange/Walks.lean) determine coordinate equivalence under a reachability condition. There must be an invertible path product from the base to each vertex in the first assignment. The [two-dimensional trace argument](RecognitionPhysics/Exchange/Traces.lean) gives a [scalar criterion](RecognitionPhysics/Exchange/Corollary.lean). The [third central moment](RecognitionPhysics/Exchange/SpectralMoment.lean) has a strict sign for a nonzero positive semidefinite matrix whose rank is less than half the dimension.
 
 **Can every participant be right about the order of events?** Alice
@@ -1074,7 +1152,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1481 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1488 modules plus the audit module
 lake exe cache get
 lake build
 
