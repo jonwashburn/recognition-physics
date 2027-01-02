@@ -1447,6 +1447,28 @@ import RecognitionPhysics.Derivation.ConstantsOfNature.MixingTableWitness
 import RecognitionPhysics.Derivation.ConstantsOfNature.MixingUnsignedData
 import RecognitionPhysics.Derivation.Quantum.UnitaryStep
 import RecognitionPhysics.Derivation.Quantum.ModeCost
+import RecognitionPhysics.Derivation.Constants.RecognitionCostRoots
+import RecognitionPhysics.Derivation.Constants.RecognitionGravityAtLength
+import RecognitionPhysics.Derivation.Constants.RecognitionGravityFreedom
+import RecognitionPhysics.Derivation.Constants.RecognitionLengthBridge
+import RecognitionPhysics.Derivation.Constants.RecognitionLengthCalibration
+import RecognitionPhysics.Derivation.Constants.RecognitionLengthReadings
+import RecognitionPhysics.Derivation.Constants.RecognitionThreshold
+import RecognitionPhysics.Derivation.Constants.RecognitionThresholdCalibration
+import RecognitionPhysics.Derivation.Constants.RecognitionThresholdCuts
+import RecognitionPhysics.Derivation.Constants.RecognitionThresholdExamples
+import RecognitionPhysics.Derivation.Constants.RecognitionThresholdUniqueness
+import RecognitionPhysics.Derivation.Constants.AlphaCoefficientBudget
+import RecognitionPhysics.Derivation.Constants.AlphaCoefficientMinimum
+import RecognitionPhysics.Derivation.Constants.AlphaCorrectionWitnesses
+import RecognitionPhysics.Derivation.Constants.AlphaPrecisionOffset
+import RecognitionPhysics.Derivation.Constants.AlphaSeriesComparison
+import RecognitionPhysics.Derivation.Constants.AlphaSeriesLimits
+import RecognitionPhysics.Derivation.Constants.AlphaSeriesTolerance
+import RecognitionPhysics.Derivation.Constants.AlphaSeriesWindows
+import RecognitionPhysics.Derivation.Constants.AlphaTailChange
+import RecognitionPhysics.Derivation.Constants.AlphaTailMinimum
+import RecognitionPhysics.Derivation.Quantum.Generator
 
 /-!
 # Recognition Physics
@@ -1480,5 +1502,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1449 modules and every headline theorem.
+1471 modules and every headline theorem.
 -/

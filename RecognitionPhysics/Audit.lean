@@ -1448,3 +1448,79 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.inner_representation
 #print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.evolution_form
 #print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.fourier_born_boundary
+
+/- Which length does curvature balance select? -/
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.balance_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.normalized_balance
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.golden_balance
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.ordered_lengths
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.balance_is_not_minimum
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.gravity_bridge_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.planck_ratio_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.literal_values
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.gravity_factor
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.gravity_eq_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.unique_native
+
+/- Can a binary comparison determine the gravity coefficient? -/
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.threshold_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.threshold_preserves
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.cuts_classify
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.cut_exact_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.step_forced_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.gravity_forced_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.integer_readout_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.integer_gravity_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.real_reading_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.fits_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.shared_fit_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.triple_cut_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.nominal_excluded
+
+/- Can two inverse-coupling series share their higher corrections? -/
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.precision_succ
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.spectral_subtraction
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.seed_difference
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.spectral_succ
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.spectral_limit
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.joint_limit_iff
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.same_limit_iff
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.separation_interval
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.prescribed_limit
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.prescribed_interval
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.no_shared_limit
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.required_tail_intervals
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.opposite_sign_still_short
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.joint_windows
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.least_radius
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.tight_values
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.no_common_window
+
+/- What correction budget makes equal limits possible? -/
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.changed_limit_iff
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.cost_lower
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.single_limit
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.minimum_change
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.aggregate_bound
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.one_order_minimum
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.recover_stream
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.witness
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.twoTerms_discriminate
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaConventions.prescribed_minimum
+
+/- What determines the time generator of a finite quantum evolution? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.test_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.same_of_tests
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.agreement_all
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.action_derivative
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.tests_iff_offset
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.all_references
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.identify
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.branch_tests
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.rational_obstruction
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.identifies_iff_irrational
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.invisible_turn
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.identifies_iff_scalar
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.identify_from_two
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.finite_precision
+#print axioms RecognitionPhysics.Derivation.Quantum.Generator.stable

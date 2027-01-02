@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1449 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1471 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1449,
-    "constants": 39738,
-    "theorems": 29078,
+    "modules": 1471,
+    "constants": 40046,
+    "theorems": 29346,
     "union_axioms": 3
   },
   "modules": [
@@ -1469,7 +1469,29 @@
     "RecognitionPhysics.Derivation.ConstantsOfNature.MixingTableWitness",
     "RecognitionPhysics.Derivation.ConstantsOfNature.MixingUnsignedData",
     "RecognitionPhysics.Derivation.Quantum.UnitaryStep",
-    "RecognitionPhysics.Derivation.Quantum.ModeCost"
+    "RecognitionPhysics.Derivation.Quantum.ModeCost",
+    "RecognitionPhysics.Derivation.Constants.RecognitionCostRoots",
+    "RecognitionPhysics.Derivation.Constants.RecognitionGravityAtLength",
+    "RecognitionPhysics.Derivation.Constants.RecognitionGravityFreedom",
+    "RecognitionPhysics.Derivation.Constants.RecognitionLengthBridge",
+    "RecognitionPhysics.Derivation.Constants.RecognitionLengthCalibration",
+    "RecognitionPhysics.Derivation.Constants.RecognitionLengthReadings",
+    "RecognitionPhysics.Derivation.Constants.RecognitionThreshold",
+    "RecognitionPhysics.Derivation.Constants.RecognitionThresholdCalibration",
+    "RecognitionPhysics.Derivation.Constants.RecognitionThresholdCuts",
+    "RecognitionPhysics.Derivation.Constants.RecognitionThresholdExamples",
+    "RecognitionPhysics.Derivation.Constants.RecognitionThresholdUniqueness",
+    "RecognitionPhysics.Derivation.Constants.AlphaCoefficientBudget",
+    "RecognitionPhysics.Derivation.Constants.AlphaCoefficientMinimum",
+    "RecognitionPhysics.Derivation.Constants.AlphaCorrectionWitnesses",
+    "RecognitionPhysics.Derivation.Constants.AlphaPrecisionOffset",
+    "RecognitionPhysics.Derivation.Constants.AlphaSeriesComparison",
+    "RecognitionPhysics.Derivation.Constants.AlphaSeriesLimits",
+    "RecognitionPhysics.Derivation.Constants.AlphaSeriesTolerance",
+    "RecognitionPhysics.Derivation.Constants.AlphaSeriesWindows",
+    "RecognitionPhysics.Derivation.Constants.AlphaTailChange",
+    "RecognitionPhysics.Derivation.Constants.AlphaTailMinimum",
+    "RecognitionPhysics.Derivation.Quantum.Generator"
   ],
   "declarations": [
     {
@@ -11696,6 +11718,600 @@
         "propext"
       ],
       "group": "Which eight-mode evolutions preserve total cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.balance_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.normalized_balance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.golden_balance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.ordered_lengths",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.balance_is_not_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.gravity_bridge_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.planck_ratio_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.literal_values",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.gravity_factor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.gravity_eq_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.unique_native",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which length does curvature balance select?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.threshold_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.threshold_preserves",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.cuts_classify",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.cut_exact_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.step_forced_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.gravity_forced_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.integer_readout_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.integer_gravity_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.real_reading_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.fits_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.shared_fit_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.triple_cut_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.nominal_excluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can a binary comparison determine the gravity coefficient?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.precision_succ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.spectral_subtraction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.seed_difference",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.spectral_succ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.spectral_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.joint_limit_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.same_limit_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.separation_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.prescribed_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.prescribed_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.no_shared_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.required_tail_intervals",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.opposite_sign_still_short",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.joint_windows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.least_radius",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.tight_values",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.no_common_window",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Can two inverse-coupling series share their higher corrections?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.changed_limit_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What correction budget makes equal limits possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.cost_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What correction budget makes equal limits possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.single_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What correction budget makes equal limits possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.minimum_change",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What correction budget makes equal limits possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.aggregate_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What correction budget makes equal limits possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.one_order_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What correction budget makes equal limits possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.recover_stream",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What correction budget makes equal limits possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.witness",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What correction budget makes equal limits possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.twoTerms_discriminate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What correction budget makes equal limits possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaConventions.prescribed_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What correction budget makes equal limits possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.test_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.same_of_tests",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.agreement_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.action_derivative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.tests_iff_offset",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.all_references",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.identify",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.branch_tests",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.rational_obstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.identifies_iff_irrational",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.invisible_turn",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.identifies_iff_scalar",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.identify_from_two",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.finite_precision",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.Generator.stable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines the time generator of a finite quantum evolution?"
     }
   ]
 }

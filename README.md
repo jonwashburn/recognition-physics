@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 39,738 constants across 1449 library modules (29,078 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 40,046 constants across 1471 library modules (29,346 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 1141 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 1207 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -144,6 +144,30 @@ fits. The example above shows why pairs can miss a conflict.
 [Endpoint comparisons](RecognitionPhysics/Derivation/Constants/CalibrationIdentificationTest.lean)
 also decide whether the calibration is unique.
 
+**When does cost balance determine the length in the gravity formula?**
+Curvature cost 2*u*² equals a positive reference cost *b* at just one
+positive length, √(*b*/2). With *b* = 1 this gives 1/√2. The
+[native length](RecognitionPhysics/Derivation/Constants/RecognitionCostRoots.lean)
+used in the gravity formula is 1. At balance the stated total cost is
+2, and halving the length reduces it to 5/4.
+
+Let *L* and *M* be additive readings on the same group of signed
+quantities. Suppose *L*(*e*) is the positive balance length and, for
+every *x*, the statements *L*(*x*) > *L*(*e*) and *M*(*x*) > 1
+have the same truth value. Then [every such reading](RecognitionPhysics/Derivation/Constants/RecognitionThresholdCuts.lean)
+has the form *M* = *L*/*s*, with *L*(*e*) ≤ *s* < *L*(*e*) + *L*(*z*)
+for **every** positive increment *L*(*z*).
+
+This condition [forces the native gravity coefficient](RecognitionPhysics/Derivation/Constants/RecognitionThresholdUniqueness.lean)
+exactly when *L* has arbitrarily small positive increments.
+For *b* = 1 on the real line, with *L*(*x*) = *x*, it forces
+*M*(*x*) = √2 *x*. For [integer counts of the balanced step](RecognitionPhysics/Derivation/Constants/RecognitionThresholdExamples.lean),
+the possible coefficients *g* range over **G/4 < *g* ≤ G** with
+the native action and speed fixed. Each reading has its own calibration
+for the supplied action and gravity targets. [None also fits the nominal time](RecognitionPhysics/Derivation/Constants/RecognitionThresholdCalibration.lean).
+The physical questions are whether both readings have this additive
+structure and agree on the threshold for every signed quantity.
+
 **Which physical constants follow from a choice of units?** In the [unit convention](RecognitionPhysics/Derivation/Constants.lean) the tick, length step and speed are one. The definitions of the action and gravitational scale give `κ ℏ = 2π / log 2`. The [decimal reference values](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean) enter separately. The [selection criterion](RecognitionPhysics/Derivation/ConstantsOfNature/ParameterTarget.lean) asks whether every admitted world gives the same table of parameters, assuming at least one such world exists. The [exponential](RecognitionPhysics/Derivation/Constants/Alpha.lean) and [additive](RecognitionPhysics/Derivation/Constants/AlphaDerivation.lean) formulas for the inverse coupling are distinct models. The proofs specify their inputs and establish their algebra.
 
 **What can two readings determine?** With the speed of light fixed, two
@@ -266,6 +290,36 @@ identification under the stated conversions. They assign no measurement
 uncertainties.
 
 ### Couplings and neutrinos
+
+**Can the same higher corrections give both inverse couplings?**
+Take the seed *S* = 44π, the gap *g* = *w*₈ log φ and the first
+correction δ = −103/(102π⁵). Write *R* for the sum of the corrections
+from order two onward, whenever it exists.
+
+* In the [precision hypothesis](RecognitionPhysics/Derivation/Constants/AlphaHigherOrder.lean),
+  the series subtracts its own first correction before adding the terms.
+  That first correction cancels. The limit is *S* + *R*.
+* Starting with the [additive first-order formula](RecognitionPhysics/Derivation/Constants/AlphaFormulaResiduals.lean),
+  the limit with the same later terms is *S* − *g* + δ + *R*.
+
+The [difference](RecognitionPhysics/Derivation/Constants/AlphaSeriesLimits.lean)
+is *g* − δ, even if the two sums stop a fixed number of terms apart.
+Suppose the first series converges to 137.035999206 as specified in
+the hypothesis. The [second limit](RecognitionPhysics/Derivation/Constants/AlphaPrecisionOffset.lean)
+then lies strictly between **135.8342080189798 and 135.8342080189802**.
+The reference value in this hypothesis differs from 137.035999177 used
+in other comparisons here.
+
+To reach the same target, the second series must increase the sum of
+its later terms by *g* − δ, between 1.2017911870198 and 1.2017911870202.
+That is also the [least total absolute change](RecognitionPhysics/Derivation/Constants/AlphaTailMinimum.lean).
+The [coefficient construction](RecognitionPhysics/Derivation/Constants/AlphaCoefficientMinimum.lean)
+attains it while leaving any prescribed finite prefix intact. Each
+order *j* permits 102ʲ free entries. By choosing a sufficiently high
+order one can spread the entire change among entries at that order,
+making each change as small as desired. Predicting the coupling
+requires a physical constraint on the coefficients and a choice of
+which subtraction the series represents.
 
 **When do five mixing readings fix three angles and a phase?**
 Use the [specified entries](RecognitionPhysics/Derivation/ConstantsOfNature/MixingQuartet.lean)
@@ -510,6 +564,36 @@ metric sign. The example distinguishes the two tests without assigning
 a numerical value to Λ in nature.
 
 ### Quantum states and fields
+
+**Can observations at two times determine the generator of a quantum evolution?**
+Assume a calibrated clock and evolution by exp(*itH*) for a fixed
+finite Hermitian matrix *H*. Pick a finite family of Hermitian
+involutions, each with both signs present. For each one, send the
+uniform state on its positive eigenspace. At each time compare against
+the projection onto the subspace predicted by the candidate generator.
+
+Suppose every test has probability one at time 1 and at an irrational
+time θ. If only scalar matrices commute with all the involutions,
+the [two generators differ by a scalar](RecognitionPhysics/Derivation/Quantum/Generator.lean).
+They act identically on states at every time, even on states entangled
+with a finite reference. Equal traces fix the scalar. If the time-one
+channel is already known, only the observations at θ are needed.
+
+Agreement extends from the samples to all integer combinations of
+1 and θ, then by continuity to all real times. Differentiating at zero
+gives the same commutator with every matrix. Three limits to this
+argument are instructive.
+
+* For rational θ = *p*/*q*, the traceless generators zero and
+  diag(2π*q*, −2π*q*) produce identical unitary matrices at both times.
+* If a nonscalar matrix commutes with every test, different generators
+  of equal trace can pass the comparisons at every time.
+* With any finite set of sample times and positive tolerance,
+  arbitrarily large traceless generators can appear that close to
+  the identity evolution at each sample. With a common norm bound,
+  sufficiently accurate probabilities and traces instead give any
+  prescribed accuracy for the generator. The proof of `stable`
+  gives existence of a tolerance, with no numerical rate.
 
 **When does perfect recovery imply a single unitary step?**
 Consider a trace-preserving finite quantum channel with input dimension
@@ -862,7 +946,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1449 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1471 modules plus the audit module
 lake exe cache get
 lake build
 
