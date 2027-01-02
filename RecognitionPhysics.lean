@@ -1258,6 +1258,42 @@ import RecognitionPhysics.Derivation.Holography.IndependentReadings
 import RecognitionPhysics.Derivation.Holography.PairCoordinates
 import RecognitionPhysics.Derivation.Holography.PairRecords
 import RecognitionPhysics.Derivation.Holography.PairSeams
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoEndpointInterval
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoErrorBounds
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoFeasibility
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoGapIntervals
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoGapRay
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoIntervalWitnesses
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassRange
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoSharedData
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUncalibratedIntervals
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUnknownWeights
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoWeightRange
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoWeightTotal
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoKnownMassSum
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassCandidates
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassDifferential
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassExample
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassRegion
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassSystem
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUnknownMassPath
+import RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUnknownMassSum
+import RecognitionPhysics.Derivation.Constants.FourLoopEnvelope
+import RecognitionPhysics.Derivation.Constants.FourLoopPerturbation
+import RecognitionPhysics.Derivation.Constants.FourLoopRows
+import RecognitionPhysics.Derivation.Constants.FourLoopStrength
+import RecognitionPhysics.Derivation.Constants.FiniteParameterTests
+import RecognitionPhysics.Derivation.Constants.GravitationalRatio
+import RecognitionPhysics.Derivation.Constants.IntegralUnitTests
+import RecognitionPhysics.Derivation.Constants.JointFeasibility
+import RecognitionPhysics.Derivation.Constants.ParameterContrast
+import RecognitionPhysics.Derivation.Constants.ParameterIdentifiability
+import RecognitionPhysics.Derivation.Constants.PhysicalTableSelection
+import RecognitionPhysics.Derivation.Constants.UnitCalibration
+import RecognitionPhysics.Derivation.Constants.UnitEquivalence
+import RecognitionPhysics.Derivation.Constants.UnitRecovery
+import RecognitionPhysics.Derivation.Constants.UnitSign
+import RecognitionPhysics.Derivation.Constants.UnitTable
 
 /-!
 # Recognition Physics
@@ -1291,5 +1327,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1260 modules and every headline theorem.
+1296 modules and every headline theorem.
 -/

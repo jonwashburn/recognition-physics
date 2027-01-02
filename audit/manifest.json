@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1260 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1296 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1260,
-    "constants": 36815,
-    "theorems": 26914,
+    "modules": 1296,
+    "constants": 37310,
+    "theorems": 27291,
     "union_axioms": 3
   },
   "modules": [
@@ -1280,7 +1280,43 @@
     "RecognitionPhysics.Derivation.Holography.IndependentReadings",
     "RecognitionPhysics.Derivation.Holography.PairCoordinates",
     "RecognitionPhysics.Derivation.Holography.PairRecords",
-    "RecognitionPhysics.Derivation.Holography.PairSeams"
+    "RecognitionPhysics.Derivation.Holography.PairSeams",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoEndpointInterval",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoErrorBounds",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoFeasibility",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoGapIntervals",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoGapRay",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoIntervalWitnesses",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassRange",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoSharedData",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUncalibratedIntervals",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUnknownWeights",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoWeightRange",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoWeightTotal",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoKnownMassSum",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassCandidates",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassDifferential",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassExample",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassRegion",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassSystem",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUnknownMassPath",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUnknownMassSum",
+    "RecognitionPhysics.Derivation.Constants.FourLoopEnvelope",
+    "RecognitionPhysics.Derivation.Constants.FourLoopPerturbation",
+    "RecognitionPhysics.Derivation.Constants.FourLoopRows",
+    "RecognitionPhysics.Derivation.Constants.FourLoopStrength",
+    "RecognitionPhysics.Derivation.Constants.FiniteParameterTests",
+    "RecognitionPhysics.Derivation.Constants.GravitationalRatio",
+    "RecognitionPhysics.Derivation.Constants.IntegralUnitTests",
+    "RecognitionPhysics.Derivation.Constants.JointFeasibility",
+    "RecognitionPhysics.Derivation.Constants.ParameterContrast",
+    "RecognitionPhysics.Derivation.Constants.ParameterIdentifiability",
+    "RecognitionPhysics.Derivation.Constants.PhysicalTableSelection",
+    "RecognitionPhysics.Derivation.Constants.UnitCalibration",
+    "RecognitionPhysics.Derivation.Constants.UnitEquivalence",
+    "RecognitionPhysics.Derivation.Constants.UnitRecovery",
+    "RecognitionPhysics.Derivation.Constants.UnitSign",
+    "RecognitionPhysics.Derivation.Constants.UnitTable"
   ],
   "declarations": [
     {
@@ -6714,6 +6750,438 @@
         "propext"
       ],
       "group": "Two cells with one shared face"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.UnitEquivalence.finite_classification",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can one change of units explain every reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.UnitEquivalence.finite_factorization",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can one change of units explain every reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.UnitSign.signed_finite",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can one change of units explain every reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.UnitSign.all_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can one change of units explain every reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.UnitCalibration.free_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can one change of units explain every reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.UnitCalibration.fixed_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can one change of units explain every reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.UnitRecovery.calibration_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can one change of units explain every reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.UnitRecovery.movable_unit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can one change of units explain every reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GravitationalRatio.free_quartet",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can one change of units explain every reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GravitationalRatio.fixed_quartet",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can one change of units explain every reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointFeasibility.possible_iff_products",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which parameters can be identified?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ParameterContrast.recover",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which parameters can be identified?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ParameterIdentifiability.ambiguity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which parameters can be identified?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ParameterIdentifiability.identifies_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which parameters can be identified?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.ParameterIdentifiability.jointly_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which parameters can be identified?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FiniteParameterTests.finite_fit_criterion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which parameters can be identified?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PhysicalTableSelection.all_fits_selection",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which parameters can be identified?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PhysicalTableSelection.finite_physical_criterion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which parameters can be identified?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoGapRay.matches_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoGapRay.possible_gaps",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoWeightTotal.identifies_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoEndpointInterval.known_range",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoWeightRange.offset_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUnknownWeights.unknown_unique_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoGapIntervals.interval_gaps_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoIntervalWitnesses.pinned_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoFeasibility.joint_possible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoFeasibility.mass_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUncalibratedIntervals.uncalibrated_possible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoErrorBounds.sharp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoSharedData.sharp_diameter",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass squares determined by differences and an endpoint"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoKnownMassSum.finite_options",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exact bounds on a sum of three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoKnownMassSum.joint_sum_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exact bounds on a sum of three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoKnownMassSum.no_upper_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exact bounds on a sum of three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUnknownMassSum.unknown_sum_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exact bounds on a sum of three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassExample.individual_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exact bounds on a sum of three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassExample.incompatible_corners",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exact bounds on a sum of three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassExample.example_sum_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Exact bounds on a sum of three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FourLoopRows.recenter",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One pair of parameters for four comparison rows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FourLoopRows.fits_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One pair of parameters for four comparison rows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FourLoopEnvelope.sharp_width",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One pair of parameters for four comparison rows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FourLoopStrength.shared_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One pair of parameters for four comparison rows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FourLoopStrength.optimal_strengths",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One pair of parameters for four comparison rows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FourLoopStrength.one_width_strengths",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One pair of parameters for four comparison rows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FourLoopStrength.integer_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One pair of parameters for four comparison rows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FourLoopStrength.unit_strength_width",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One pair of parameters for four comparison rows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FourLoopPerturbation.refit_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One pair of parameters for four comparison rows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.FourLoopPerturbation.one_width_margin",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "One pair of parameters for four comparison rows"
     }
   ]
 }

@@ -8,12 +8,79 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 36,815 constants across 1260 library modules (26,914 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 37,310 constants across 1296 library modules (27,291 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 608 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 656 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**When can a change of units explain a discrepancy?** For positive
+values of speed *c*, action ℏ, gravity *G* and mass *m*, one common
+change of length, time and mass units can convert one table to another
+if and only if the [two ratios *Gm*²/(ℏ*c*) agree](RecognitionPhysics/Derivation/Constants/GravitationalRatio.lean).
+Under a convention that fixes speed, the speed entries must also agree.
+Which physical mass to use remains an input.
+
+For a finite table with integer dimensions, there is always a
+[finite list of invariant products](RecognitionPhysics/Derivation/Constants/UnitEquivalence.lean)
+that settles the same question. The powers in each product cancel the
+unit changes. For [signed readings](RecognitionPhysics/Derivation/Constants/UnitSign.lean),
+zeros and signs must agree first. The products then test only the nonzero
+entries. A conversion can exist even when the
+[unit scales are not unique](RecognitionPhysics/Derivation/Constants/UnitRecovery.lean).
+
+Suppose each log reading differs from a known log baseline by an integer
+linear combination of real parameters and log unit scales. A product that
+cancels the units and every parameter except one determines that parameter.
+If there is no such product and all parameter values are allowed, the
+[chosen coordinate can take any real value](RecognitionPhysics/Derivation/Constants/ParameterIdentifiability.lean)
+at each fit, as other parameters and units adjust. The
+[finite tests](RecognitionPhysics/Derivation/Constants/FiniteParameterTests.lean)
+separate existence of a fit from uniqueness. Applying them to
+[a physical family](RecognitionPhysics/Derivation/Constants/PhysicalTableSelection.lean)
+requires the stated response law, baseline and admissible worlds.
+
+**What do neutrino measurements determine together?** In a model with
+three nonnegative squared masses, consistent signed differences leave a
+[common shift](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoGapRay.lean).
+An exact weighted sum fixes it if and only if the
+[weights have nonzero total](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoWeightTotal.lean).
+For interval data, the [possible mass sums](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoKnownMassSum.lean)
+depend on which spectra meet all constraints at once. A finite set of
+candidates suffices to characterize the range. When the total weight is
+zero and the data are feasible, there is no upper bound. If the weights
+are unknown but nonnegative and sum to one, a
+[separate theorem](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoUnknownMassSum.lean)
+gives the exact range with three possible lower witnesses and three
+possible upper witnesses.
+
+In one [example](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoMassExample.lean),
+suppose 0 < *A* ≤ *B*, every signed difference of squared masses lies in
+[−*B*, *B*] and their mean lies in [*A*/3, *B*/3]. Each squared mass can
+individually take any value from 0 to *B*. The three cannot all reach zero
+or all reach *B* together. The possible sums of the masses fill exactly
+[√*A*, √(3*B*)]. These bounds assume the supplied data. They give no
+measured mass.
+
+**Can four comparisons use one pair of parameters?** For the
+[three output formulas and four rows](RecognitionPhysics/Derivation/Constants/FourLoopRows.lean),
+require every output to lie within the same multiple of its quoted
+width in every row. The fourth row uses the supplied SMDR residuals
+to reconstruct comparison values at the specified reference. The
+[smallest possible multiple](RecognitionPhysics/Derivation/Constants/FourLoopStrength.lean)
+is 2213/2215 when the strength and stiffness are real and shared across
+all rows. The two extreme weak readings alone force that much separation.
+With integer strength, the optimum occurs at 1 and requires between
+1.34981 and 1.34983 widths.
+
+Allow each of the twelve comparison values to move independently by at
+most *r* in absolute units. Leave widths fixed and allow both real
+parameters to be chosen again after seeing the shifts. Every such table
+can be fit within one width exactly when
+[*r* ≤ 0.0000004](RecognitionPhysics/Derivation/Constants/FourLoopPerturbation.lean)
+for *r* ≥ 0. This is a worst-case inequality for these inputs. It assigns
+no confidence level or probability to the fit.
 
 **How much can an outside observer recover?** In the
 [two-cell model](RecognitionPhysics/Holography/CellGluedPair.lean), each
@@ -343,7 +410,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1260 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1296 modules plus the audit module
 lake exe cache get
 lake build
 

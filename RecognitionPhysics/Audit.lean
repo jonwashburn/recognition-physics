@@ -819,3 +819,61 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Holography.PairSeams.seam_equations
 #print axioms RecognitionPhysics.Derivation.Holography.PairSeams.records_per_seam
 #print axioms RecognitionPhysics.Derivation.Holography.PairSeams.states_per_seam
+
+/- When can one change of units explain every reading? -/
+#print axioms RecognitionPhysics.Derivation.Constants.UnitEquivalence.finite_classification
+#print axioms RecognitionPhysics.Derivation.Constants.UnitEquivalence.finite_factorization
+#print axioms RecognitionPhysics.Derivation.Constants.UnitSign.signed_finite
+#print axioms RecognitionPhysics.Derivation.Constants.UnitSign.all_zero
+#print axioms RecognitionPhysics.Derivation.Constants.UnitCalibration.free_iff
+#print axioms RecognitionPhysics.Derivation.Constants.UnitCalibration.fixed_iff
+#print axioms RecognitionPhysics.Derivation.Constants.UnitRecovery.calibration_injective
+#print axioms RecognitionPhysics.Derivation.Constants.UnitRecovery.movable_unit
+#print axioms RecognitionPhysics.Derivation.Constants.GravitationalRatio.free_quartet
+#print axioms RecognitionPhysics.Derivation.Constants.GravitationalRatio.fixed_quartet
+
+/- Which parameters can be identified? -/
+#print axioms RecognitionPhysics.Derivation.Constants.JointFeasibility.possible_iff_products
+#print axioms RecognitionPhysics.Derivation.Constants.ParameterContrast.recover
+#print axioms RecognitionPhysics.Derivation.Constants.ParameterIdentifiability.ambiguity
+#print axioms RecognitionPhysics.Derivation.Constants.ParameterIdentifiability.identifies_iff
+#print axioms RecognitionPhysics.Derivation.Constants.ParameterIdentifiability.jointly_iff
+#print axioms RecognitionPhysics.Derivation.Constants.FiniteParameterTests.finite_fit_criterion
+#print axioms RecognitionPhysics.Derivation.Constants.PhysicalTableSelection.all_fits_selection
+#print axioms RecognitionPhysics.Derivation.Constants.PhysicalTableSelection.finite_physical_criterion
+
+/- Mass squares determined by differences and an endpoint -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoGapRay.matches_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoGapRay.possible_gaps
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoWeightTotal.identifies_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoEndpointInterval.known_range
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoWeightRange.offset_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUnknownWeights.unknown_unique_exact
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoGapIntervals.interval_gaps_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoIntervalWitnesses.pinned_exact
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoFeasibility.joint_possible
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoFeasibility.mass_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUncalibratedIntervals.uncalibrated_possible
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoErrorBounds.sharp
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoSharedData.sharp_diameter
+
+/- Exact bounds on a sum of three masses -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoKnownMassSum.finite_options
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoKnownMassSum.joint_sum_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoKnownMassSum.no_upper_bound
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoUnknownMassSum.unknown_sum_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassExample.individual_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassExample.incompatible_corners
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.NeutrinoMassExample.example_sum_iff
+
+/- One pair of parameters for four comparison rows -/
+#print axioms RecognitionPhysics.Derivation.Constants.FourLoopRows.recenter
+#print axioms RecognitionPhysics.Derivation.Constants.FourLoopRows.fits_iff
+#print axioms RecognitionPhysics.Derivation.Constants.FourLoopEnvelope.sharp_width
+#print axioms RecognitionPhysics.Derivation.Constants.FourLoopStrength.shared_minimum
+#print axioms RecognitionPhysics.Derivation.Constants.FourLoopStrength.optimal_strengths
+#print axioms RecognitionPhysics.Derivation.Constants.FourLoopStrength.one_width_strengths
+#print axioms RecognitionPhysics.Derivation.Constants.FourLoopStrength.integer_minimum
+#print axioms RecognitionPhysics.Derivation.Constants.FourLoopStrength.unit_strength_width
+#print axioms RecognitionPhysics.Derivation.Constants.FourLoopPerturbation.refit_iff
+#print axioms RecognitionPhysics.Derivation.Constants.FourLoopPerturbation.one_width_margin
