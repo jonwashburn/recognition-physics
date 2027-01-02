@@ -1476,6 +1476,9 @@ import RecognitionPhysics.Derivation.Quantum.QubitProbe
 import RecognitionPhysics.Derivation.Quantum.QubitBisector
 import RecognitionPhysics.Derivation.Quantum.QubitBinaryRecovery
 import RecognitionPhysics.Derivation.Quantum.QubitFrontier
+import RecognitionPhysics.Derivation.Foundation.AttainedCosts
+import RecognitionPhysics.Derivation.Foundation.CostRepresentatives
+import RecognitionPhysics.Derivation.Quantum.SharpUpdate
 
 /-!
 # Recognition Physics
@@ -1509,5 +1512,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1478 modules and every headline theorem.
+1481 modules and every headline theorem.
 -/

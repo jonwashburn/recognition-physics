@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 40,240 constants across 1478 library modules (29,508 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 40,331 constants across 1481 library modules (29,582 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 1252 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 1277 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -28,6 +28,42 @@ that give its assumptions and scope.
 - [Estimates and limits](#estimates-and-limits)
 
 ### Cost and scale
+
+**When does a comparison law force the canonical cost?**
+Suppose *F* is continuous and strictly convex on positive ratios, agrees
+at reciprocals, vanishes at 1 and has unit second derivative in log
+coordinates at zero. At ratio 2 these conditions allow both 1/4 and 9/32.
+What distinguishes the two costs?
+
+Two positive ratios have the same cost exactly when they are equal
+or reciprocal. To see why, suppose two distinct, nonreciprocal ratios
+have equal cost. Taking reciprocals produces at least three distinct
+ratios at that cost. Strict convexity puts the middle one below the
+other two, a contradiction. The [proof](RecognitionPhysics/Derivation/Foundation/CostRepresentatives.lean)
+also shows that the ledger can use any admissible cost with its states
+and charge unchanged. The substitution rule follows from the description
+of equal costs.
+
+The [comparison ledger](RecognitionPhysics/Derivation/Foundation/LedgerCanonicality.lean)
+allows substitution of equal costs in the expression *F*(*xy*) + *F*(*x/y*).
+This gives a single function *P* of *u* = *F*(*x*) and *v* = *F*(*y*).
+The [range proof](RecognitionPhysics/Derivation/Foundation/AttainedCosts.lean)
+shows that every nonnegative cost occurs. The earlier
+[all-real lifting argument](RecognitionPhysics/Derivation/Foundation/DAlembert/LedgerFactorization.lean)
+also requires negative costs and therefore cannot apply here.
+
+On the attained range the canonical formula *F*(*x*) = (*x* + 1/*x*)/2 − 1
+is equivalent to two conditions. For every fixed *u*, *P* is affine in *v*,
+and *P*(1,1) = 6. Here the two ones are costs. When the first condition
+holds, symmetry and the value at zero force
+
+> *P*(*u*,*v*) = 2*u* + 2*v* + (*P*(1,1) − 4)*uv*.
+
+Both conditions matter. The cost *J*(*x*²)/4 is affine in this sense
+and gives *P*(1,1) = 12. Another agrees with *J* up to cost 6
+and gives *P*(1,1) = 6, but its law is nonlinear and its cost differs
+from *J* at ratio 16. See `ledger_iff`, `diagonal_independent` and
+`affinity_independent` in the range proof.
 
 **Which comparisons force the golden ratio along a sequence of states?**
 Let each state have a positive reading. Compare any positive number of
@@ -600,6 +636,36 @@ a numerical value to Λ in nature.
 
 ### Quantum states and fields
 
+**When is the state after a measurement determined?**
+In three dimensions, ask whether a system is in the plane of the first
+two coordinates. On a yes answer, interchange the two coordinates.
+All outcome probabilities agree with those of projection onto the
+plane, and immediate repetition gives the same answer. The first basis
+state has become the second. A later question can tell the difference.
+
+For a Hermitian projection *P*, let *Q* = 1 − *P*. Consider a pair of
+finite Kraus families on the same finite complex space. The
+[measurement theorem](RecognitionPhysics/Derivation/Quantum/SharpUpdate.lean)
+characterizes when the two unnormalized branches are exactly *PXP* and
+*QXQ* for all matrices *X*. Three conditions are necessary and sufficient.
+
+1. The first branch has zero trace weight on *Q* / tr(*Q*).
+2. The second has zero trace weight on *P* / tr(*P*).
+3. Discarding the outcome leaves every density matrix commuting with *P*
+   unchanged.
+
+Omit a test on an empty subspace. The zero weights force each Kraus
+operator to vanish on the wrong subspace. The last condition then fixes
+the action within each subspace and rules out the exchange above.
+
+For the first outcome with positive weight, the resulting state is
+*PρP* / tr(*Pρ*). The proof extends the branch formula to states
+correlated with any finite reference. It also relates the outcome
+weight to the [amplitude reading](RecognitionPhysics/Derivation/Quantum/BornTrace.lean)
+under its reading law, density factorization and trace-preserving
+preparation hypotheses. Whether a particular measurement preserves all
+compatible states is a separate physical question.
+
 **Can observations at two times determine the generator of a quantum evolution?**
 Assume a calibrated clock and evolution by exp(*itH*) for a fixed
 finite Hermitian matrix *H*. Pick a finite family of Hermitian
@@ -1008,7 +1074,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1478 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1481 modules plus the audit module
 lake exe cache get
 lake build
 

@@ -1575,3 +1575,34 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.strict_improvement
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.deficit_range
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.full_deficit_range
+
+/- When does a comparison law on the attained costs determine the canonical cost? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.strict_above
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.nonneg
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.range_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.no_full_range
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.swap
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.same_on_range
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.formula
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.canonical_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.ledger_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.diagonal_independent
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.affinity_independent
+
+/- What does equal cost say about two positive ratios? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.CostRepresentatives.fiber_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.CostRepresentatives.substitution
+#print axioms RecognitionPhysics.Derivation.Foundation.CostRepresentatives.same_states
+#print axioms RecognitionPhysics.Derivation.Foundation.CostRepresentatives.canonical_law
+
+/- When do outcome tests and preservation of compatible states determine both measurement branches? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Silent.annihilates
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Undisturbed.fixes
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.characterization
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Corner.effect
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.trace_preserving
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Corner.reference
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Corner.conditional
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Corner.read_eq_weight
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Repeatable.again
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpUpdate.Example.repeatability_insufficient

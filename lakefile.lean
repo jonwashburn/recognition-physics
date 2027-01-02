@@ -1492,6 +1492,9 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Quantum.QubitBisector,
     `RecognitionPhysics.Derivation.Quantum.QubitBinaryRecovery,
     `RecognitionPhysics.Derivation.Quantum.QubitFrontier,
+    `RecognitionPhysics.Derivation.Foundation.AttainedCosts,
+    `RecognitionPhysics.Derivation.Foundation.CostRepresentatives,
+    `RecognitionPhysics.Derivation.Quantum.SharpUpdate,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]

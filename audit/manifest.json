@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1478 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1481 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1478,
-    "constants": 40240,
-    "theorems": 29508,
+    "modules": 1481,
+    "constants": 40331,
+    "theorems": 29582,
     "union_axioms": 3
   },
   "modules": [
@@ -1498,7 +1498,10 @@
     "RecognitionPhysics.Derivation.Quantum.QubitProbe",
     "RecognitionPhysics.Derivation.Quantum.QubitBisector",
     "RecognitionPhysics.Derivation.Quantum.QubitBinaryRecovery",
-    "RecognitionPhysics.Derivation.Quantum.QubitFrontier"
+    "RecognitionPhysics.Derivation.Quantum.QubitFrontier",
+    "RecognitionPhysics.Derivation.Foundation.AttainedCosts",
+    "RecognitionPhysics.Derivation.Foundation.CostRepresentatives",
+    "RecognitionPhysics.Derivation.Quantum.SharpUpdate"
   ],
   "declarations": [
     {
@@ -12724,6 +12727,231 @@
         "propext"
       ],
       "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.strict_above",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.range_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.no_full_range",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.swap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.same_on_range",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.formula",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.canonical_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.ledger_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.diagonal_independent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.affinity_independent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does a comparison law on the attained costs determine the canonical cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.CostRepresentatives.fiber_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does equal cost say about two positive ratios?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.CostRepresentatives.substitution",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does equal cost say about two positive ratios?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.CostRepresentatives.same_states",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does equal cost say about two positive ratios?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.CostRepresentatives.canonical_law",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does equal cost say about two positive ratios?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpUpdate.Silent.annihilates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpUpdate.Undisturbed.fixes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpUpdate.characterization",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpUpdate.Corner.effect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpUpdate.trace_preserving",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpUpdate.Corner.reference",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpUpdate.Corner.conditional",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpUpdate.Corner.read_eq_weight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpUpdate.Repeatable.again",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpUpdate.Example.repeatability_insufficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do outcome tests and preservation of compatible states determine both measurement branches?"
     }
   ]
 }
