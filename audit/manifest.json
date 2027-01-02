@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1322 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1360 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1322,
-    "constants": 37752,
-    "theorems": 27634,
+    "modules": 1360,
+    "constants": 38468,
+    "theorems": 28168,
     "union_axioms": 3
   },
   "modules": [
@@ -1342,7 +1342,45 @@
     "RecognitionPhysics.Derivation.Foundation.UnseenGoldenJoin",
     "RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum",
     "RecognitionPhysics.Derivation.Quantum.SharpStability",
-    "RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier"
+    "RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier",
+    "RecognitionPhysics.Derivation.Constants.MassAnchorCost",
+    "RecognitionPhysics.Derivation.Constants.MassAssignment",
+    "RecognitionPhysics.Derivation.Constants.MassAssignmentBounds",
+    "RecognitionPhysics.Derivation.Constants.MassAssignmentCommon",
+    "RecognitionPhysics.Derivation.Constants.MassAssignmentNominal",
+    "RecognitionPhysics.Derivation.Constants.MassBudget",
+    "RecognitionPhysics.Derivation.Constants.MassBudgetProton",
+    "RecognitionPhysics.Derivation.Constants.MassBudgetWinner",
+    "RecognitionPhysics.Derivation.Constants.MassCalibrationIdentity",
+    "RecognitionPhysics.Derivation.Constants.MassCalibrationRatios",
+    "RecognitionPhysics.Derivation.Constants.MassFrontier",
+    "RecognitionPhysics.Derivation.Constants.MassFrontierBounds",
+    "RecognitionPhysics.Derivation.Constants.MassScaleOptimum",
+    "RecognitionPhysics.Derivation.Constants.MassShape",
+    "RecognitionPhysics.Derivation.Constants.MassTargetCeiling",
+    "RecognitionPhysics.Derivation.Constants.MassTriplet",
+    "RecognitionPhysics.Derivation.Quantum.SharpPolar",
+    "RecognitionPhysics.Derivation.Quantum.SharpGap",
+    "RecognitionPhysics.Derivation.Quantum.SharpDecoder",
+    "RecognitionPhysics.Derivation.Quantum.SharpRate",
+    "RecognitionPhysics.Derivation.Quantum.SharpOrder",
+    "RecognitionPhysics.Derivation.Economics.ConsumptionCapacity",
+    "RecognitionPhysics.Derivation.Economics.StockCalibration",
+    "RecognitionPhysics.Derivation.Economics.MutualBonds",
+    "RecognitionPhysics.Derivation.Economics.ResourceLedger",
+    "RecognitionPhysics.Derivation.Economics.CapacityComparison",
+    "RecognitionPhysics.Derivation.Economics.CapacityReading",
+    "RecognitionPhysics.Derivation.Economics.Appropriation",
+    "RecognitionPhysics.Derivation.Economics.ResourceTests",
+    "RecognitionPhysics.Derivation.Economics.ResourceOrder",
+    "RecognitionPhysics.Derivation.Economics.SharedResource",
+    "RecognitionPhysics.Derivation.Economics.Attainable",
+    "RecognitionPhysics.Derivation.Economics.SixReadings",
+    "RecognitionPhysics.Derivation.Economics.OpportunityLedger",
+    "RecognitionPhysics.Derivation.Economics.AvailableAction",
+    "RecognitionPhysics.Derivation.Economics.OpportunityChange",
+    "RecognitionPhysics.Derivation.Economics.PhysicalUpdate",
+    "RecognitionPhysics.Derivation.Economics.UnusableResources"
   ],
   "declarations": [
     {
@@ -7739,6 +7777,641 @@
         "propext"
       ],
       "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassShape.numeric",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which mass values can one scale fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassTriplet.rigidity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which mass values can one scale fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleOptimum.optimal_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which mass values can one scale fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleOptimum.free_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which mass values can one scale fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassCalibrationIdentity.identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which mass values can one scale fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassCalibrationRatios.free_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which mass values can one scale fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassAnchorCost.feasible_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which mass values can one scale fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassBudget.threshold_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the nominal inputs constrain the fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassBudgetProton.lower_rungs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the nominal inputs constrain the fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassBudgetWinner.edge_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the nominal inputs constrain the fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassBudgetWinner.minimizer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the nominal inputs constrain the fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassFrontier.achievable_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the nominal inputs constrain the fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassFrontier.strict_tradeoff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the nominal inputs constrain the fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassFrontier.floor_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the nominal inputs constrain the fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassFrontier.common_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the nominal inputs constrain the fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassFrontierBounds.nominal_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the nominal inputs constrain the fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassFrontierBounds.exact_anchors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the nominal inputs constrain the fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassAssignment.exact_feasibility",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What follows from putting the electron at two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassAssignmentNominal.nominal_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What follows from putting the electron at two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassAssignmentNominal.nominal_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What follows from putting the electron at two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassTargetCeiling.upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What follows from putting the electron at two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassTargetCeiling.attains",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What follows from putting the electron at two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassAssignmentBounds.minimum_anchor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What follows from putting the electron at two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassAssignmentCommon.fixed_threshold",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What follows from putting the electron at two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.polar_decoder",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.polar_commutator",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.test_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.exists_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.mass_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.decoder_complete",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.reference_variation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.decoder_joint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.residual_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.universal_decoder",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.gap_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpRate.scalar_commutant_rate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large can the recovery error be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpOrder.exact_forcing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery error equal the score deficit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpOrder.channel_formula",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery error equal the score deficit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpOrder.score_maximum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery error equal the score deficit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpOrder.lower_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery error equal the score deficit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpOrder.upper_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery error equal the score deficit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpOrder.least_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery error equal the score deficit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpOrder.exact_order",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery error equal the score deficit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.ConsumptionCapacity.greatest",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.StockCalibration.canonical",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.StockCalibration.recover_offset",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.MutualBonds.harm_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.ResourceLedger.realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.ResourceLedger.total_change",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.CapacityComparison.harm_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.CapacityReading.total_once",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.CapacityReading.timing",
+      "axioms": [
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.Appropriation.loses_option",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.Appropriation.cost_change",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.Appropriation.aggregate_and_local",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Effects on participants and on their shared resources"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.ResourceTests.repeated",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.ResourceOrder.included_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.SharedResource.material_split",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.SharedResource.conservation",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.Attainable.exactly",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.Attainable.all_by_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.SixReadings.minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.OpportunityLedger.complete",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.OpportunityLedger.equality",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.OpportunityLedger.forced_strain",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.AvailableAction.accept_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.OpportunityChange.step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.PhysicalUpdate.step_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.PhysicalUpdate.run_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.UnusableResources.exact_set",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Economics.UnusableResources.no_material_readout",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which actions remain possible?"
     }
   ]
 }

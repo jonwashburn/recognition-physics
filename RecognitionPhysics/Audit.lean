@@ -948,3 +948,88 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Exchange.JointSize.strict_upper
 #print axioms RecognitionPhysics.Derivation.Exchange.JointSize.two_people
 #print axioms RecognitionPhysics.Derivation.Exchange.JointSize.seven_of_forty_nine
+
+/- Which mass values can one scale fit? -/
+#print axioms RecognitionPhysics.Derivation.Constants.MassShape.numeric
+#print axioms RecognitionPhysics.Derivation.Constants.MassTriplet.rigidity
+#print axioms RecognitionPhysics.Derivation.Constants.MassScaleOptimum.optimal_iff
+#print axioms RecognitionPhysics.Derivation.Constants.MassScaleOptimum.free_iff
+#print axioms RecognitionPhysics.Derivation.Constants.MassCalibrationIdentity.identity
+#print axioms RecognitionPhysics.Derivation.Constants.MassCalibrationRatios.free_lower
+#print axioms RecognitionPhysics.Derivation.Constants.MassAnchorCost.feasible_iff
+
+/- How do the nominal inputs constrain the fit? -/
+#print axioms RecognitionPhysics.Derivation.Constants.MassBudget.threshold_bounds
+#print axioms RecognitionPhysics.Derivation.Constants.MassBudgetProton.lower_rungs
+#print axioms RecognitionPhysics.Derivation.Constants.MassBudgetWinner.edge_unique
+#print axioms RecognitionPhysics.Derivation.Constants.MassBudgetWinner.minimizer
+#print axioms RecognitionPhysics.Derivation.Constants.MassFrontier.achievable_iff
+#print axioms RecognitionPhysics.Derivation.Constants.MassFrontier.strict_tradeoff
+#print axioms RecognitionPhysics.Derivation.Constants.MassFrontier.floor_iff
+#print axioms RecognitionPhysics.Derivation.Constants.MassFrontier.common_iff
+#print axioms RecognitionPhysics.Derivation.Constants.MassFrontierBounds.nominal_bounds
+#print axioms RecognitionPhysics.Derivation.Constants.MassFrontierBounds.exact_anchors
+
+/- What follows from putting the electron at two? -/
+#print axioms RecognitionPhysics.Derivation.Constants.MassAssignment.exact_feasibility
+#print axioms RecognitionPhysics.Derivation.Constants.MassAssignmentNominal.nominal_bounds
+#print axioms RecognitionPhysics.Derivation.Constants.MassAssignmentNominal.nominal_iff
+#print axioms RecognitionPhysics.Derivation.Constants.MassTargetCeiling.upper
+#print axioms RecognitionPhysics.Derivation.Constants.MassTargetCeiling.attains
+#print axioms RecognitionPhysics.Derivation.Constants.MassAssignmentBounds.minimum_anchor
+#print axioms RecognitionPhysics.Derivation.Constants.MassAssignmentCommon.fixed_threshold
+
+/- How large can the recovery error be? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.polar_decoder
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.polar_commutator
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.test_error
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.exists_gap
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.mass_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.decoder_complete
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.reference_variation
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.decoder_joint
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.residual_error
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.universal_decoder
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.gap_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpRate.scalar_commutant_rate
+
+/- When does recovery error equal the score deficit? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpOrder.exact_forcing
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpOrder.channel_formula
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpOrder.score_maximum
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpOrder.lower_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpOrder.upper_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpOrder.least_error
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpOrder.exact_order
+
+/- Effects on participants and on their shared resources -/
+#print axioms RecognitionPhysics.Derivation.Economics.ConsumptionCapacity.greatest
+#print axioms RecognitionPhysics.Derivation.Economics.StockCalibration.canonical
+#print axioms RecognitionPhysics.Derivation.Economics.StockCalibration.recover_offset
+#print axioms RecognitionPhysics.Derivation.Economics.MutualBonds.harm_eq
+#print axioms RecognitionPhysics.Derivation.Economics.ResourceLedger.realizes
+#print axioms RecognitionPhysics.Derivation.Economics.ResourceLedger.total_change
+#print axioms RecognitionPhysics.Derivation.Economics.CapacityComparison.harm_iff
+#print axioms RecognitionPhysics.Derivation.Economics.CapacityReading.total_once
+#print axioms RecognitionPhysics.Derivation.Economics.CapacityReading.timing
+#print axioms RecognitionPhysics.Derivation.Economics.Appropriation.loses_option
+#print axioms RecognitionPhysics.Derivation.Economics.Appropriation.cost_change
+#print axioms RecognitionPhysics.Derivation.Economics.Appropriation.aggregate_and_local
+
+/- Which actions remain possible? -/
+#print axioms RecognitionPhysics.Derivation.Economics.ResourceTests.repeated
+#print axioms RecognitionPhysics.Derivation.Economics.ResourceOrder.included_iff
+#print axioms RecognitionPhysics.Derivation.Economics.SharedResource.material_split
+#print axioms RecognitionPhysics.Derivation.Economics.SharedResource.conservation
+#print axioms RecognitionPhysics.Derivation.Economics.Attainable.exactly
+#print axioms RecognitionPhysics.Derivation.Economics.Attainable.all_by_one
+#print axioms RecognitionPhysics.Derivation.Economics.SixReadings.minimum
+#print axioms RecognitionPhysics.Derivation.Economics.OpportunityLedger.complete
+#print axioms RecognitionPhysics.Derivation.Economics.OpportunityLedger.equality
+#print axioms RecognitionPhysics.Derivation.Economics.OpportunityLedger.forced_strain
+#print axioms RecognitionPhysics.Derivation.Economics.AvailableAction.accept_iff
+#print axioms RecognitionPhysics.Derivation.Economics.OpportunityChange.step
+#print axioms RecognitionPhysics.Derivation.Economics.PhysicalUpdate.step_eq
+#print axioms RecognitionPhysics.Derivation.Economics.PhysicalUpdate.run_iff
+#print axioms RecognitionPhysics.Derivation.Economics.UnusableResources.exact_set
+#print axioms RecognitionPhysics.Derivation.Economics.UnusableResources.no_material_readout

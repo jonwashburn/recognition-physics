@@ -8,12 +8,98 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 37,752 constants across 1322 library modules (27,634 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 38,468 constants across 1360 library modules (28,168 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 715 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 786 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**How closely can one scale fit three masses?** Give each mass the form
+*s* φⁿ, with the same positive scale *s* and an arbitrary integer for
+each particle. Use the [nominal inputs](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean)
+for the electron mass *E*, the proton to electron ratio *P* and the
+electron to muon ratio *R*. Compare the masses to *E*, *EP* and *E/R*.
+The error for one prediction is its absolute difference from its target
+divided by the target.
+
+Even with this freedom, the smallest possible worst error is
+[between 11.066002% and 11.066004%](RecognitionPhysics/Derivation/Constants/MassShape.lean).
+At the [optimum](RecognitionPhysics/Derivation/Constants/MassScaleOptimum.lean),
+the proton and muon exponents exceed the electron exponent by 16 and 11.
+Put *A* = φ¹⁶/*P* and *B* = φ¹¹*R*. The predicted electron mass is
+2*E*/(*A* + *B*). The proton excess and muon deficit are both
+(*A* − *B*)/(*A* + *B*) as fractions of their respective targets.
+
+Now require the native scale, the same conversion to kilograms, the
+specified speed and the nominal decimals for ℏ and *G*. The
+[minimum worst error](RecognitionPhysics/Derivation/Constants/MassFrontierBounds.lean)
+rises to between 21.340% and 21.348%. Allowing the two latter inputs to
+vary by a common fraction *d* [improves the fit](RecognitionPhysics/Derivation/Constants/MassFrontier.lean)
+until *d* reaches a threshold between 8.824% and 8.831%.
+Fixing the [electron exponent to 2](RecognitionPhysics/Derivation/Constants/ElectronRung.lean)
+while requiring both nominal decimals puts the [smallest worst fractional error](RecognitionPhysics/Derivation/Constants/MassAssignmentNominal.lean)
+between 3.75 × 10²² and 3.77 × 10²². These bounds test the single-power
+identification under the stated conversions. They assign no measurement
+uncertainties.
+
+**Can a decoder work before we choose the tests?** Yes, for the following
+finite-dimensional problem. For each sharp binary test use its two
+nonzero eigenspaces, equally likely, with a uniformly mixed state in
+each. Let *P*ⱼ be the positive projection, *w*ⱼ the larger eigenspace
+dimension and *u*ⱼ the supremum of the success probability over the
+available binary effects. Equivalently *u*ⱼ is the oriented score
+supremum divided by the absolute nonzero contrast.
+
+Suppose every traceless input matrix *X* satisfies
+κ ‖*X*‖² ≤ ∑ⱼ ‖*P*ⱼ *X* − *X P*ⱼ‖² in the Hilbert-Schmidt norm.
+Some κ > 0 works exactly when only scalar matrices commute with all
+the tests. For each trace-preserving channel given by a finite family
+of Kraus matrices, [one decoder](RecognitionPhysics/Derivation/Quantum/SharpRate.lean)
+bounds the change in any binary event probability by
+
+4 ∑ⱼ *w*ⱼ (1 − *u*ⱼ) / κ.
+
+It works for all joint states with any finite reference and every
+qualifying test family. The decoder itself can use unrestricted
+trace-preserving operations. The bound has no output dimension or
+Kraus count factor.
+
+Take the two fixed X and Z qubit tests and apply Z with probability
+*p* between zero and one half, leaving the state alone otherwise.
+If the test projections are available, the best success probabilities
+are 1 − *p* and 1. The [least possible worst probability error](RecognitionPhysics/Derivation/Quantum/SharpOrder.lean)
+is exactly *p*. This example rules out a bound that vanishes faster
+than the sum of the deficits.
+
+**What can two people do with the resources they have?** In the
+[two-person model](RecognitionPhysics/Economics/Foundation/ResourceDynamics.lean),
+each person can consume a ready unit, retrieve a stored unit, or use
+one unit each of raw stock and effort to make two ready units. Only
+ready units can move between people. A pair of additional consumption
+counts is [attainable](RecognitionPhysics/Derivation/Economics/Attainable.lean)
+exactly when their sum is at most the combined supply. For each person
+count ready units, stored units and twice the smaller of raw stock and
+effort.
+
+To compare every possible sequence of actions, read the ready units,
+stored units and smaller of raw stock and effort for each person.
+Compare all six coordinates in the same direction.
+[Six is the minimum](RecognitionPhysics/Derivation/Economics/SixReadings.lean)
+for any real-valued coordinates with this comparison rule. Calibrate
+the readings as six bonds to a shared account. On a realizable ledger
+the [current bonds and proposed actions](RecognitionPhysics/Derivation/Economics/PhysicalUpdate.lean)
+determine feasibility and, on success, the entire final ledger. The
+bonds still leave [unusable supplies](RecognitionPhysics/Derivation/Economics/UnusableResources.lean)
+undetermined.
+
+A separate [two-bond example](RecognitionPhysics/Derivation/Economics/Appropriation.lean)
+uses ready plus stored units for each person, offset by one and
+normalized to individual requirements. Production followed by a
+transfer preserves material and lowers whole cost by 7/8. The second
+person loses the option to consume and their incident cost rises by 1/4.
+The transfer fails the ledger inequality used for consent. The example
+specifies both the calibration and the meaning of that inequality.
 
 **What happens when quantum decisions are almost perfect?** A sharp
 binary test asks which of two nonzero complementary eigenspaces supplied
@@ -505,7 +591,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1322 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1360 modules plus the audit module
 lake exe cache get
 lake build
 

@@ -1320,6 +1320,44 @@ import RecognitionPhysics.Derivation.Foundation.UnseenGoldenJoin
 import RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum
 import RecognitionPhysics.Derivation.Quantum.SharpStability
 import RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier
+import RecognitionPhysics.Derivation.Constants.MassAnchorCost
+import RecognitionPhysics.Derivation.Constants.MassAssignment
+import RecognitionPhysics.Derivation.Constants.MassAssignmentBounds
+import RecognitionPhysics.Derivation.Constants.MassAssignmentCommon
+import RecognitionPhysics.Derivation.Constants.MassAssignmentNominal
+import RecognitionPhysics.Derivation.Constants.MassBudget
+import RecognitionPhysics.Derivation.Constants.MassBudgetProton
+import RecognitionPhysics.Derivation.Constants.MassBudgetWinner
+import RecognitionPhysics.Derivation.Constants.MassCalibrationIdentity
+import RecognitionPhysics.Derivation.Constants.MassCalibrationRatios
+import RecognitionPhysics.Derivation.Constants.MassFrontier
+import RecognitionPhysics.Derivation.Constants.MassFrontierBounds
+import RecognitionPhysics.Derivation.Constants.MassScaleOptimum
+import RecognitionPhysics.Derivation.Constants.MassShape
+import RecognitionPhysics.Derivation.Constants.MassTargetCeiling
+import RecognitionPhysics.Derivation.Constants.MassTriplet
+import RecognitionPhysics.Derivation.Quantum.SharpPolar
+import RecognitionPhysics.Derivation.Quantum.SharpGap
+import RecognitionPhysics.Derivation.Quantum.SharpDecoder
+import RecognitionPhysics.Derivation.Quantum.SharpRate
+import RecognitionPhysics.Derivation.Quantum.SharpOrder
+import RecognitionPhysics.Derivation.Economics.ConsumptionCapacity
+import RecognitionPhysics.Derivation.Economics.StockCalibration
+import RecognitionPhysics.Derivation.Economics.MutualBonds
+import RecognitionPhysics.Derivation.Economics.ResourceLedger
+import RecognitionPhysics.Derivation.Economics.CapacityComparison
+import RecognitionPhysics.Derivation.Economics.CapacityReading
+import RecognitionPhysics.Derivation.Economics.Appropriation
+import RecognitionPhysics.Derivation.Economics.ResourceTests
+import RecognitionPhysics.Derivation.Economics.ResourceOrder
+import RecognitionPhysics.Derivation.Economics.SharedResource
+import RecognitionPhysics.Derivation.Economics.Attainable
+import RecognitionPhysics.Derivation.Economics.SixReadings
+import RecognitionPhysics.Derivation.Economics.OpportunityLedger
+import RecognitionPhysics.Derivation.Economics.AvailableAction
+import RecognitionPhysics.Derivation.Economics.OpportunityChange
+import RecognitionPhysics.Derivation.Economics.PhysicalUpdate
+import RecognitionPhysics.Derivation.Economics.UnusableResources
 
 /-!
 # Recognition Physics
@@ -1353,5 +1391,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1322 modules and every headline theorem.
+1360 modules and every headline theorem.
 -/
