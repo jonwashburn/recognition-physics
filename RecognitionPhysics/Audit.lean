@@ -3020,3 +3020,75 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.exact_twelve
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.ExactCurve
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.FullRange.exact_curve_iff
+
+/- Coordinates for four matrix blocks -/
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.E
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.entry
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.left_entry
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.right_entry
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.product
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.diagonal
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.row
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.corner
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.Fiber
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.Charts
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.analyze
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.synthesize
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.synthesize_analyze
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.analyze_synthesize
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.decomposition
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.action_in_coordinates
+
+/- The smallest faithful representation -/
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.nonzero_corner
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.faithful_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.rank_formula
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.sharp_bound
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.Columns
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.onColumns
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.standard
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.sharp_example
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.larger_example
+
+/- Maps intertwining all fifteen generators -/
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.intertwining
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.Preserves
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.generators_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.Maps
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.ActsBy
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.fiber_unique
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.preserves_of_fibers
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.classification
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.realize
+
+/- Separate weights on each side of a boundary -/
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryFactors.ensemble
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryFactors.selected
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryFactors.slice
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryFactors.total_mass
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryFactors.slice_mass
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryFactors.marginals
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryFactors.rectangle
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryFactors.of_factors
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryFactors.null_fiber
+
+/- Additive local energies -/
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryEnergy.side
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryEnergy.side_sum_pos
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryEnergy.energyMeasure
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryEnergy.partition
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryEnergy.split
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryEnergy.total
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryEnergy.admissible
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryEnergy.law
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryEnergy.law_conditional
+
+/- What a boundary must reveal -/
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryInformation.constantOn
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryInformation.rigid
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryInformation.pair_test
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryInformation.of_rigid
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryInformation.pairLaw
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryInformation.obstruction
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryInformation.universal_iff
+#print axioms RecognitionPhysics.Derivation.Information.BoundaryInformation.hidden_bit

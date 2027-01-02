@@ -1983,6 +1983,12 @@ import RecognitionPhysics.Derivation.Quantum.QubitCompact
 import RecognitionPhysics.Derivation.Quantum.QubitOptimalReadout
 import RecognitionPhysics.Derivation.Quantum.QubitSaturated
 import RecognitionPhysics.Derivation.Quantum.QubitExact
+import RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates
+import RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity
+import RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries
+import RecognitionPhysics.Derivation.Information.BoundaryFactors
+import RecognitionPhysics.Derivation.Information.BoundaryEnergy
+import RecognitionPhysics.Derivation.Information.BoundaryInformation
 
 /-!
 # Recognition Physics
@@ -2016,5 +2022,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1985 modules and every headline theorem.
+1991 modules and every headline theorem.
 -/

@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 122,924 constants across 1985 library modules (110,394 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 123,045 constants across 1991 library modules (110,492 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 2539 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 2599 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -1059,6 +1059,27 @@ Failure of divisibility by *B* to the power (*r* + 1) gives the pivot.
 Lean also verifies that the [decoded entries](RecognitionPhysics/Derivation/Foundation/Pauli/ProductRows.lean)
 match the original matrices.
 
+**Must the fifteen generators act on exactly 64 dimensions?**
+In the four-block algebra, each block is a complex 16 by 16 matrix.
+Take a unital complex representation. Its
+[coordinate decomposition](RecognitionPhysics/Derivation/Foundation/Pauli/BlockCoordinates.lean#L113)
+assigns a multiplicity space to each block. The action is
+[faithful](RecognitionPhysics/Derivation/Foundation/Pauli/Multiplicity.lean#L24)
+exactly when all four spaces are nonzero. In finite dimension,
+[the dimension of the representation](RecognitionPhysics/Derivation/Foundation/Pauli/Multiplicity.lean#L48)
+is sixteen times the sum of their dimensions. This gives
+[a minimum of 64](RecognitionPhysics/Derivation/Foundation/Pauli/Multiplicity.lean#L55).
+[One copy of each column space](RecognitionPhysics/Derivation/Foundation/Pauli/Multiplicity.lean#L109)
+attains it. [Left multiplication on the algebra](RecognitionPhysics/Derivation/Foundation/Pauli/Multiplicity.lean#L120)
+also gives a faithful action, in dimension 1,024.
+
+A linear map intertwining all fifteen generators amounts to
+[four linear maps](RecognitionPhysics/Derivation/Foundation/Pauli/GeneratorSymmetries.lean#L72),
+one between the two multiplicity spaces for each block.
+[Every such choice works](RecognitionPhysics/Derivation/Foundation/Pauli/GeneratorSymmetries.lean#L89).
+A physical reason for selecting a particular representation would
+be additional information.
+
 #### Matrix proof memory and build order
 
 In one build an individual process used about 31.5 GiB of resident
@@ -1746,6 +1767,26 @@ An absolute change *w* ≥ 0 is
 The bound uses every pair. Access to these comparisons is a premise.
 The readings alone confer no authority to change a participant’s bonds.
 
+**When does a boundary separate two readings?**
+Suppose that knowing a boundary value leaves two sets of finite
+labels. The inside reading depends only on the boundary and the
+left label. The outside reading depends only on the boundary and
+the right label. If the weights factor into a boundary term and
+one local term per side, the [four sums of weights](RecognitionPhysics/Derivation/Information/BoundaryFactors.lean#L78)
+give [conditional independence](RecognitionPhysics/Derivation/Information/BoundaryFactors.lean#L91).
+When the boundary value has [zero probability](RecognitionPhysics/Derivation/Information/BoundaryFactors.lean#L100),
+both products vanish. A [normalized law from additive local energies](RecognitionPhysics/Derivation/Information/BoundaryEnergy.lean#L68)
+supplies such weights when its normalization is finite and nonzero.
+
+What if the only information available is the three reading maps?
+With measurable singletons, the product identity holds
+[for every probability law](RecognitionPhysics/Derivation/Information/BoundaryInformation.lean#L91)
+exactly when each boundary value fixes at least one of the two
+readings. Which side is fixed may vary with the boundary.
+If both sides observe [a shared fair bit](RecognitionPhysics/Derivation/Information/BoundaryInformation.lean#L100)
+and the boundary hides it, the readings always agree.
+Independence would give the outcome (false, true) probability ¼.
+
 ### Estimates and limits
 
 **What survives a large-window or long-wave limit?** A [single central starting cell](RecognitionPhysics/Derivation/Foundation/PostingSpread/WideWindowSpread.lean) gives limiting width √2 |κ| T / |ℏ| for T ≥ 0 and ℏ ≠ 0. In the [four-state dispersion model](RecognitionPhysics/Derivation/Foundation/KeptEnergyMomentum/FourStateDispersion.lean) the squared rescaled rate tends to |d|² + (μ/3)² as the scale approaches zero from above. Equal lengths need not give equal fourth-order corrections. The [axis and diagonal](RecognitionPhysics/Derivation/Foundation/TurningKept/NoQuadrupole.lean) yield 2/5 and −4/15 for the displayed quartic residual.
@@ -1838,7 +1879,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1985 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1991 modules plus the audit module
 lake exe cache get
 # On a memory-limited machine, build the matrix modules sequentially here.
 lake build

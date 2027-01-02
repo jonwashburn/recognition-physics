@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1985 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1991 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1985,
-    "constants": 122924,
-    "theorems": 110394,
+    "modules": 1991,
+    "constants": 123045,
+    "theorems": 110492,
     "union_axioms": 3
   },
   "modules": [
@@ -2005,7 +2005,13 @@
     "RecognitionPhysics.Derivation.Quantum.QubitCompact",
     "RecognitionPhysics.Derivation.Quantum.QubitOptimalReadout",
     "RecognitionPhysics.Derivation.Quantum.QubitSaturated",
-    "RecognitionPhysics.Derivation.Quantum.QubitExact"
+    "RecognitionPhysics.Derivation.Quantum.QubitExact",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries",
+    "RecognitionPhysics.Derivation.Information.BoundaryFactors",
+    "RecognitionPhysics.Derivation.Information.BoundaryEnergy",
+    "RecognitionPhysics.Derivation.Information.BoundaryInformation"
   ],
   "declarations": [
     {
@@ -24778,6 +24784,534 @@
         "propext"
       ],
       "group": "Attaining the exact signal in twelve coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.E",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.entry",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.left_entry",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.right_entry",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.product",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.diagonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.row",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.corner",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.Fiber",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.Charts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.analyze",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.synthesize",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.synthesize_analyze",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.analyze_synthesize",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.decomposition",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates.action_in_coordinates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coordinates for four matrix blocks"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.nonzero_corner",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The smallest faithful representation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.faithful_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The smallest faithful representation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.rank_formula",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The smallest faithful representation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.sharp_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The smallest faithful representation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.Columns",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The smallest faithful representation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.onColumns",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The smallest faithful representation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.standard",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The smallest faithful representation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.sharp_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The smallest faithful representation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity.larger_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The smallest faithful representation"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.intertwining",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Maps intertwining all fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.Preserves",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Maps intertwining all fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.generators_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Maps intertwining all fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.Maps",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Maps intertwining all fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.ActsBy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Maps intertwining all fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.fiber_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Maps intertwining all fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.preserves_of_fibers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Maps intertwining all fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.classification",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Maps intertwining all fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries.realize",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Maps intertwining all fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryFactors.ensemble",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separate weights on each side of a boundary"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryFactors.selected",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separate weights on each side of a boundary"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryFactors.slice",
+      "axioms": [],
+      "group": "Separate weights on each side of a boundary"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryFactors.total_mass",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separate weights on each side of a boundary"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryFactors.slice_mass",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separate weights on each side of a boundary"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryFactors.marginals",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separate weights on each side of a boundary"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryFactors.rectangle",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separate weights on each side of a boundary"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryFactors.of_factors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separate weights on each side of a boundary"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryFactors.null_fiber",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Separate weights on each side of a boundary"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryEnergy.side",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Additive local energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryEnergy.side_sum_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Additive local energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryEnergy.energyMeasure",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Additive local energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryEnergy.partition",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Additive local energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryEnergy.split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Additive local energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryEnergy.total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Additive local energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryEnergy.admissible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Additive local energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryEnergy.law",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Additive local energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryEnergy.law_conditional",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Additive local energies"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryInformation.constantOn",
+      "axioms": [],
+      "group": "What a boundary must reveal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryInformation.rigid",
+      "axioms": [],
+      "group": "What a boundary must reveal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryInformation.pair_test",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What a boundary must reveal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryInformation.of_rigid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What a boundary must reveal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryInformation.pairLaw",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What a boundary must reveal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryInformation.obstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What a boundary must reveal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryInformation.universal_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What a boundary must reveal"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Information.BoundaryInformation.hidden_bit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What a boundary must reveal"
     }
   ]
 }

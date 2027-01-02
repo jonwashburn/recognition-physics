@@ -1999,6 +1999,12 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Quantum.QubitOptimalReadout,
     `RecognitionPhysics.Derivation.Quantum.QubitSaturated,
     `RecognitionPhysics.Derivation.Quantum.QubitExact,
+    `RecognitionPhysics.Derivation.Foundation.Pauli.BlockCoordinates,
+    `RecognitionPhysics.Derivation.Foundation.Pauli.Multiplicity,
+    `RecognitionPhysics.Derivation.Foundation.Pauli.GeneratorSymmetries,
+    `RecognitionPhysics.Derivation.Information.BoundaryFactors,
+    `RecognitionPhysics.Derivation.Information.BoundaryEnergy,
+    `RecognitionPhysics.Derivation.Information.BoundaryInformation,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]
