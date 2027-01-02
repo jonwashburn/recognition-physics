@@ -1358,6 +1358,27 @@ import RecognitionPhysics.Derivation.Economics.AvailableAction
 import RecognitionPhysics.Derivation.Economics.OpportunityChange
 import RecognitionPhysics.Derivation.Economics.PhysicalUpdate
 import RecognitionPhysics.Derivation.Economics.UnusableResources
+import RecognitionPhysics.Physics.Gravity.ConnectionCurvature
+import RecognitionPhysics.Physics.Gravity.ContractedBianchi
+import RecognitionPhysics.Physics.Gravity.CoordinateMatrices
+import RecognitionPhysics.Physics.Gravity.CosmologicalAction
+import RecognitionPhysics.Physics.Gravity.CosmologicalEquation
+import RecognitionPhysics.Physics.Gravity.CosmologicalExample
+import RecognitionPhysics.Physics.Gravity.CurvatureContraction
+import RecognitionPhysics.Physics.Gravity.CyclicDerivative
+import RecognitionPhysics.Physics.Gravity.EinsteinConservation
+import RecognitionPhysics.Physics.Gravity.EinsteinFactor
+import RecognitionPhysics.Physics.Gravity.ExponentialConnection
+import RecognitionPhysics.Physics.Gravity.ExponentialCurvature
+import RecognitionPhysics.Physics.Gravity.ExponentialMetric
+import RecognitionPhysics.Physics.Gravity.RaisedCurvature
+import RecognitionPhysics.Physics.Gravity.TraceFreeStationarity
+import RecognitionPhysics.Physics.Gravity.TraceFreeTests
+import RecognitionPhysics.Physics.Gravity.VolumeDirection
+import RecognitionPhysics.Physics.Gravity.VolumeVariation
+import RecognitionPhysics.Derivation.Quantum.QubitUpper
+import RecognitionPhysics.Derivation.Quantum.QubitDamping
+import RecognitionPhysics.Derivation.Quantum.QubitOptimal
 
 /-!
 # Recognition Physics
@@ -1391,5 +1412,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1360 modules and every headline theorem.
+1381 modules and every headline theorem.
 -/

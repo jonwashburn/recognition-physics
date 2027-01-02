@@ -8,127 +8,32 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 38,468 constants across 1360 library modules (28,168 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 38,725 constants across 1381 library modules (28,383 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 786 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 823 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
-**How closely can one scale fit three masses?** Give each mass the form
-*s* φⁿ, with the same positive scale *s* and an arbitrary integer for
-each particle. Use the [nominal inputs](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean)
-for the electron mass *E*, the proton to electron ratio *P* and the
-electron to muon ratio *R*. Compare the masses to *E*, *EP* and *E/R*.
-The error for one prediction is its absolute difference from its target
-divided by the target.
+Start with a question. Each answer links to the definitions and proofs
+that give its assumptions and scope.
 
-Even with this freedom, the smallest possible worst error is
-[between 11.066002% and 11.066004%](RecognitionPhysics/Derivation/Constants/MassShape.lean).
-At the [optimum](RecognitionPhysics/Derivation/Constants/MassScaleOptimum.lean),
-the proton and muon exponents exceed the electron exponent by 16 and 11.
-Put *A* = φ¹⁶/*P* and *B* = φ¹¹*R*. The predicted electron mass is
-2*E*/(*A* + *B*). The proton excess and muon deficit are both
-(*A* − *B*)/(*A* + *B*) as fractions of their respective targets.
+- [Cost and scale](#cost-and-scale)
+- [Units and mass](#units-and-mass)
+- [Couplings and neutrinos](#couplings-and-neutrinos)
+- [Geometry and gravity](#geometry-and-gravity)
+- [Quantum states and fields](#quantum-states-and-fields)
+- [Recovering quantum information](#recovering-quantum-information)
+- [Histories and participation](#histories-and-participation)
+- [Estimates and limits](#estimates-and-limits)
 
-Now require the native scale, the same conversion to kilograms, the
-specified speed and the nominal decimals for ℏ and *G*. The
-[minimum worst error](RecognitionPhysics/Derivation/Constants/MassFrontierBounds.lean)
-rises to between 21.340% and 21.348%. Allowing the two latter inputs to
-vary by a common fraction *d* [improves the fit](RecognitionPhysics/Derivation/Constants/MassFrontier.lean)
-until *d* reaches a threshold between 8.824% and 8.831%.
-Fixing the [electron exponent to 2](RecognitionPhysics/Derivation/Constants/ElectronRung.lean)
-while requiring both nominal decimals puts the [smallest worst fractional error](RecognitionPhysics/Derivation/Constants/MassAssignmentNominal.lean)
-between 3.75 × 10²² and 3.77 × 10²². These bounds test the single-power
-identification under the stated conversions. They assign no measurement
-uncertainties.
+### Cost and scale
 
-**Can a decoder work before we choose the tests?** Yes, for the following
-finite-dimensional problem. For each sharp binary test use its two
-nonzero eigenspaces, equally likely, with a uniformly mixed state in
-each. Let *P*ⱼ be the positive projection, *w*ⱼ the larger eigenspace
-dimension and *u*ⱼ the supremum of the success probability over the
-available binary effects. Equivalently *u*ⱼ is the oriented score
-supremum divided by the absolute nonzero contrast.
+**How much arithmetic follows from a succession of distinctions?** The [inductive construction](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/Orbit.lean) is equivalent to the natural numbers. An observation can still identify different steps. [Countably many generators](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/GenerableReal.lean) leave out reals that unrestricted sequences can represent. In a countable first-order language, [a countable model can satisfy the same sentences](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/PRCModelTheoryNonForcing.lean) as the real structure. For a positive hierarchy, a common ratio above one and an additive third level [give φ](RecognitionPhysics/Derivation/Foundation/HierarchyForcing.lean). A [counterexample](RecognitionPhysics/Derivation/Foundation/HierarchyRealizationObstruction.lean) shows which conditions the weaker framework fails to supply.
 
-Suppose every traceless input matrix *X* satisfies
-κ ‖*X*‖² ≤ ∑ⱼ ‖*P*ⱼ *X* − *X P*ⱼ‖² in the Hilbert-Schmidt norm.
-Some κ > 0 works exactly when only scalar matrices commute with all
-the tests. For each trace-preserving channel given by a finite family
-of Kraus matrices, [one decoder](RecognitionPhysics/Derivation/Quantum/SharpRate.lean)
-bounds the change in any binary event probability by
+**Why this scale and this cost?** [Golden scaling](RecognitionPhysics/Foundation/GoldenScaling.lean) starts from an additive reading, preservation of positive comparisons and an initial costly join. It derives the common ratio and the additive relation that fix it. [Native reporting](RecognitionPhysics/Foundation/NativeReporting.lean) starts with a function whose values agree with the specified apparatus on ratios of positive integers. With continuity on the positive axis and the unit calibration, the function must equal `Jcost`. The final theorem explains why the continuity premise matters. Changing the value at one positive irrational leaves all the literal reports intact.
 
-4 ∑ⱼ *w*ⱼ (1 − *u*ⱼ) / κ.
-
-It works for all joint states with any finite reference and every
-qualifying test family. The decoder itself can use unrestricted
-trace-preserving operations. The bound has no output dimension or
-Kraus count factor.
-
-Take the two fixed X and Z qubit tests and apply Z with probability
-*p* between zero and one half, leaving the state alone otherwise.
-If the test projections are available, the best success probabilities
-are 1 − *p* and 1. The [least possible worst probability error](RecognitionPhysics/Derivation/Quantum/SharpOrder.lean)
-is exactly *p*. This example rules out a bound that vanishes faster
-than the sum of the deficits.
-
-**What can two people do with the resources they have?** In the
-[two-person model](RecognitionPhysics/Economics/Foundation/ResourceDynamics.lean),
-each person can consume a ready unit, retrieve a stored unit, or use
-one unit each of raw stock and effort to make two ready units. Only
-ready units can move between people. A pair of additional consumption
-counts is [attainable](RecognitionPhysics/Derivation/Economics/Attainable.lean)
-exactly when their sum is at most the combined supply. For each person
-count ready units, stored units and twice the smaller of raw stock and
-effort.
-
-To compare every possible sequence of actions, read the ready units,
-stored units and smaller of raw stock and effort for each person.
-Compare all six coordinates in the same direction.
-[Six is the minimum](RecognitionPhysics/Derivation/Economics/SixReadings.lean)
-for any real-valued coordinates with this comparison rule. Calibrate
-the readings as six bonds to a shared account. On a realizable ledger
-the [current bonds and proposed actions](RecognitionPhysics/Derivation/Economics/PhysicalUpdate.lean)
-determine feasibility and, on success, the entire final ledger. The
-bonds still leave [unusable supplies](RecognitionPhysics/Derivation/Economics/UnusableResources.lean)
-undetermined.
-
-A separate [two-bond example](RecognitionPhysics/Derivation/Economics/Appropriation.lean)
-uses ready plus stored units for each person, offset by one and
-normalized to individual requirements. Production followed by a
-transfer preserves material and lowers whole cost by 7/8. The second
-person loses the option to consume and their incident cost rises by 1/4.
-The transfer fails the ledger inequality used for consent. The example
-specifies both the calibration and the meaning of that inequality.
-
-**What happens when quantum decisions are almost perfect?** A sharp
-binary test asks which of two nonzero complementary eigenspaces supplied
-a uniformly mixed state. Give each alternative probability one half.
-For fixed available effects, output and score calibration, suppose at
-least one channel gives perfect score suprema for all the tests. Then perfect scores force full recovery exactly when the only
-matrices commuting with every test are scalar multiples of the identity.
-Allowing a choice of output and effects, the
-[minimum number of tests](RecognitionPhysics/Derivation/Quantum/CalibratedSharpMinimum.lean)
-is two for a qubit and three in higher finite dimension. The contrast
-may have either sign and must be nonzero.
-
-Fix a finite family with that commutation property and a finite output
-dimension. Normalize each oriented score supremum by the absolute
-contrast for its test. Given any tolerance *t* > 0, there is a positive
-[threshold for the sum of the shortfalls from one](RecognitionPhysics/Derivation/Quantum/SharpStability.lean).
-Below it, one trace-preserving recovery restores every binary event
-probability to within *t*, for every joint state with any finite
-reference. The proof gives the threshold by minimization. The number
-of Kraus operators can be any finite number.
-
-The choice of tests matters. Take two qubit tests whose axes approach
-each other. For every pair in the [example](RecognitionPhysics/Derivation/Quantum/SharpStabilityBarrier.lean),
-only scalar matrices commute with both tests. A channel that erases the
-off-diagonal entries can score arbitrarily near perfection on the pair,
-even with all effects available. Yet it gives exactly the same output
-for two orthogonal pure states. A binary event has probability one for
-one state and zero for the other. Every function of the output misses
-at least one probability by 1/2 or more.
+**Which assumption fixes a cost?** On positive arguments the [composition law and unit logarithmic curvature](RecognitionPhysics/Derivation/Cost/FunctionalEquationStrict.lean) determine the function. Both hypotheses matter. Given a fixed sum of logarithmic changes, [equal steps minimize the total cost](RecognitionPhysics/Derivation/Cost/JensenSplit.lean). In the [weighted model](RecognitionPhysics/Derivation/Cost/Ndim/Hessian.lean), the second derivative along a direction is the hyperbolic cosine of the weighted coordinate times the square of its directional change. Directions orthogonal to the weights contribute zero.
 
 **When do count reports determine the whole curve?** A comparison of
 two positive counts gives a rational ratio. Suppose the report *F* at
@@ -165,36 +70,64 @@ Equality permits a miss. Without the condition, even exact count readings
 can [miss the join](RecognitionPhysics/Derivation/Foundation/UnseenGoldenJoin.lean).
 The error allowance concerns the report alone.
 
-**How much space does one observer need?** Suppose a finite set of
-participants exchange directed events with labels from a finite alphabet.
-Every event joins two different participants. Each person sees at most
-*n* events, in order. Histories agree when one can become the other by
-swapping adjacent events that have no participant in common.
+**How many comparisons force a common scale?** Take positive readings
+and choose one reference e. Compare m copies of any state x with n copies
+of e, for all positive integers m and n. Suppose a strict inequality can
+become a tie after one update but can never reverse. If the ratio of x to
+e changed, a rational n/m strictly between the old and new ratios would
+reveal a reversal. So every reading changes by the
+[same factor](RecognitionPhysics/Foundation/ObservableComparisons.lean).
 
-With *p* people and *b* labels there are *q* = 2(*p* − 1)*b* possible
-[letters for one person](RecognitionPhysics/Derivation/Exchange/IncidentWords.lean).
-The shortest exact [local register](RecognitionPhysics/Derivation/Exchange/LocalCapacity.lean)
-has 1 + *q* + … + *q*ⁿ states, one for each possible word.
-Using a separate register for every person leaves room for combinations
-that cannot happen. A report mentioning an event at only one of its
-two ends is impossible.
+* To force φ, the proof also uses a sum of two earlier levels at step two,
+  positive reported cost for their ratio, and the specified reports on
+  positive integer populations. Equal populations have zero cost.
+  The summands must therefore be distinct levels. The factor ρ satisfies
+  ρ² = ρ + 1. This argument needs no continuity.
+* [A finite limit changes the result](RecognitionPhysics/Foundation/ComparisonResolution.lean).
+  Test every pair with counts through N > 0. For a state no larger than
+  the reference both before and after the update, the ratio changes by
+  at most 1/N. For every positive N a system can pass all tests through N
+  and reverse a comparison at N + 1, even with an entire orbit of powers of φ.
+* [What the meter uses](RecognitionPhysics/Foundation/OppositeResiduals.lean)
+  can be stated independently of φ. Assume a complex amplitude space with
+  energy positive on nonzero vectors and scaling by the squared modulus.
+  At equal unit amplitudes and positive calibration, positive reference
+  contrast together with zero reading is equivalent to two nonzero
+  opposite residuals. Their common magnitude cancels in the normalized
+  reading. Extending the population reports to all positive real ratios
+  requires a further condition such as continuity.
 
-Count just the families of reports that a common history can produce.
-[This count is the least dimension](RecognitionPhysics/Derivation/Exchange/ObservationDimension.lean)
-of a complex space in which one unit input and one fixed unitary per event
-give orthogonal final vectors for every pair of inequivalent allowed
-histories. Events on disjoint pairs commute. Orthogonality gives the lower
-bound. For the upper bound, a [permutation](RecognitionPhysics/Derivation/Exchange/TracePermutation.lean)
-updates the reports at the two ends of an event. At the cutoff it removes
-a common initial run so the update remains reversible. Histories within
-the bound never need that overflow rule.
+**What can a cycle tell us?** A [reflected Gray cycle](RecognitionPhysics/Derivation/Patterns/GrayCycleBRGC.lean) visits every binary pattern with one bit changing per step. The [dimension test](RecognitionPhysics/Derivation/Foundation/DimensionForcing.lean) separates the condition of having eight binary configurations from the topological test of linking. The shift on eight coordinates has a full [eigenbasis over the complex numbers](RecognitionPhysics/Derivation/Foundation/ComplexStructureForcing.lean) and no such basis over the reals.
 
-With [two people, one label and a cutoff of two](RecognitionPhysics/Derivation/Exchange/JointSize.lean),
-the empty word, two single events and four ordered pairs give exactly
-seven dimensions. Two independent registers would use 49. Whenever an
-event is possible and the cutoff is positive, the joint count is strictly
-smaller than the product. If a single event can repeat without limit,
-no finite dimension works for every cutoff.
+### Units and mass
+
+**Which physical constants follow from a choice of units?** In the [unit convention](RecognitionPhysics/Derivation/Constants.lean) the tick, length step and speed are one. The definitions of the action and gravitational scale give `κ ℏ = 2π / log 2`. The [decimal reference values](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean) enter separately. The [selection criterion](RecognitionPhysics/Derivation/ConstantsOfNature/ParameterTarget.lean) asks whether every admitted world gives the same table of parameters, assuming at least one such world exists. The [exponential](RecognitionPhysics/Derivation/Constants/Alpha.lean) and [additive](RecognitionPhysics/Derivation/Constants/AlphaDerivation.lean) formulas for the inverse coupling are distinct models. The proofs specify their inputs and establish their algebra.
+
+**What can two readings determine?** With the speed of light fixed, two
+unit readings determine the time and energy scales exactly when the
+[two dimension rows are independent](RecognitionPhysics/Derivation/Constants/AnchorIndependence.lean).
+Time and length alone fail this test. Action and gravitation pass it. If
+their absolute changes on a logarithmic scale are at most ε and η, the
+[largest possible change in log time](RecognitionPhysics/Derivation/Constants/AnchorUncertainty.lean)
+is (ε + η)/2. The proof gives a pair of readings that attains the bound.
+The values used for calibration are inputs.
+
+[Agreement between displays](RecognitionPhysics/Derivation/Constants/DisplayAgreement.lean)
+has a different consequence. Two readings can agree to any positive
+tolerance while both miss the target by arbitrarily much. An independent
+absolute bound on either reading controls the error in the other.
+
+**Which dimensions can these units express?** Integer powers of speed,
+action and the gravitational constant give exactly the dimensions for
+which the sum of the length, time and mass exponents is even. The
+[parity calculation](RecognitionPhysics/Derivation/Constants/DimensionLattice.lean)
+also explains when a square root supplies the missing dimension.
+Matching three given positive values determines
+[one positive set of scales](RecognitionPhysics/Derivation/Constants/ScaleReconstruction.lean).
+For the supplied reference values of *c*, ℏ and *G*, the time scale is
+the Planck time, strictly longer than the separately defined canonical tick.
+The [normalization calculation](RecognitionPhysics/Derivation/Constants/NormalizationCalibration.lean)
+makes the extra factor of π explicit.
 
 **When can a change of units explain a discrepancy?** For positive
 values of speed *c*, action ℏ, gravity *G* and mass *m*, one common
@@ -222,27 +155,113 @@ separate existence of a fit from uniqueness. Applying them to
 [a physical family](RecognitionPhysics/Derivation/Constants/PhysicalTableSelection.lean)
 requires the stated response law, baseline and admissible worlds.
 
-**What do neutrino measurements determine together?** In a model with
-three nonnegative squared masses, consistent signed differences leave a
-[common shift](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoGapRay.lean).
-An exact weighted sum fixes it if and only if the
-[weights have nonzero total](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoWeightTotal.lean).
-For interval data, the [possible mass sums](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoKnownMassSum.lean)
-depend on which spectra meet all constraints at once. A finite set of
-candidates suffices to characterize the range. When the total weight is
-zero and the data are feasible, there is no upper bound. If the weights
-are unknown but nonnegative and sum to one, a
-[separate theorem](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoUnknownMassSum.lean)
-gives the exact range with three possible lower witnesses and three
-possible upper witnesses.
+**Can gravity, reduced action and the assigned electron mass share a
+calibration?** [The units cancel](RecognitionPhysics/Derivation/Constants/ElectronGravityInvariant.lean)
+in Gm²/(ℏc). With the native definitions and m = E φ², this gives
+φ⁴/(4 log 2), between 2.47209 and 2.47210. The value from the
+[supplied inputs](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean)
+lies between 1.7516 × 10⁻⁴⁵ and 1.7520 × 10⁻⁴⁵. This comparison allows
+G to vary by three listed uncertainty units, fixes the electron mass
+at the listed value and varies reduced action from its rounded value
+through h/(2π). It excludes this simultaneous interpretation. Assigning
+a real number to a mass level leaves its physical identification open.
 
-In one [example](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoMassExample.lean),
-suppose 0 < *A* ≤ *B*, every signed difference of squared masses lies in
-[−*B*, *B*] and their mean lies in [*A*/3, *B*/3]. Each squared mass can
-individually take any value from 0 to *B*. The three cannot all reach zero
-or all reach *B* together. The possible sums of the masses fill exactly
-[√*A*, √(3*B*)]. These bounds assume the supplied data. They give no
-measured mass.
+* [Fitting action and gravity](RecognitionPhysics/Derivation/Constants/NativeScaleCompatibility.lean)
+  at their central values fixes the scales. The resulting
+  [mass](RecognitionPhysics/Derivation/Constants/ElectronScaleTest.lean)
+  is between 3.7565 × 10²² and 3.7566 × 10²² times the reference.
+  [Changing units](RecognitionPhysics/Derivation/Constants/ElectronUnitConventions.lean)
+  consistently leaves the dimensionless test unchanged.
+* [All integer exponents](RecognitionPhysics/Derivation/Constants/ElectronRungExclusion.lean)
+  in m = E φʳ fail the same test. The closest coupling occurs at
+  r = −106 and exceeds the reference by 1.90% to 1.94%. In a separate
+  [mass ratio test](RecognitionPhysics/Derivation/Constants/MassLadderResiduals.lean),
+  the nearest integer powers of φ miss the proton to electron and
+  electron to muon ratios by about 20.20% and 3.90%, respectively.
+* [The exponential formula](RecognitionPhysics/Derivation/Constants/AlphaInputIntervals.lean)
+  for the inverse fine-structure constant gives a value between
+  137.0367660070 and 137.0367660072. The
+  [two additive formulas](RecognitionPhysics/Derivation/Constants/AlphaFormulaResiduals.lean)
+  apply the same correction with opposite signs. Both give values below
+  the supplied 137.035999177. With an unrestricted tail,
+  [the series can reach any target](RecognitionPhysics/Derivation/Constants/AlphaSeriesFreedom.lean)
+  after any fixed finite prefix. A predictive series would need an
+  independent rule for those terms.
+* The [two-input fit](RecognitionPhysics/Derivation/Constants/FineStructureJointFit.lean)
+  starts from the measured inverse coupling. It determines exactly which
+  inputs bring both alternatives within one propagated width. Interpreting
+  the widths statistically would require an additional error model.
+
+**Do two supplied mass scales lie on the same ladder?** For a common nonzero scale and integer indices, a ratio of levels must be an integer power of φ. The [exact input ratio](RecognitionPhysics/Derivation/Constants/MassRungComparison.lean) 246000/0.511 lies strictly between φ²⁷ and φ²⁸. This excludes that exact assignment. Changing either input, the scale convention or the level rule changes the question.
+
+**How closely can one scale fit three masses?** Give each mass the form
+*s* φⁿ, with the same positive scale *s* and an arbitrary integer for
+each particle. Use the [nominal inputs](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean)
+for the electron mass *E*, the proton to electron ratio *P* and the
+electron to muon ratio *R*. Compare the masses to *E*, *EP* and *E/R*.
+The error for one prediction is its absolute difference from its target
+divided by the target.
+
+Even with this freedom, the smallest possible worst error is
+[between 11.066002% and 11.066004%](RecognitionPhysics/Derivation/Constants/MassShape.lean).
+At the [optimum](RecognitionPhysics/Derivation/Constants/MassScaleOptimum.lean),
+the proton and muon exponents exceed the electron exponent by 16 and 11.
+Put *A* = φ¹⁶/*P* and *B* = φ¹¹*R*. The predicted electron mass is
+2*E*/(*A* + *B*). The proton excess and muon deficit are both
+(*A* − *B*)/(*A* + *B*) as fractions of their respective targets.
+
+Now require the native scale, the same conversion to kilograms, the
+specified speed and the nominal decimals for ℏ and *G*. The
+[minimum worst error](RecognitionPhysics/Derivation/Constants/MassFrontierBounds.lean)
+rises to between 21.340% and 21.348%. Allowing the two latter inputs to
+vary by a common fraction *d* [improves the fit](RecognitionPhysics/Derivation/Constants/MassFrontier.lean)
+until *d* reaches a threshold between 8.824% and 8.831%.
+Fixing the [electron exponent to 2](RecognitionPhysics/Derivation/Constants/ElectronRung.lean)
+while requiring both nominal decimals puts the [smallest worst fractional error](RecognitionPhysics/Derivation/Constants/MassAssignmentNominal.lean)
+between 3.75 × 10²² and 3.77 × 10²². These bounds test the single-power
+identification under the stated conversions. They assign no measurement
+uncertainties.
+
+### Couplings and neutrinos
+
+**What determines the formula?** A [constant logarithmic derivative](RecognitionPhysics/Derivation/Constants/AlphaExponentialForm.lean) and the initial value 44π fix the curve under the stated smoothness and positivity conditions. The [eight-point Fourier calculation](RecognitionPhysics/Derivation/Constants/GapWeight/ProjectionEquality.lean) recovers w for the specified pattern, weights and projection scale. The [three counting conditions](RecognitionPhysics/Derivation/Constants/AlphaGenesis/KappaGammaIrreducibility.lean) admit a positive multiplier for **every** positive target. A further condition must select a strength. The [criterion](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaIdentificationCriterion.lean) states which parameter pairs it must admit. Converting a cost to [joules](RecognitionPhysics/Derivation/Constants/EnergyCalibrationTarget.lean) likewise requires a calibration.
+
+**Does the exponential formula reproduce the two supplied inverse couplings?** It misses both. Set φ = (1 + √5)/2, w = (348 + 210√2 − (204 + 130√2)φ)/7 and A = 44π exp(−w log(φ)/(44π)). The [interval proof](RecognitionPhysics/Derivation/Constants/AlphaModelBounds.lean) gives **137.0367 < A < 137.0368**. Each reference decimal, [137.035999206](RecognitionPhysics/Derivation/Constants/AlphaHigherOrder.lean) and [137.035999177](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaCheckpointRateBandCoverageProbe.lean), lies more than 0.0007 below A. Lean compares the two supplied numbers with the expression. The data sources and experimental uncertainties require separate verification. The earlier linear calculation uses a reference value as an input.
+
+**Can the proposed corrections predict the fine-structure constant?**
+The inverse coupling supplied for comparison is A = 137.035999177,
+with width σ = 0.000000021. The proofs compare values with the interval
+from A − 3σ to A + 3σ. A width here is a numerical unit of comparison.
+
+* The [loop expression](RecognitionPhysics/Derivation/Constants/LoopRateLaw.lean)
+  increases strictly with nonnegative exit rate. [Matching A](RecognitionPhysics/Derivation/Constants/LoopRateCalibration.lean)
+  fixes a unique rate between 0.879140439 and 0.879140440. Matching
+  4πφ⁵ − 5 log φ calls for a different rate, between 0.838506815 and
+  0.838506816. A prediction needs an independent way to fix the rate.
+* A correction weighted by the twelve edges of a cube requires a
+  [weight between 11.9274 and 11.9295](RecognitionPhysics/Derivation/Constants/SeamWeightIntervals.lean).
+  Give an edge at depth d the weight φ⁻ᵈ and sum the twelve weights.
+  [Among all nonnegative integer depths](RecognitionPhysics/Derivation/Constants/SeamDepthOptima.lean)
+  the closest inverse occurs when all twelve depths are zero. It falls between 219.11
+  and 219.13 widths below A. Requiring descent to a single seed as in
+  `IsSeedDepth` puts even the best value more than 12,643 widths above A.
+  The [walk and face prescriptions](RecognitionPhysics/Derivation/Constants/SeamGeometryComparisons.lean)
+  miss by more.
+* In a [separate expansion](RecognitionPhysics/Derivation/Constants/FiniteCorrectionFreedom.lean)
+  order n has 102ⁿ real coefficients. Even an arbitrarily small positive uniform
+  bound on each later coefficient allows any limit after a fixed finite
+  prefix. What matters is the sum of the contributions.
+* [Three atomic ratios](RecognitionPhysics/Derivation/Constants/AtomicRatioCalibration.lean)
+  use the same α. In units of the electron rest energy, the Hartree
+  and Rydberg energies are α² and α²/2. Their fractional errors coincide.
+  The Bohr radius in reduced Compton wavelengths is 1/α.
+* [Converting the electron mass](RecognitionPhysics/Derivation/Constants/MassMeasurementPaths.lean)
+  between the listed kilogram and energy values preserves both integer
+  mass exclusions. [Other exact coefficients](RecognitionPhysics/Derivation/Constants/NativeNumericalRelations.lean)
+  include φ⁻³/π and 12π. Comparing the first with a physical strong
+  coupling still requires a scale and a scheme.
+
+**Can a correction recover the reference?** With a free real parameter, [any positive target can be fitted](RecognitionPhysics/Derivation/Constants/AlphaGenesis/SeamCandidateTest.lean). For the specific twelve-edge proposal, let t be the spectral load and take one step to be sinh(t) − t. The correction that would fit 137.035999177 lies [strictly between 11 and 12 steps](RecognitionPhysics/Derivation/Constants/AlphaGenesis/SeamGrammarVerdict.lean). Twelve steps give a value between 0.0000043 and 0.0000048 below the target, beyond the supplied window of 0.000000021. Even [assigning natural-number depths separately to the twelve edges](RecognitionPhysics/Derivation/Constants/AlphaGenesis/SeedDepthExclusion.lean) leaves an absolute discrepancy greater than 0.0000043 under the stated weighting rule.
 
 **Can four comparisons use one pair of parameters?** For the
 [three output formulas and four rows](RecognitionPhysics/Derivation/Constants/FourLoopRows.lean),
@@ -262,6 +281,46 @@ can be fit within one width exactly when
 [*r* ≤ 0.0000004](RecognitionPhysics/Derivation/Constants/FourLoopPerturbation.lean)
 for *r* ≥ 0. This is a worst-case inequality for these inputs. It assigns
 no confidence level or probability to the fit.
+
+**What do neutrino measurements determine together?** In a model with
+three nonnegative squared masses, consistent signed differences leave a
+[common shift](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoGapRay.lean).
+Among spectra with these differences, a weighted sum identifies the spectrum
+exactly when the [weights have nonzero total](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoWeightTotal.lean).
+The specified value of that sum must also give a nonnegative minimum
+squared mass for a solution to exist.
+For interval data, the [possible mass sums](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoKnownMassSum.lean)
+depend on which spectra meet all constraints at once. A finite set of
+candidates suffices to characterize the range. When the total weight is
+zero and the data are feasible, there is no upper bound. If the weights
+are unknown but nonnegative and sum to one, a
+[separate theorem](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoUnknownMassSum.lean)
+gives the exact range with three possible lower witnesses and three
+possible upper witnesses.
+
+In one [example](RecognitionPhysics/Derivation/ConstantsOfNature/NeutrinoMassExample.lean),
+suppose 0 < *A* ≤ *B*, every signed difference of squared masses lies in
+[−*B*, *B*] and their mean lies in [*A*/3, *B*/3]. Each squared mass can
+individually take any value from 0 to *B*. The three cannot all reach zero
+or all reach *B* together. The possible sums of the masses fill exactly
+[√*A*, √(3*B*)]. These bounds assume the supplied data. They give no
+measured mass.
+
+### Geometry and gravity
+
+**When do two circles detect dimension three?** In a standard sphere
+of dimension D, ask for two disjoint embedded circles. Require the second
+to induce a nonzero map on first singular homology with integer coefficients
+in the complement of the first.
+[Such a pair exists exactly when D = 3.](RecognitionPhysics/Foundation/LinkedCircles.lean)
+In the three-sphere, the two coordinate circles work. Normalizing the last
+two coordinates gives a retraction of the complement onto the second circle.
+A physical inference requires both the sphere model and the presence of a
+pair meeting this condition.
+
+**Which spatial hypotheses force three dimensions?** The [bracket argument](RecognitionPhysics/Derivation/Foundation/SpatialRotationBracket.lean) assumes a nonzero alternating bracket, a positive pairing and the stated rotation laws. A [cross product](RecognitionPhysics/Derivation/Foundation/SpatialCrossProductWitness.lean) supplies a three-dimensional example. The [axis response](RecognitionPhysics/Derivation/Foundation/MaxwellLocalExchange.lean) gives an explicit pair of nonzero responses with the required compatibilities.
+
+**What can boundary data determine?** In [two cells sharing a face](RecognitionPhysics/Holography/CellGluedPair.lean), three exterior parities determine the interior parity because every vertex away from the shared face appears twice. The [finite entropy bound](RecognitionPhysics/Information/FiniteEntropyBound.lean) and [cosmological cell model](RecognitionPhysics/Cosmology/FiniteCellBoundary.lean) give separate results with their own assumptions.
 
 **How much can an outside observer recover?** In the
 [two-cell model](RecognitionPhysics/Holography/CellGluedPair.lean), each
@@ -304,6 +363,168 @@ use the number of interior faces, *n* − 1, as their Lean parameter.
 The counts follow from explicit bijections for this parity rule and chain
 geometry. They require no probability distribution.
 
+**Which variations leave a cosmological constant undetermined?**
+On ℝ⁴ let the metric be smooth, symmetric and nondegenerate. With the
+[stated curvature convention](RecognitionPhysics/Physics/Gravity/Geometry.lean),
+stationarity of the Einstein-Hilbert action under every smooth compactly
+supported symmetric inverse-metric variation gives Ric = 0.
+
+Restrict the tests to variations that preserve volume density to first
+order at every point. Now [stationarity is equivalent](RecognitionPhysics/Physics/Gravity/TraceFreeStationarity.lean)
+to Ric = Λ*g* for one real number Λ on the whole chart. To see why it
+must be constant, suppose Ric = *L*(*x*) *g*. The scalar curvature is
+4*L*. The [contracted Bianchi identity](RecognitionPhysics/Physics/Gravity/ContractedBianchi.lean)
+gives 2∂ₖ*L* = 4∂ₖ*L*. This forces every partial derivative of *L* to
+vanish. The [divergence of the Einstein tensor](RecognitionPhysics/Physics/Gravity/EinsteinConservation.lean)
+vanishes for every such metric, independently of stationarity.
+
+Requiring zero first variation of volume only after integration
+[selects exactly the same metrics](RecognitionPhysics/Physics/Gravity/CosmologicalAction.lean).
+One [additional direction with nonzero integrated trace](RecognitionPhysics/Physics/Gravity/VolumeDirection.lean)
+suffices to force Λ = 0. These tests integrate differences with compact
+support, so the entire space can have infinite volume.
+
+For the [density (R − 2Λ)√|det g|](RecognitionPhysics/Physics/Gravity/CosmologicalEquation.lean),
+stationarity under all the original variations is equivalent to
+*G* + Λ*g* = 0. The [explicit metric](RecognitionPhysics/Physics/Gravity/CosmologicalExample.lean)
+*q* diag(−1, exp(2*x*₀), exp(2*x*₀), exp(2*x*₀)) realizes Λ = 3/*q*
+for every nonzero real *q*. Taking *q* negative reverses the overall
+metric sign. The example distinguishes the two tests without assigning
+a numerical value to Λ in nature.
+
+### Quantum states and fields
+
+**Why does locality matter for probabilities?** On eight modes, suppose one function of the magnitude of each amplitude gives that mode’s contribution to the total. With normalization and the stated two-branch calibration, the [result is the sum of squared magnitudes](RecognitionPhysics/Derivation/Foundation/BornRuleForcing.lean). The same file constructs a rule that passes the calibration, respects phases and adds over disjoint sets, yet differs on a mixed signal. Its weight for a mode can depend on the other modes. For [countably many orthogonal outcomes](RecognitionPhysics/Derivation/Foundation/BornLawCarrierScope.lean), finite dimension makes the support finite.
+
+**When does a positive partial transpose guarantee separability?** For two factors of dimensions `d, e ≥ 2`, the [equivalence](RecognitionPhysics/Derivation/Quantum/ChainInterop/PositiveMaps/FiniteSeparable.lean) holds exactly when `d e ≤ 6`. The same threshold determines whether [every positive map is decomposable](RecognitionPhysics/Derivation/Quantum/ChainInterop/PositiveMaps/PositiveMapBoundary.lean). The [definitions](RecognitionPhysics/Derivation/Quantum/ChainInterop/PositiveMaps/Basic.lean) specify the cones and the matrix conventions. These results concern finite matrix algebras.
+
+**How do the field operators act on the whole space?** The inner product of two [exponential vectors](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativePhotonExponentialGram.lean) is the exponential of the one-particle inner product. The [sector density proof](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativePhotonExponentialSectorTotality.lean) feeds into the extension of the [Weyl operators](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativePhotonExponentialTotality.lean). Composing two displacements adds their arguments and multiplies the result by the stated phase. The [continuum calculation](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativeWeylStrongLimit.lean) gives the phase relating translation and modulation.
+
+**How does a self-adjoint operator generate motion?** The proofs construct the unitary flow by bounded approximations. They establish the [group law](RecognitionPhysics/Derivation/Foundation/NativeSelfAdjointFlowGroup.lean) on the whole space and [differentiate the orbit](RecognitionPhysics/Derivation/Foundation/NativeSelfAdjointFlowGenerator.lean) for a vector in the domain. The sign convention gives `i U(t) A x` as the derivative.
+
+**What fixes the ground state of a field?** With strictly positive energy scale the [free field](RecognitionPhysics/Derivation/Foundation/NativePhotonPhysicalVacuum.lean) has a one-dimensional kernel spanned by the vacuum. For a [prescribed source](RecognitionPhysics/Derivation/Foundation/NativePhotonCoherentGround.lean) the construction gives a normalized zero-energy state and a nonnegative expectation on the Hamiltonian domain. A [bounded symmetric perturbation](RecognitionPhysics/Derivation/Foundation/NativePhotonWeightedFieldHamiltonian.lean) of the indicated finite family preserves self-adjointness.
+
+**Which measurements rotate together?** Two real symmetric involutions M and N have the property that every combination `c M + s N` on the unit circle squares to the identity [exactly when they anticommute](RecognitionPhysics/Derivation/Quantum/CHSH/RotationConverse.lean). The converse uses the single pair `c = 3/5, s = 4/5`. For [three complex amplitudes](RecognitionPhysics/Derivation/Quantum/OpenPosting/ThirdOrder.lean) the third-order interference expression vanishes by expanding squared norms.
+
+**What suffices for exact reachability?** A [matrix submonoid](RecognitionPhysics/Derivation/Quantum/CubeExactMatrixReachability.lean) of unitaries contains every unitary if its tangent set contains every skew-adjoint matrix. Applying this result to a particular system requires proving the tangent condition.
+
+### Recovering quantum information
+
+**When do decisions determine an entire state?** For a trace-preserving finite quantum channel, [the recovery theorem](RecognitionPhysics/Consciousness/SupremumConsequentialDecisionRecovery.lean) specifies which pairs of states must retain their optimal calibrated scores. The contrast must be nonzero. For a qubit, two decisions suffice. The [recovery channel](RecognitionPhysics/Consciousness/FiniteRecoveryChannel.lean) works with every finite reference, including when the input and reference are correlated. The proof takes the quantum carrier and the scoring model as premises. It leaves the experiential interpretation open.
+
+**How many binary decisions can certify recovery of a quantum state?**
+[Two suffice for a qubit. Every higher finite dimension needs exactly three.](RecognitionPhysics/Derivation/Quantum/SharpMinimum.lean)
+Each test asks which of two complementary subspaces supplied the input.
+The two possible states are uniform mixtures on the respective subspaces.
+Both subspaces must be nonzero. Perfect preservation means that some
+measurement on the output answers that test with certainty. The count
+refers to decision problems. It imposes no bound on experimental samples.
+
+* [Three concrete tests](RecognitionPhysics/Derivation/Quantum/ThreeSharpDecisions.lean)
+  use two reflections of a cyclic list of basis vectors and one sign
+  change. The reflections generate a shift. Commuting with the sign
+  change removes the off-diagonal entries touching the first vector.
+  The shift repeats that constraint at every vector and makes all
+  diagonal entries equal.
+* [The criterion](RecognitionPhysics/Derivation/Quantum/SharpCriterion.lean)
+  works for any family of these tests. Every trace-preserving Kraus map
+  that passes the tests admits a single recovery for all states and
+  all finite reference systems exactly when the only matrices commuting
+  with every test are scalar multiples of the identity.
+* [Any two tests](RecognitionPhysics/Derivation/Quantum/CommonBlock.lean)
+  have a common invariant subspace of dimension one or two. Above
+  dimension two, [dephasing](RecognitionPhysics/Derivation/Quantum/SharpDephasing.lean)
+  between this subspace and its complement passes both tests but erases
+  a relative sign. [Two orthogonal pure states](RecognitionPhysics/Derivation/Quantum/ErasedDecision.lean)
+  become identical. With equal prior weights, the success probability
+  for distinguishing them drops from one to one half.
+
+**What happens when quantum decisions are almost perfect?** A sharp
+binary test asks which of two nonzero complementary eigenspaces supplied
+a uniformly mixed state. Give each alternative probability one half.
+For fixed available effects, output and score calibration, suppose at
+least one channel gives perfect score suprema for all the tests. Then perfect scores force full recovery exactly when the only
+matrices commuting with every test are scalar multiples of the identity.
+Allowing a choice of output and effects, the
+[minimum number of tests](RecognitionPhysics/Derivation/Quantum/CalibratedSharpMinimum.lean)
+is two for a qubit and three in higher finite dimension. The contrast
+may have either sign and must be nonzero.
+
+Fix a finite family with that commutation property and a finite output
+dimension. Normalize each oriented score supremum by the absolute
+contrast for its test. Given any tolerance *t* > 0, there is a positive
+[threshold for the sum of the shortfalls from one](RecognitionPhysics/Derivation/Quantum/SharpStability.lean).
+Below it, one trace-preserving recovery restores every binary event
+probability to within *t*, for every joint state with any finite
+reference. The proof gives the threshold by minimization. The number
+of Kraus operators can be any finite number.
+
+The choice of tests matters. Take two qubit tests whose axes approach
+each other. For every pair in the [example](RecognitionPhysics/Derivation/Quantum/SharpStabilityBarrier.lean),
+only scalar matrices commute with both tests. A channel that erases the
+off-diagonal entries can score arbitrarily near perfection on the pair,
+even with all effects available. Yet it gives exactly the same output
+for two orthogonal pure states. A binary event has probability one for
+one state and zero for the other. Every function of the output misses
+at least one probability by 1/2 or more.
+
+**Can a decoder work before we choose the tests?** Yes, for the following
+finite-dimensional problem. For each sharp binary test use its two
+nonzero eigenspaces, equally likely, with a uniformly mixed state in
+each. Let *P*ⱼ be the positive projection, *w*ⱼ the larger eigenspace
+dimension and *u*ⱼ the supremum of the success probability over the
+available binary effects. Equivalently *u*ⱼ is the oriented score
+supremum divided by the absolute nonzero contrast.
+
+Suppose every traceless input matrix *X* satisfies
+κ ‖*X*‖² ≤ ∑ⱼ ‖*P*ⱼ *X* − *X P*ⱼ‖² in the Hilbert-Schmidt norm.
+Some κ > 0 works exactly when only scalar matrices commute with all
+the tests. For each trace-preserving channel given by a finite family
+of Kraus matrices, [one decoder](RecognitionPhysics/Derivation/Quantum/SharpRate.lean)
+bounds the change in any binary event probability by
+
+4 ∑ⱼ *w*ⱼ (1 − *u*ⱼ) / κ.
+
+It works for all joint states with any finite reference and every
+qualifying test family. The decoder itself can use unrestricted
+trace-preserving operations. The bound has no output dimension or
+Kraus count factor.
+
+Take the two fixed X and Z qubit tests and apply Z with probability
+*p* between zero and one half, leaving the state alone otherwise.
+If the test projections are available, the best success probabilities
+are 1 − *p* and 1. The [least possible worst probability error](RecognitionPhysics/Derivation/Quantum/SharpOrder.lean)
+is exactly *p* for this phase-reversal channel. This example rules out a
+bound that vanishes faster than the sum of the deficits. The damping
+example below shows why a uniform bound needs a larger coefficient.
+
+**How accurately do two decisions determine a qubit?** For each of
+the X and Z tests, subtract the best available success probability from
+one. Call the sum of these two deficits *D*. The tests have equal prior
+probabilities within each pair of states. An oriented score supremum
+divided by its nonzero absolute contrast gives the corresponding
+success supremum.
+
+For every trace-preserving channel with a finite Kraus representation,
+[one decoder](RecognitionPhysics/Derivation/Quantum/QubitUpper.lean)
+restores all binary event probabilities to within 2*D*. The same
+decoder works for every choice of available effects and calibrations
+satisfying the score hypotheses, and for all joint states with a
+finite reference.
+
+[Two is the least uniform coefficient](RecognitionPhysics/Derivation/Quantum/QubitOptimal.lean).
+For example, consider [damping along Y](RecognitionPhysics/Derivation/Quantum/QubitDamping.lean).
+It fixes one eigenstate and transfers a fraction 1 − *q*² of the
+opposite eigenstate to it, for 0 ≤ *q* ≤ 1. With all effects available,
+each test succeeds with probability (1 + *q*)/2. When *q* = 4/5 the
+total deficit is 1/5, yet every decoder incurs error at least 9/34.
+As *q* increases to one, the ratio of the lower bound to *D* approaches
+two. The optimum for each fixed positive deficit remains open.
+
+### Histories and participation
+
+**Which differences can a participant observe?** [Local histories](RecognitionPhysics/Exchange/Histories.lean) characterize histories up to interchanging disjoint events. [Closed walks](RecognitionPhysics/Exchange/Walks.lean) determine coordinate equivalence under a reachability condition. There must be an invertible path product from the base to each vertex in the first assignment. The [two-dimensional trace argument](RecognitionPhysics/Exchange/Traces.lean) gives a [scalar criterion](RecognitionPhysics/Exchange/Corollary.lean). The [third central moment](RecognitionPhysics/Exchange/SpectralMoment.lean) has a strict sign for a nonzero positive semidefinite matrix whose rank is less than half the dimension.
+
 **Can every participant be right about the order of events?** Alice
 remembers CA before AB, Bob remembers AB before BC, and Carol remembers
 BC before CA. Each pair agrees on the whole list it shares. The three
@@ -339,214 +560,79 @@ orders together [form a cycle](RecognitionPhysics/Derivation/Exchange/CircularRe
   the longer full history. The test can depend on the pair. This proves
   mathematical existence and leaves physical realizability open.
 
-**How many comparisons force a common scale?** Take positive readings
-and choose one reference e. Compare m copies of any state x with n copies
-of e, for all positive integers m and n. Suppose a strict inequality can
-become a tie after one update but can never reverse. If the ratio of x to
-e changed, a rational n/m strictly between the old and new ratios would
-reveal a reversal. So every reading changes by the
-[same factor](RecognitionPhysics/Foundation/ObservableComparisons.lean).
+**How much space does one observer need?** Suppose a finite set of
+participants exchange directed events with labels from a finite alphabet.
+Every event joins two different participants. Each person sees at most
+*n* events, in order. Histories agree when one can become the other by
+swapping adjacent events that have no participant in common.
 
-* To force φ, the proof also uses a sum of two earlier levels at step two,
-  positive reported cost for their ratio, and the specified reports on
-  positive integer populations. Equal populations have zero cost.
-  The summands must therefore be distinct levels. The factor ρ satisfies
-  ρ² = ρ + 1. This argument needs no continuity.
-* [A finite limit changes the result](RecognitionPhysics/Foundation/ComparisonResolution.lean).
-  Test every pair with counts through N > 0. For a state no larger than
-  the reference both before and after the update, the ratio changes by
-  at most 1/N. For every positive N a system can pass all tests through N
-  and reverse a comparison at N + 1, even with an entire orbit of powers of φ.
-* [What the meter uses](RecognitionPhysics/Foundation/OppositeResiduals.lean)
-  can be stated independently of φ. Assume a complex amplitude space with
-  energy positive on nonzero vectors and scaling by the squared modulus.
-  At equal unit amplitudes and positive calibration, positive reference
-  contrast together with zero reading is equivalent to two nonzero
-  opposite residuals. Their common magnitude cancels in the normalized
-  reading. Extending the population reports to all positive real ratios
-  requires a further condition such as continuity.
+With *p* people and *b* labels there are *q* = 2(*p* − 1)*b* possible
+[letters for one person](RecognitionPhysics/Derivation/Exchange/IncidentWords.lean).
+The shortest exact [local register](RecognitionPhysics/Derivation/Exchange/LocalCapacity.lean)
+has 1 + *q* + … + *q*ⁿ states, one for each possible word.
+Using a separate register for every person leaves room for combinations
+that cannot happen. A report mentioning an event at only one of its
+two ends is impossible.
 
-**When do two circles detect dimension three?** In a standard sphere
-of dimension D, ask for two disjoint embedded circles. Require the second
-to induce a nonzero map on first singular homology with integer coefficients
-in the complement of the first.
-[Such a pair exists exactly when D = 3.](RecognitionPhysics/Foundation/LinkedCircles.lean)
-In the three-sphere, the two coordinate circles work. Normalizing the last
-two coordinates gives a retraction of the complement onto the second circle.
-A physical inference requires both the sphere model and the presence of a
-pair meeting this condition.
+Count just the families of reports that a common history can produce.
+[This count is the least dimension](RecognitionPhysics/Derivation/Exchange/ObservationDimension.lean)
+of a complex space in which one unit input and one fixed unitary per event
+give orthogonal final vectors for every pair of inequivalent allowed
+histories. Events on disjoint pairs commute. Orthogonality gives the lower
+bound. For the upper bound, a [permutation](RecognitionPhysics/Derivation/Exchange/TracePermutation.lean)
+updates the reports at the two ends of an event. At the cutoff it removes
+a common initial run so the update remains reversible. Histories within
+the bound never need that overflow rule.
 
-**Can the proposed corrections predict the fine-structure constant?**
-The inverse coupling supplied for comparison is A = 137.035999177,
-with width σ = 0.000000021. The proofs compare values with the interval
-from A − 3σ to A + 3σ. A width here is a numerical unit of comparison.
+With [two people, one label and a cutoff of two](RecognitionPhysics/Derivation/Exchange/JointSize.lean),
+the empty word, two single events and four ordered pairs give exactly
+seven dimensions. Two independent registers would use 49. Whenever an
+event is possible and the cutoff is positive, the joint count is strictly
+smaller than the product. If a single event can repeat without limit,
+no finite dimension works for every cutoff.
 
-* The [loop expression](RecognitionPhysics/Derivation/Constants/LoopRateLaw.lean)
-  increases strictly with nonnegative exit rate. [Matching A](RecognitionPhysics/Derivation/Constants/LoopRateCalibration.lean)
-  fixes a unique rate between 0.879140439 and 0.879140440. Matching
-  4πφ⁵ − 5 log φ calls for a different rate, between 0.838506815 and
-  0.838506816. A prediction needs an independent way to fix the rate.
-* A correction weighted by the twelve edges of a cube requires a
-  [weight between 11.9274 and 11.9295](RecognitionPhysics/Derivation/Constants/SeamWeightIntervals.lean).
-  Give an edge at depth d the weight φ⁻ᵈ and sum the twelve weights.
-  [Among all nonnegative integer depths](RecognitionPhysics/Derivation/Constants/SeamDepthOptima.lean)
-  the closest inverse occurs when all twelve depths are zero. It falls between 219.11
-  and 219.13 widths below A. Requiring descent to a single seed as in
-  `IsSeedDepth` puts even the best value more than 12,643 widths above A.
-  The [walk and face prescriptions](RecognitionPhysics/Derivation/Constants/SeamGeometryComparisons.lean)
-  miss by more.
-* In a [separate expansion](RecognitionPhysics/Derivation/Constants/FiniteCorrectionFreedom.lean)
-  order n has 102ⁿ real coefficients. Even an arbitrarily small positive uniform
-  bound on each later coefficient allows any limit after a fixed finite
-  prefix. What matters is the sum of the contributions.
-* [Three atomic ratios](RecognitionPhysics/Derivation/Constants/AtomicRatioCalibration.lean)
-  use the same α. In units of the electron rest energy, the Hartree
-  and Rydberg energies are α² and α²/2. Their fractional errors coincide.
-  The Bohr radius in reduced Compton wavelengths is 1/α.
-* [Converting the electron mass](RecognitionPhysics/Derivation/Constants/MassMeasurementPaths.lean)
-  between the listed kilogram and energy values preserves both integer
-  mass exclusions. [Other exact coefficients](RecognitionPhysics/Derivation/Constants/NativeNumericalRelations.lean)
-  include φ⁻³/π and 12π. Comparing the first with a physical strong
-  coupling still requires a scale and a scheme.
+**How do exchanges affect people?** [Physical effects](RecognitionPhysics/Ethics/Effects.lean) relates two successive changes in incident cost and a signed flow change to the active bonds of the ledger. The observations range over all relevant participant and bond pairs. For a supplied comparison profile, the economic transition gives the same physical ledger as the ethical action. Deriving that profile for a particular exchange is a separate question. See also [resource dynamics](RecognitionPhysics/Economics/Foundation/ResourceDynamics.lean) and [composition of virtues](RecognitionPhysics/Ethics/VirtueComposition.lean).
 
-**How many binary decisions can certify recovery of a quantum state?**
-[Two suffice for a qubit. Every higher finite dimension needs exactly three.](RecognitionPhysics/Derivation/Quantum/SharpMinimum.lean)
-Each test asks which of two complementary subspaces supplied the input.
-The two possible states are uniform mixtures on the respective subspaces.
-Both subspaces must be nonzero. Perfect preservation means that some
-measurement on the output answers that test with certainty. The count
-refers to decision problems. It imposes no bound on experimental samples.
+**What can two people do with the resources they have?** In the
+[two-person model](RecognitionPhysics/Economics/Foundation/ResourceDynamics.lean),
+each person can consume a ready unit, retrieve a stored unit, or use
+one unit each of raw stock and effort to make two ready units. Only
+ready units can move between people. A pair of additional consumption
+counts is [attainable](RecognitionPhysics/Derivation/Economics/Attainable.lean)
+exactly when their sum is at most the combined supply. For each person
+count ready units, stored units and twice the smaller of raw stock and
+effort.
 
-* [Three concrete tests](RecognitionPhysics/Derivation/Quantum/ThreeSharpDecisions.lean)
-  use two reflections of a cyclic list of basis vectors and one sign
-  change. The reflections generate a shift. Commuting with the sign
-  change removes the off-diagonal entries touching the first vector.
-  The shift repeats that constraint at every vector and makes all
-  diagonal entries equal.
-* [The criterion](RecognitionPhysics/Derivation/Quantum/SharpCriterion.lean)
-  works for any family of these tests. Every trace-preserving Kraus map
-  that passes the tests admits a single recovery for all states and
-  all finite reference systems exactly when the only matrices commuting
-  with every test are scalar multiples of the identity.
-* [Any two tests](RecognitionPhysics/Derivation/Quantum/CommonBlock.lean)
-  have a common invariant subspace of dimension one or two. Above
-  dimension two, [dephasing](RecognitionPhysics/Derivation/Quantum/SharpDephasing.lean)
-  between this subspace and its complement passes both tests but erases
-  a relative sign. [Two orthogonal pure states](RecognitionPhysics/Derivation/Quantum/ErasedDecision.lean)
-  become identical. With equal prior weights, the success probability
-  for distinguishing them drops from one to one half.
+To compare every possible sequence of actions, read the ready units,
+stored units and smaller of raw stock and effort for each person.
+Compare all six coordinates in the same direction.
+[Six is the minimum](RecognitionPhysics/Derivation/Economics/SixReadings.lean)
+for any real-valued coordinates with this comparison rule. Calibrate
+the readings as six bonds to a shared account. On a realizable ledger
+the [current bonds and proposed actions](RecognitionPhysics/Derivation/Economics/PhysicalUpdate.lean)
+determine feasibility and, on success, the entire final ledger. The
+bonds still leave [unusable supplies](RecognitionPhysics/Derivation/Economics/UnusableResources.lean)
+undetermined.
 
-**Can gravity, reduced action and the assigned electron mass share a
-calibration?** [The units cancel](RecognitionPhysics/Derivation/Constants/ElectronGravityInvariant.lean)
-in Gm²/(ℏc). With the native definitions and m = E φ², this gives
-φ⁴/(4 log 2), between 2.47209 and 2.47210. The value from the
-[supplied inputs](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean)
-lies between 1.7516 × 10⁻⁴⁵ and 1.7520 × 10⁻⁴⁵. This comparison allows
-G to vary by three listed uncertainty units, fixes the electron mass
-at the listed value and varies reduced action from its rounded value
-through h/(2π). It excludes this simultaneous interpretation. Assigning
-a real number to a mass level leaves its physical identification open.
+A separate [two-bond example](RecognitionPhysics/Derivation/Economics/Appropriation.lean)
+uses ready plus stored units for each person, offset by one and
+normalized to individual requirements. Production followed by a
+transfer preserves material and lowers whole cost by 7/8. The second
+person loses the option to consume and their incident cost rises by 1/4.
+The transfer fails the ledger inequality used for consent. The example
+specifies both the calibration and the meaning of that inequality.
 
-* [Fitting action and gravity](RecognitionPhysics/Derivation/Constants/NativeScaleCompatibility.lean)
-  at their central values fixes the scales. The resulting
-  [mass](RecognitionPhysics/Derivation/Constants/ElectronScaleTest.lean)
-  is between 3.7565 × 10²² and 3.7566 × 10²² times the reference.
-  [Changing units](RecognitionPhysics/Derivation/Constants/ElectronUnitConventions.lean)
-  consistently leaves the dimensionless test unchanged.
-* [All integer exponents](RecognitionPhysics/Derivation/Constants/ElectronRungExclusion.lean)
-  in m = E φʳ fail the same test. The closest coupling occurs at
-  r = −106 and exceeds the reference by 1.90% to 1.94%. In a separate
-  [mass ratio test](RecognitionPhysics/Derivation/Constants/MassLadderResiduals.lean),
-  the nearest integer powers of φ miss the proton to electron and
-  electron to muon ratios by about 20.20% and 3.90%, respectively.
-* [The exponential formula](RecognitionPhysics/Derivation/Constants/AlphaInputIntervals.lean)
-  for the inverse fine-structure constant gives a value between
-  137.0367660070 and 137.0367660072. The
-  [two additive formulas](RecognitionPhysics/Derivation/Constants/AlphaFormulaResiduals.lean)
-  apply the same correction with opposite signs. Both give values below
-  the supplied 137.035999177. With an unrestricted tail,
-  [the series can reach any target](RecognitionPhysics/Derivation/Constants/AlphaSeriesFreedom.lean)
-  after any fixed finite prefix. A predictive series would need an
-  independent rule for those terms.
-* The [two-input fit](RecognitionPhysics/Derivation/Constants/FineStructureJointFit.lean)
-  starts from the measured inverse coupling. It determines exactly which
-  inputs bring both alternatives within one propagated width. Interpreting
-  the widths statistically would require an additional error model.
-
-**What can two readings determine?** With the speed of light fixed, two
-unit readings determine the time and energy scales exactly when the
-[two dimension rows are independent](RecognitionPhysics/Derivation/Constants/AnchorIndependence.lean).
-Time and length alone fail this test. Action and gravitation pass it. If
-their absolute changes on a logarithmic scale are at most ε and η, the
-[largest possible change in log time](RecognitionPhysics/Derivation/Constants/AnchorUncertainty.lean)
-is (ε + η)/2. The proof gives a pair of readings that attains the bound.
-The values used for calibration are inputs.
-
-[Agreement between displays](RecognitionPhysics/Derivation/Constants/DisplayAgreement.lean)
-has a different consequence. Two readings can agree to any positive
-tolerance while both miss the target by arbitrarily much. An independent
-absolute bound on either reading controls the error in the other.
-
-**Which dimensions can these units express?** Integer powers of speed,
-action and the gravitational constant give exactly the dimensions for
-which the sum of the length, time and mass exponents is even. The
-[parity calculation](RecognitionPhysics/Derivation/Constants/DimensionLattice.lean)
-also explains when a square root supplies the missing dimension.
-Matching three given positive values determines
-[one positive set of scales](RecognitionPhysics/Derivation/Constants/ScaleReconstruction.lean).
-Its time scale is strictly longer than the separately defined canonical tick.
-The [normalization calculation](RecognitionPhysics/Derivation/Constants/NormalizationCalibration.lean)
-makes the extra factor of π explicit.
-
-**Does the exponential formula reproduce the two supplied inverse couplings?** It misses both. Set φ = (1 + √5)/2, w = (348 + 210√2 − (204 + 130√2)φ)/7 and A = 44π exp(−w log(φ)/(44π)). The [interval proof](RecognitionPhysics/Derivation/Constants/AlphaModelBounds.lean) gives **137.0367 < A < 137.0368**. Each reference decimal, [137.035999206](RecognitionPhysics/Derivation/Constants/AlphaHigherOrder.lean) and [137.035999177](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaCheckpointRateBandCoverageProbe.lean), lies more than 0.0007 below A. Lean compares the two supplied numbers with the expression. The data sources and experimental uncertainties require separate verification. The earlier linear calculation uses a reference value as an input.
-
-**What determines the formula?** A [constant logarithmic derivative](RecognitionPhysics/Derivation/Constants/AlphaExponentialForm.lean) and the initial value 44π fix the curve under the stated smoothness and positivity conditions. The [eight-point Fourier calculation](RecognitionPhysics/Derivation/Constants/GapWeight/ProjectionEquality.lean) recovers w for the specified pattern, weights and projection scale. The [three counting conditions](RecognitionPhysics/Derivation/Constants/AlphaGenesis/KappaGammaIrreducibility.lean) admit a positive multiplier for **every** positive target. A further condition must select a strength. The [criterion](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaIdentificationCriterion.lean) states which parameter pairs it must admit. Converting a cost to [joules](RecognitionPhysics/Derivation/Constants/EnergyCalibrationTarget.lean) likewise requires a calibration.
-
-**Can a correction recover the reference?** With a free real parameter, [any positive target can be fitted](RecognitionPhysics/Derivation/Constants/AlphaGenesis/SeamCandidateTest.lean). For the specific twelve-edge proposal, let t be the spectral load and take one step to be sinh(t) − t. The correction that would fit 137.035999177 lies [strictly between 11 and 12 steps](RecognitionPhysics/Derivation/Constants/AlphaGenesis/SeamGrammarVerdict.lean). Twelve steps give a value between 0.0000043 and 0.0000048 below the target, beyond the supplied window of 0.000000021. Even [assigning natural-number depths separately to the twelve edges](RecognitionPhysics/Derivation/Constants/AlphaGenesis/SeedDepthExclusion.lean) leaves an absolute discrepancy greater than 0.0000043 under the stated weighting rule.
-
-**Do two supplied mass scales lie on the same ladder?** For a common nonzero scale and integer indices, a ratio of levels must be an integer power of φ. The [exact input ratio](RecognitionPhysics/Derivation/Constants/MassRungComparison.lean) 246000/0.511 lies strictly between φ²⁷ and φ²⁸. This excludes that exact assignment. Changing either input, the scale convention or the level rule changes the question.
-
-**How much arithmetic follows from a succession of distinctions?** The [inductive construction](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/Orbit.lean) is equivalent to the natural numbers. An observation can still identify different steps. [Countably many generators](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/GenerableReal.lean) leave out reals that unrestricted sequences can represent. In a countable first-order language, [a countable model can satisfy the same sentences](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/PRCModelTheoryNonForcing.lean) as the real structure. For a positive hierarchy, a common ratio above one and an additive third level [give φ](RecognitionPhysics/Derivation/Foundation/HierarchyForcing.lean). A [counterexample](RecognitionPhysics/Derivation/Foundation/HierarchyRealizationObstruction.lean) shows which conditions the weaker framework fails to supply.
+### Estimates and limits
 
 **What survives a large-window or long-wave limit?** A [single central starting cell](RecognitionPhysics/Derivation/Foundation/PostingSpread/WideWindowSpread.lean) gives limiting width √2 |κ| T / |ℏ| for T ≥ 0 and ℏ ≠ 0. In the [four-state dispersion model](RecognitionPhysics/Derivation/Foundation/KeptEnergyMomentum/FourStateDispersion.lean) the squared rescaled rate tends to |d|² + (μ/3)² as the scale approaches zero from above. Equal lengths need not give equal fourth-order corrections. The [axis and diagonal](RecognitionPhysics/Derivation/Foundation/TurningKept/NoQuadrupole.lean) yield 2/5 and −4/15 for the displayed quartic residual.
 
 **What do the atomic energy bounds say?** In the [one-electron variational problem](RecognitionPhysics/Derivation/Foundation/HydrogenUpperBound.lean) with coefficients (1/2, 1, 1), every admissible trial has energy at least −1/2. A family approaching that value makes the infimum exactly −1/2. In the [two-electron problem](RecognitionPhysics/Derivation/Foundation/HeliumBoundedBelow.lean) with coefficients (1/2, 1, 2), the proof gives **−4 ≤ E ≤ −2.9036**. The [13-term trial](RecognitionPhysics/Derivation/Foundation/HeliumTrial13.lean) clears the upper threshold −2.9036 and fails at −2.9037. Another trial could give a smaller value. The failed comparison tells us about this trial alone.
 
-**Which spatial hypotheses force three dimensions?** The [bracket argument](RecognitionPhysics/Derivation/Foundation/SpatialRotationBracket.lean) assumes a nonzero alternating bracket, a positive pairing and the stated rotation laws. A [cross product](RecognitionPhysics/Derivation/Foundation/SpatialCrossProductWitness.lean) supplies a three-dimensional example. The [axis response](RecognitionPhysics/Derivation/Foundation/MaxwellLocalExchange.lean) gives an explicit pair of nonzero responses with the required compatibilities.
-
 **Where do the integral estimates apply?** The [Cauchy cosine integral](RecognitionPhysics/Derivation/Foundation/WilsonYorCauchyIntegral.lean) evaluates to 2π exp(−a|r|) for the kernel 2a/(a² + y²) and a > 0. A [small-time estimate](RecognitionPhysics/Derivation/Foundation/WilsonYorSmallTimeThetaEnvelope.lean) proves integrability of t^(−s) times the displayed kernel on (0,1] for any real s and positive parameter. A separate [finite counterexample](RecognitionPhysics/Derivation/Foundation/WilsonCommonPathSupremum.lean) explains why the order of operations matters. Choosing a separate maximizing row at each coordinate can increase the sum of fourth powers by an arbitrarily large factor relative to using one row for the whole sum.
-
-**Which assumption fixes a cost?** On positive arguments the [composition law and unit logarithmic curvature](RecognitionPhysics/Derivation/Cost/FunctionalEquationStrict.lean) determine the function. Both hypotheses matter. Given a fixed sum of logarithmic changes, [equal steps minimize the total cost](RecognitionPhysics/Derivation/Cost/JensenSplit.lean). In the [weighted model](RecognitionPhysics/Derivation/Cost/Ndim/Hessian.lean), the second derivative along a direction is the hyperbolic cosine of the weighted coordinate times the square of its directional change. Directions orthogonal to the weights contribute zero.
-
-**Why does locality matter for probabilities?** On eight modes, suppose one function of the magnitude of each amplitude gives that mode’s contribution to the total. With normalization and the stated two-branch calibration, the [result is the sum of squared magnitudes](RecognitionPhysics/Derivation/Foundation/BornRuleForcing.lean). The same file constructs a rule that passes the calibration, respects phases and adds over disjoint sets, yet differs on a mixed signal. Its weight for a mode can depend on the other modes. For [countably many orthogonal outcomes](RecognitionPhysics/Derivation/Foundation/BornLawCarrierScope.lean), finite dimension makes the support finite.
-
-**How do the field operators act on the whole space?** The inner product of two [exponential vectors](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativePhotonExponentialGram.lean) is the exponential of the one-particle inner product. The [sector density proof](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativePhotonExponentialSectorTotality.lean) feeds into the extension of the [Weyl operators](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativePhotonExponentialTotality.lean). Composing two displacements adds their arguments and multiplies the result by the stated phase. The [continuum calculation](RecognitionPhysics/Derivation/Quantum/RecognitionFirst/NativeWeylStrongLimit.lean) gives the phase relating translation and modulation.
-
-**How does a self-adjoint operator generate motion?** The proofs construct the unitary flow by bounded approximations. They establish the [group law](RecognitionPhysics/Derivation/Foundation/NativeSelfAdjointFlowGroup.lean) on the whole space and [differentiate the orbit](RecognitionPhysics/Derivation/Foundation/NativeSelfAdjointFlowGenerator.lean) for a vector in the domain. The sign convention gives `i U(t) A x` as the derivative.
-
-**What fixes the ground state of a field?** With strictly positive energy scale the [free field](RecognitionPhysics/Derivation/Foundation/NativePhotonPhysicalVacuum.lean) has a one-dimensional kernel spanned by the vacuum. For a [prescribed source](RecognitionPhysics/Derivation/Foundation/NativePhotonCoherentGround.lean) the construction gives a normalized zero-energy state and a nonnegative expectation on the Hamiltonian domain. A [bounded symmetric perturbation](RecognitionPhysics/Derivation/Foundation/NativePhotonWeightedFieldHamiltonian.lean) of the indicated finite family preserves self-adjointness.
-
-**Which measurements rotate together?** Two real symmetric involutions M and N have the property that every combination `c M + s N` on the unit circle squares to the identity [exactly when they anticommute](RecognitionPhysics/Derivation/Quantum/CHSH/RotationConverse.lean). The converse uses the single pair `c = 3/5, s = 4/5`. For [three complex amplitudes](RecognitionPhysics/Derivation/Quantum/OpenPosting/ThirdOrder.lean) the third-order interference expression vanishes by expanding squared norms.
-
-**What suffices for exact reachability?** A [matrix submonoid](RecognitionPhysics/Derivation/Quantum/CubeExactMatrixReachability.lean) of unitaries contains every unitary if its tangent set contains every skew-adjoint matrix. Applying this result to a particular system requires proving the tangent condition.
-
-**Which physical constants follow from a choice of units?** In the [unit convention](RecognitionPhysics/Derivation/Constants.lean) the tick, length step and speed are one. The definitions of the action and gravitational scale give `κ ℏ = 2π / log 2`. The [decimal reference values](RecognitionPhysics/Derivation/Constants/ExternalAnchors.lean) enter separately. The [selection criterion](RecognitionPhysics/Derivation/ConstantsOfNature/ParameterTarget.lean) asks whether every admitted world gives the same table of parameters, assuming at least one such world exists. The [exponential](RecognitionPhysics/Derivation/Constants/Alpha.lean) and [additive](RecognitionPhysics/Derivation/Constants/AlphaDerivation.lean) formulas for the inverse coupling are distinct models. The proofs specify their inputs and establish their algebra.
 
 **How much does a local measurement determine?** A [finite balance equation](RecognitionPhysics/Derivation/Constants/AlphaGenesis/FiniteBalanceSolvability.lean) has a unique positive solution for positive weights and a symmetric nonnegative coupling. Two [examples](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaVacuumHistoryProbe.lean) agree on an immediate return rate and differ at four steps.
 
-**What can a cycle tell us?** A [reflected Gray cycle](RecognitionPhysics/Derivation/Patterns/GrayCycleBRGC.lean) visits every binary pattern with one bit changing per step. The [dimension test](RecognitionPhysics/Derivation/Foundation/DimensionForcing.lean) separates the condition of having eight binary configurations from the topological test of linking. The shift on eight coordinates has a full [eigenbasis over the complex numbers](RecognitionPhysics/Derivation/Foundation/ComplexStructureForcing.lean) and no such basis over the reals.
-
-**When does a positive partial transpose guarantee separability?** For two factors of dimensions `d, e ≥ 2`, the [equivalence](RecognitionPhysics/Derivation/Quantum/ChainInterop/PositiveMaps/FiniteSeparable.lean) holds exactly when `d e ≤ 6`. The same threshold determines whether [every positive map is decomposable](RecognitionPhysics/Derivation/Quantum/ChainInterop/PositiveMaps/PositiveMapBoundary.lean). The [definitions](RecognitionPhysics/Derivation/Quantum/ChainInterop/PositiveMaps/Basic.lean) specify the cones and the matrix conventions. These results concern finite matrix algebras.
-
-**Why this scale and this cost?** [Golden scaling](RecognitionPhysics/Foundation/GoldenScaling.lean) starts from an additive reading, preservation of positive comparisons and an initial costly join. It derives the common ratio and the additive relation that fix it. [Native reporting](RecognitionPhysics/Foundation/NativeReporting.lean) starts with a function whose values agree with the specified apparatus on ratios of positive integers. With continuity on the positive axis and the unit calibration, the function must equal `Jcost`. The final theorem explains why the continuity premise matters. Changing the value at one positive irrational leaves all the literal reports intact.
-
-**Which differences can a participant observe?** [Local histories](RecognitionPhysics/Exchange/Histories.lean) characterize histories up to interchanging disjoint events. [Closed walks](RecognitionPhysics/Exchange/Walks.lean) determine coordinate equivalence under a reachability condition. There must be an invertible path product from the base to each vertex in the first assignment. The [two-dimensional trace argument](RecognitionPhysics/Exchange/Traces.lean) gives a [scalar criterion](RecognitionPhysics/Exchange/Corollary.lean). The [third central moment](RecognitionPhysics/Exchange/SpectralMoment.lean) has a strict sign for a nonzero positive semidefinite matrix whose rank is less than half the dimension.
-
-**When do decisions determine an entire state?** For a trace-preserving finite quantum channel, [the recovery theorem](RecognitionPhysics/Consciousness/SupremumConsequentialDecisionRecovery.lean) specifies which pairs of states must retain their optimal calibrated scores. The contrast must be nonzero. For a qubit, two decisions suffice. The [recovery channel](RecognitionPhysics/Consciousness/FiniteRecoveryChannel.lean) works with every finite reference, including when the input and reference are correlated. The proof takes the quantum carrier and the scoring model as premises. It leaves the experiential interpretation open.
-
-**How do exchanges affect people?** [Physical effects](RecognitionPhysics/Ethics/Effects.lean) relates two successive changes in incident cost and a signed flow change to the active bonds of the ledger. The observations range over all relevant participant and bond pairs. For a supplied comparison profile, the economic transition gives the same physical ledger as the ethical action. Deriving that profile for a particular exchange is a separate question. See also [resource dynamics](RecognitionPhysics/Economics/Foundation/ResourceDynamics.lean) and [composition of virtues](RecognitionPhysics/Ethics/VirtueComposition.lean).
-
-**What can boundary data determine?** In [two cells sharing a face](RecognitionPhysics/Holography/CellGluedPair.lean), three exterior parities determine the interior parity because every vertex away from the shared face appears twice. The [finite entropy bound](RecognitionPhysics/Information/FiniteEntropyBound.lean) and [cosmological cell model](RecognitionPhysics/Cosmology/FiniteCellBoundary.lean) give separate results with their own assumptions.
+### Further topics
 
 The library also includes [stationary phase integrals](RecognitionPhysics/Gravity/SevenGaps/Title1StationaryPhaseFresnel.lean), [exchange positivity](RecognitionPhysics/QFT/ExchangePositivity.lean), [gauge actions](RecognitionPhysics/Unification/NativeExteriorGaugeAction.lean), [spectral limits](RecognitionPhysics/Thermodynamics/NativeChargeWeakConvergence.lean), [mass and spectral evolution](RecognitionPhysics/Masses/JointPositiveTransferGroup.lean), [distance geometry](RecognitionPhysics/Geometry/CayleyMengerN.lean) and [positive eigendirections](RecognitionPhysics/Mathematics/PerronEigendirection.lean). The [fine-structure calculations](RecognitionPhysics/Constants/FineStructureFourLoopAudit.lean) and [entropy per photon](RecognitionPhysics/Cosmology/EntropyPerPhoton.lean) use explicit inputs. Their conclusions depend on those inputs. The [audit manifest](audit/manifest.json) lists every module and the exact axiom dependencies of the selected results.
 
@@ -591,7 +677,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1360 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1381 modules plus the audit module
 lake exe cache get
 lake build
 

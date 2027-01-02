@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1360 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1381 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1360,
-    "constants": 38468,
-    "theorems": 28168,
+    "modules": 1381,
+    "constants": 38725,
+    "theorems": 28383,
     "union_axioms": 3
   },
   "modules": [
@@ -1380,7 +1380,28 @@
     "RecognitionPhysics.Derivation.Economics.AvailableAction",
     "RecognitionPhysics.Derivation.Economics.OpportunityChange",
     "RecognitionPhysics.Derivation.Economics.PhysicalUpdate",
-    "RecognitionPhysics.Derivation.Economics.UnusableResources"
+    "RecognitionPhysics.Derivation.Economics.UnusableResources",
+    "RecognitionPhysics.Physics.Gravity.ConnectionCurvature",
+    "RecognitionPhysics.Physics.Gravity.ContractedBianchi",
+    "RecognitionPhysics.Physics.Gravity.CoordinateMatrices",
+    "RecognitionPhysics.Physics.Gravity.CosmologicalAction",
+    "RecognitionPhysics.Physics.Gravity.CosmologicalEquation",
+    "RecognitionPhysics.Physics.Gravity.CosmologicalExample",
+    "RecognitionPhysics.Physics.Gravity.CurvatureContraction",
+    "RecognitionPhysics.Physics.Gravity.CyclicDerivative",
+    "RecognitionPhysics.Physics.Gravity.EinsteinConservation",
+    "RecognitionPhysics.Physics.Gravity.EinsteinFactor",
+    "RecognitionPhysics.Physics.Gravity.ExponentialConnection",
+    "RecognitionPhysics.Physics.Gravity.ExponentialCurvature",
+    "RecognitionPhysics.Physics.Gravity.ExponentialMetric",
+    "RecognitionPhysics.Physics.Gravity.RaisedCurvature",
+    "RecognitionPhysics.Physics.Gravity.TraceFreeStationarity",
+    "RecognitionPhysics.Physics.Gravity.TraceFreeTests",
+    "RecognitionPhysics.Physics.Gravity.VolumeDirection",
+    "RecognitionPhysics.Physics.Gravity.VolumeVariation",
+    "RecognitionPhysics.Derivation.Quantum.QubitUpper",
+    "RecognitionPhysics.Derivation.Quantum.QubitDamping",
+    "RecognitionPhysics.Derivation.Quantum.QubitOptimal"
   ],
   "declarations": [
     {
@@ -8412,6 +8433,339 @@
         "propext"
       ],
       "group": "Which actions remain possible?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ConnectionCurvature.curvature_entry",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What forces the covariant divergence of the Einstein tensor to vanish?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ConnectionCurvature.exterior_cyclic",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What forces the covariant divergence of the Einstein tensor to vanish?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.RaisedCurvature.raised_skew",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What forces the covariant divergence of the Einstein tensor to vanish?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.CyclicDerivative.bianchi",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What forces the covariant divergence of the Einstein tensor to vanish?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.CurvatureContraction.contract",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What forces the covariant divergence of the Einstein tensor to vanish?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ContractedBianchi.ricci_divergence",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What forces the covariant divergence of the Einstein tensor to vanish?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.EinsteinConservation.contracted_bianchi",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What forces the covariant divergence of the Einstein tensor to vanish?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.EinsteinFactor.constant",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What forces the covariant divergence of the Einstein tensor to vanish?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.TraceFreeTests.volume_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which variations leave the cosmological constant undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.TraceFreeStationarity.stationary_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which variations leave the cosmological constant undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.VolumeVariation.derivative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which variations leave the cosmological constant undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.VolumeDirection.global_trace_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which variations leave the cosmological constant undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.VolumeDirection.exists_test",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which variations leave the cosmological constant undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.VolumeDirection.one_more",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which variations leave the cosmological constant undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.CosmologicalAction.first_variation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which variations leave the cosmological constant undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.CosmologicalAction.integrated_volume_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which variations leave the cosmological constant undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.CosmologicalEquation.ricci_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which metrics are stationary for a shifted action?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.CosmologicalEquation.einstein_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which metrics are stationary for a shifted action?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.CosmologicalEquation.unique_shift",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which metrics are stationary for a shifted action?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExponentialConnection.connection",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which metrics are stationary for a shifted action?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExponentialCurvature.curvature",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which metrics are stationary for a shifted action?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.CosmologicalExample.proportional",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which metrics are stationary for a shifted action?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.CosmologicalExample.strict_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which metrics are stationary for a shifted action?"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.CosmologicalEquation.every_shift",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which metrics are stationary for a shifted action?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.tests_sharp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.gap_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.gap_optimal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.paired_gram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.twice_deficit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.damp_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.damp_ground",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.damp_excited",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.damp_scores",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.recovery_floor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.damping_obstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.least_factor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitConstant.one_impossible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much qubit information do the X and Z tests preserve?"
     }
   ]
 }

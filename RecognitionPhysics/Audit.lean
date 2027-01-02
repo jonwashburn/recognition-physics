@@ -1033,3 +1033,48 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Economics.PhysicalUpdate.run_iff
 #print axioms RecognitionPhysics.Derivation.Economics.UnusableResources.exact_set
 #print axioms RecognitionPhysics.Derivation.Economics.UnusableResources.no_material_readout
+
+/- What forces the covariant divergence of the Einstein tensor to vanish? -/
+#print axioms RecognitionPhysics.Physics.Gravity.ConnectionCurvature.curvature_entry
+#print axioms RecognitionPhysics.Physics.Gravity.ConnectionCurvature.exterior_cyclic
+#print axioms RecognitionPhysics.Physics.Gravity.RaisedCurvature.raised_skew
+#print axioms RecognitionPhysics.Physics.Gravity.CyclicDerivative.bianchi
+#print axioms RecognitionPhysics.Physics.Gravity.CurvatureContraction.contract
+#print axioms RecognitionPhysics.Physics.Gravity.ContractedBianchi.ricci_divergence
+#print axioms RecognitionPhysics.Physics.Gravity.EinsteinConservation.contracted_bianchi
+#print axioms RecognitionPhysics.Physics.Gravity.EinsteinFactor.constant
+
+/- Which variations leave the cosmological constant undetermined? -/
+#print axioms RecognitionPhysics.Physics.Gravity.TraceFreeTests.volume_iff
+#print axioms RecognitionPhysics.Physics.Gravity.TraceFreeStationarity.stationary_iff
+#print axioms RecognitionPhysics.Physics.Gravity.VolumeVariation.derivative
+#print axioms RecognitionPhysics.Physics.Gravity.VolumeDirection.global_trace_iff
+#print axioms RecognitionPhysics.Physics.Gravity.VolumeDirection.exists_test
+#print axioms RecognitionPhysics.Physics.Gravity.VolumeDirection.one_more
+#print axioms RecognitionPhysics.Physics.Gravity.CosmologicalAction.first_variation
+#print axioms RecognitionPhysics.Physics.Gravity.CosmologicalAction.integrated_volume_iff
+
+/- Which metrics are stationary for a shifted action? -/
+#print axioms RecognitionPhysics.Physics.Gravity.CosmologicalEquation.ricci_iff
+#print axioms RecognitionPhysics.Physics.Gravity.CosmologicalEquation.einstein_iff
+#print axioms RecognitionPhysics.Physics.Gravity.CosmologicalEquation.unique_shift
+#print axioms RecognitionPhysics.Physics.Gravity.ExponentialConnection.connection
+#print axioms RecognitionPhysics.Physics.Gravity.ExponentialCurvature.curvature
+#print axioms RecognitionPhysics.Physics.Gravity.CosmologicalExample.proportional
+#print axioms RecognitionPhysics.Physics.Gravity.CosmologicalExample.strict_example
+#print axioms RecognitionPhysics.Physics.Gravity.CosmologicalEquation.every_shift
+
+/- How much qubit information do the X and Z tests preserve? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.tests_sharp
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.gap_one
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.gap_optimal
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.paired_gram
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.twice_deficit
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.damp_tp
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.damp_ground
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.damp_excited
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.damp_scores
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.recovery_floor
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.damping_obstruction
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.least_factor
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.one_impossible
