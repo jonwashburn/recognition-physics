@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1431 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1449 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1431,
-    "constants": 39497,
-    "theorems": 28918,
+    "modules": 1449,
+    "constants": 39738,
+    "theorems": 29078,
     "union_axioms": 3
   },
   "modules": [
@@ -1451,7 +1451,25 @@
     "RecognitionPhysics.Derivation.Foundation.TwoSpatialRotations",
     "RecognitionPhysics.Derivation.Quantum.ThreeSharpRate",
     "RecognitionPhysics.Derivation.Quantum.ThreeSharpBarrier",
-    "RecognitionPhysics.Derivation.Quantum.ThreeSharpOdd"
+    "RecognitionPhysics.Derivation.Quantum.ThreeSharpOdd",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingAngleInverse",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingChart",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingComponents",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingDataTests",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingExamples",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingFeasibility",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingMassRow",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingOuterFace",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingPhaseRecovery",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingPolarData",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingPolynomial",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingQuartet",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingSignAmbiguity",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingTableSelection",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingTableWitness",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingUnsignedData",
+    "RecognitionPhysics.Derivation.Quantum.UnitaryStep",
+    "RecognitionPhysics.Derivation.Quantum.ModeCost"
   ],
   "declarations": [
     {
@@ -11138,6 +11156,546 @@
         "propext"
       ],
       "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.quartet_rephase",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.observe_rephase",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.quartet_im",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.mu1_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.sample_pack",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.polar_components",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.circle_of_match",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.reconstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.identify",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.outer_range",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.edge_family",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.product_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.circle_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.product_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.feasible_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.identifying_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.singular_phases",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.fit_identifying",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.interior_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which readings identify the angles and the principal phase?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.table_possible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.table_selection",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.electron_total",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.electron_entries",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.electron_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.observed_pair_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.completion_test",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.modulus_possible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.compatible_signs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.modulus_fiber",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.opposite_identifying",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.modulus_inverse",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.opposite_distinct",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.modulus_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.two_signs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.sign_identifies",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.incompatible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.flat_family",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.without_phase_branch",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.table_singular",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.table_opposites",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do the mixing measurements add to the full table?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.recovery_iff_scalarGram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.recovery_dimension",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.square_unitary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.recovery_iff_unitary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.sharp_unitary_criterion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.branch_unitary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.Implements.interpolation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.branch_interpolation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.recovery_perfect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.twoCopies_identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.UnitaryStep.doubled_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When does recovery force one unitary step?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeCost.preserves_occupied",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which eight-mode evolutions preserve total cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeCost.one_per_row",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which eight-mode evolutions preserve total cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeCost.PhasePermutation.cost_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which eight-mode evolutions preserve total cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeCost.nonincreasing_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which eight-mode evolutions preserve total cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeCost.fourier_increases",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which eight-mode evolutions preserve total cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeCost.inner_representation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which eight-mode evolutions preserve total cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeCost.evolution_form",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which eight-mode evolutions preserve total cost?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeCost.fourier_born_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which eight-mode evolutions preserve total cost?"
     }
   ]
 }

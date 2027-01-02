@@ -1429,6 +1429,24 @@ import RecognitionPhysics.Derivation.Foundation.TwoSpatialRotations
 import RecognitionPhysics.Derivation.Quantum.ThreeSharpRate
 import RecognitionPhysics.Derivation.Quantum.ThreeSharpBarrier
 import RecognitionPhysics.Derivation.Quantum.ThreeSharpOdd
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingAngleInverse
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingChart
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingComponents
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingDataTests
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingExamples
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingFeasibility
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingMassRow
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingOuterFace
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingPhaseRecovery
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingPolarData
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingPolynomial
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingQuartet
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingSignAmbiguity
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingTableSelection
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingTableWitness
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingUnsignedData
+import RecognitionPhysics.Derivation.Quantum.UnitaryStep
+import RecognitionPhysics.Derivation.Quantum.ModeCost
 
 /-!
 # Recognition Physics
@@ -1462,5 +1480,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1431 modules and every headline theorem.
+1449 modules and every headline theorem.
 -/

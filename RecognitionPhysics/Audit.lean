@@ -1380,3 +1380,71 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_barrier_all
 #print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_coefficient_lower_all
 #print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_weighted_coefficient_lower_all
+
+/- Which readings identify the angles and the principal phase? -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.quartet_rephase
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.observe_rephase
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.quartet_im
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.mu1_square
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.sample_pack
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.polar_components
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.circle_of_match
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.reconstruction
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.identify
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.outer_range
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.edge_family
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.unique
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.product_eq
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.circle_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.product_pos
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.feasible_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.identifying_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.singular_phases
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.fit_identifying
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.interior_injective
+
+/- What do the mixing measurements add to the full table? -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.table_possible
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.table_selection
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.electron_total
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.electron_entries
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.electron_nonneg
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.observed_pair_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.completion_test
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.modulus_possible
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.compatible_signs
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.modulus_fiber
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.opposite_identifying
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.modulus_inverse
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.opposite_distinct
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.modulus_unique
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.two_signs
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.sign_identifies
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.incompatible
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.flat_family
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.without_phase_branch
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.table_singular
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.table_opposites
+
+/- When does recovery force one unitary step? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.recovery_iff_scalarGram
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.recovery_dimension
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.square_unitary
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.recovery_iff_unitary
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.sharp_unitary_criterion
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.branch_unitary
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.Implements.interpolation
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.branch_interpolation
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.recovery_perfect
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.twoCopies_identity
+#print axioms RecognitionPhysics.Derivation.Quantum.UnitaryStep.doubled_boundary
+
+/- Which eight-mode evolutions preserve total cost? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.preserves_occupied
+#print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.one_per_row
+#print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.PhasePermutation.cost_eq
+#print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.nonincreasing_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.fourier_increases
+#print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.inner_representation
+#print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.evolution_form
+#print axioms RecognitionPhysics.Derivation.Quantum.ModeCost.fourier_born_boundary

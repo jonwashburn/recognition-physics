@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 39,497 constants across 1431 library modules (28,918 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 39,738 constants across 1449 library modules (29,078 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 1081 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 1141 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -267,6 +267,36 @@ uncertainties.
 
 ### Couplings and neutrinos
 
+**When do five mixing readings fix three angles and a phase?**
+Use the [specified entries](RecognitionPhysics/Derivation/ConstantsOfNature/MixingQuartet.lean)
+with angles in [0, π/2] and phase in (−π, π]. Let *B*, *A*, *C*, *d*
+be the squared magnitudes of entries *e3*, *e2*, *μ3*, *μ1*. The signed reading is
+
+    j = Im(U[e,3] U[μ,1] conjugate(U[e,1] U[μ,3])).
+
+These readings are unchanged by multiplying rows and columns by phases.
+
+Write *h* = 1 − *B*. For 0 ≤ *B* < 1 and 0 ≤ *A*, *C* ≤ *h*, define
+
+    P = B A (h − A) C (h − C)
+    X = h²d − A(h − C) − (h − A)CB
+    Y = 2hj.
+
+The [test for a solution](RecognitionPhysics/Derivation/ConstantsOfNature/MixingDataTests.lean)
+is *X*² + *Y*² = 4*P*. The solution is unique precisely when that
+equation holds and *P* > 0. The [only other possible data](RecognitionPhysics/Derivation/ConstantsOfNature/MixingOuterFace.lean)
+have *B* = 1, *A* = *C* = *j* = 0 and 0 ≤ *d* ≤ 1. In every feasible
+case without uniqueness, every phase in the chosen interval is possible.
+
+For [constructed readings](RecognitionPhysics/Derivation/ConstantsOfNature/MixingExamples.lean)
+(1/4, 3/8, 3/8, 5/16), the only compatible values of *j* are ±3/32.
+Each gives a distinct, unique phase. [Both choices](RecognitionPhysics/Derivation/ConstantsOfNature/MixingTableWitness.lean)
+remain possible at the same mass readings when the blocks vary
+independently. [Selecting the entire table](RecognitionPhysics/Derivation/ConstantsOfNature/MixingTableSelection.lean)
+also needs the other blocks, including a choice of neutrino type and,
+for Majorana neutrinos, the two additional phases. The entry formulas
+and access to the readings are hypotheses.
+
 **What would determine the whole table of physical parameters?**
 Consider [a table](RecognitionPhysics/Derivation/ConstantsOfNature/ParameterTarget.lean)
 with 19 Standard Model entries, three squared neutrino masses, four
@@ -480,6 +510,31 @@ metric sign. The example distinguishes the two tests without assigning
 a numerical value to Λ in nature.
 
 ### Quantum states and fields
+
+**When does perfect recovery imply a single unitary step?**
+Consider a trace-preserving finite quantum channel with input dimension
+*d* ≥ 1 and output dimension *m*. If it permits [exact recovery](RecognitionPhysics/Derivation/Quantum/UnitaryStep.lean)
+including every finite reference, then *m* ≥ *d*. Below 2*d* the channel
+must act by a single isometry. At 2*d*, sending a matrix *X* to two
+diagonal blocks *X*/2 preserves every sharp decision and allows recovery,
+yet no single isometry gives this channel.
+
+On the same input and output space, exact recovery is equivalent to
+conjugation by a unitary. Perfect scores on the specified sharp tests
+guarantee this for every such channel exactly when only scalar matrices
+commute with all the tests. The proof gives a differentiable unitary
+path to that step. Its endpoint alone supplies no physical clock or
+preferred generator.
+
+**Does a unitary step always lower the total mode cost?**
+The [eight-point Fourier transform](RecognitionPhysics/Derivation/Quantum/ModeCost.lean)
+can strictly increase the sum of the costs of the eight magnitudes.
+It preserves normalization, and every magnitude can be positive both
+before and after the step. Among unitary maps, requiring this cost
+never to increase on all such signals permits exactly permutations
+of coordinates with a phase multiplier on each. These maps preserve
+the cost exactly. The cost premise in `UnitaryEvolution` therefore
+restricts which inner-product preserving maps it describes.
 
 **Why does locality matter for probabilities?** On eight modes, suppose one function of the magnitude of each amplitude gives that mode’s contribution to the total. With normalization and the stated two-branch calibration, the [result is the sum of squared magnitudes](RecognitionPhysics/Derivation/Foundation/BornRuleForcing.lean). The same file constructs a rule that passes the calibration, respects phases and adds over disjoint sets, yet differs on a mixed signal. Its weight for a mode can depend on the other modes. For [countably many orthogonal outcomes](RecognitionPhysics/Derivation/Foundation/BornLawCarrierScope.lean), finite dimension makes the support finite.
 
@@ -807,7 +862,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1431 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1449 modules plus the audit module
 lake exe cache get
 lake build
 
