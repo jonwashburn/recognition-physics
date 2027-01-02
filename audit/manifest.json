@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1908 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1941 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1908,
-    "constants": 121769,
-    "theorems": 109462,
+    "modules": 1941,
+    "constants": 122328,
+    "theorems": 109910,
     "union_axioms": 3
   },
   "modules": [
@@ -1928,7 +1928,40 @@
     "RecognitionPhysics.Derivation.Quantum.QubitTangent",
     "RecognitionPhysics.Thermodynamics.ChargeSpectrum",
     "RecognitionPhysics.Thermodynamics.ChargeConcentration",
-    "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation"
+    "RecognitionPhysics.Thermodynamics.ChargeMomentSeparation",
+    "RecognitionPhysics.Physics.Gravity.MetricPaths",
+    "RecognitionPhysics.Physics.Gravity.MetricContact",
+    "RecognitionPhysics.Physics.Gravity.PathAction",
+    "RecognitionPhysics.Physics.Gravity.AffineVolume",
+    "RecognitionPhysics.Physics.Gravity.ExactVolume",
+    "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates",
+    "RecognitionPhysics.Derivation.Constants.AnchorMassRange",
+    "RecognitionPhysics.Derivation.Constants.MassScaleCandidates",
+    "RecognitionPhysics.Derivation.Constants.JointMassTest",
+    "RecognitionPhysics.Derivation.Constants.MassClockFrontier",
+    "RecognitionPhysics.Derivation.Constants.MassClockConflict",
+    "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit",
+    "RecognitionPhysics.Derivation.Constants.PlanckReadouts",
+    "RecognitionPhysics.Derivation.Constants.PlanckConflict",
+    "RecognitionPhysics.Derivation.Quantum.SharpSelectors",
+    "RecognitionPhysics.Derivation.Quantum.SharpOverlap",
+    "RecognitionPhysics.Derivation.Quantum.SharpCoherenceUpper",
+    "RecognitionPhysics.Derivation.Quantum.SharpCoherenceExact",
+    "RecognitionPhysics.Derivation.Quantum.SharpCoherenceRange",
+    "RecognitionPhysics.Derivation.Quantum.SharpCoherenceDecision",
+    "RecognitionPhysics.Derivation.Quantum.SharpCoherence",
+    "RecognitionPhysics.Derivation.Quantum.SharpGramDecoder",
+    "RecognitionPhysics.Derivation.Quantum.SharpSectorGram",
+    "RecognitionPhysics.Derivation.Quantum.SharpSectorPair",
+    "RecognitionPhysics.Derivation.Quantum.SharpSectorScore",
+    "RecognitionPhysics.Derivation.Quantum.SharpSectorExtract",
+    "RecognitionPhysics.Derivation.Quantum.SharpSectorOptimal",
+    "RecognitionPhysics.Derivation.Quantum.SharpSectorRecovery",
+    "RecognitionPhysics.Derivation.Quantum.BornRank",
+    "RecognitionPhysics.Derivation.Quantum.BornThreshold",
+    "RecognitionPhysics.Derivation.Quantum.BornUnpadded",
+    "RecognitionPhysics.Derivation.Quantum.ModeFlow",
+    "RecognitionPhysics.Derivation.Quantum.ModeShift"
   ],
   "declarations": [
     {
@@ -18052,6 +18085,3246 @@
         "propext"
       ],
       "group": "What spectral limits leave open"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.Family",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.raw",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.density",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.raw_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.raw_outside",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.raw_nondeg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.inv_smooth_at",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.raw_smooth_at",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.density_smooth_at",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.slice",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.entry_smooth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.velocity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.inv_deriv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.raw_deriv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.density_deriv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.volumeChange",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.volume_deriv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.line",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.variation_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricPaths.velocity_line",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Paths of metrics"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.Contact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.slice_deriv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_const",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_add",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_sub",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_partial",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.Tangent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_raw",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_inverse",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_density",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_christoffel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_riemann",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.MetricContact.same_eh",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Equality through first order"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.PathAction.action",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Action along a metric path"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.PathAction.partial_local",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Action along a metric path"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.PathAction.density_local",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Action along a metric path"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.PathAction.outside",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Action along a metric path"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.PathAction.action_integral",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Action along a metric path"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.PathAction.tangent_action",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Action along a metric path"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.PathAction.action_velocity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Action along a metric path"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.PathAction.first_variation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Action along a metric path"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.PathAction.all_paths",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Action along a metric path"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.PathAction.all_paths_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Action along a metric path"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.scale_density",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.target",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.target_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.target_fixed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.target_smooth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.target_deriv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.target_positive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.factor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.line_positive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.factor_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.factor_fixed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.factor_deriv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.AffineVolume.realize",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Prescribing volume"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.Pointwise",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.Integrated",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.integrable_differences",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.implication",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.trace_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.integrated_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.pointwise_tangent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.integrated_tangent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.Critical",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.pointwise_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.integrated_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.exact_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.strict_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.different_constraints",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.proportional",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.transverse",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Physics.Gravity.ExactVolume.read_constant",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The two exact volume constraints"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.unitScale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.unit_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.clock",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.shape",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.clock_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.shape_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.action_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.gravity_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.origin_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.unique_coordinates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates.unique_mass_tick",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Mass coordinates"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.Anchors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.clockLow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.clockHigh",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.clock_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.fiber_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.low",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.high",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.low_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.order_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.shape_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.lower_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AnchorMassRange.projection",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Matching feasible mass ranges"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.Hit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.AtScale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.proton_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.calibrated",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.first",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.first_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.rise",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.rise_ge",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.rise_min",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.hit_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.large_hit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.large",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.shift",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.first_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.tighten",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.Check",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.check_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.Four",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassScaleCandidates.four_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Candidate scales"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointMassTest.Joint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Joint calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointMassTest.scale_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Joint calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointMassTest.joint_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Joint calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointMassTest.recover",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Joint calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointMassTest.massLow",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Joint calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointMassTest.massHigh",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Joint calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointMassTest.single_band",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Joint calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointMassTest.fixed_scale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Joint calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.JointMassTest.fixed_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Joint calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.reciprocal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.cost_order",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.cost_inv",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.mass_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.effective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.same_origin",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.fixed_reduction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.reduction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.optimum_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockFrontier.floor_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The tradeoff with time"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.massTargets",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.matchedTick",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.requiredTick",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.matched_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.unit_anchors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.forced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.at_optimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.optimum_tick_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.required_lt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.change_tick",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.pairwise",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.threshold_tick_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.MassClockConflict.floor_tick",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A clock and three masses"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.root",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.root_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.root_sq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.root_lt_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.native_time",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.native_length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.native_mass",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.native_time_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.native_mass_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.matching_length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.nativeTriple",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.reconstructed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.native_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.converted",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.scale_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.convert_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.free_units_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckUnitAudit.no_unit_change",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Two Planck conventions"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.lengthRatio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.timeRatio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.massRatio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.time_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.mass_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.external_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.normalized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.same_ratio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.anchors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.product",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.equal_anchors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.identify",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckReadouts.readings_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ratios under calibration"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.root_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.factor_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.exact_anchors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.exact_triple",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.triple_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.anchors_exist",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.incompatible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.discrepancy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.leastError",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.least_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.at_balance",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.clock",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.time_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.equality",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.unique_optimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.PlanckConflict.tolerance_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The optimal common tolerance"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.Normalized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.corner_coefficients",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.select",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.Realizes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.realizes_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.complete",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.branch_isometry",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.Frame",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.factor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.embed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.frame_isometry",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.overlap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.reverse_overlap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.normalized_norm",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.overlap_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.polar",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.report_formula",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.reduced",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.Form",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.embed_report",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.form_of_factor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.classify",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.rates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.isometry_left",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.reflect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.reflect_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.reflected",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.decode",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.reflected_reference",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.achievable",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.extendOne",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.report_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.event_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.inhabited",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.least_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.coherence_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.recovery_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.selective_recovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.interpolation_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.corner_of_coefficients",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.realize",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.sample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.disk",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.same_frame",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.range",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.branchSum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.sum_report",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.discarded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.trivial_case",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.coordinate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.coordinate_mul",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.coordinate_complete",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.coordinate_frame",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.successes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.sector_contrast",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.success",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.one_decision",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.branch_read",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.calibration_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.readings",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpCoherence.from_readings",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Coherence from sharp readings"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.spectral_section",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.supported",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.rearrange",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.stack",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.Matches",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.stack_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.postprocess",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.after",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.after_report",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.after_gram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.after_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.after_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.Branches",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.SectorGram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.branches_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.branches_tp",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.corner_gram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.branches_gram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.Pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.pair_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.Pair.orthogonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.Pair.pure",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.Pair.forms",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.transport",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.dilate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.coeff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.coeff_gram",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.coeff_normalized",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.mix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.mix_product",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.mix_matches",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.cross",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.diagonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.cross_re",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.sign_contrast",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.cross_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.Decodes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.fin_decoder",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.mix_form",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.extract",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.Decodes.accuracy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.Decodes.split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.pull",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.pull_probability",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.pull_effect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.score_floor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.best_score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.optimal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.gram_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.any_pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.one_pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.score_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.two_copies",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SectorRecovery.unrestricted",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Several matrices per measurement outcome"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.unit_rescale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.perpendicular",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.even_count",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.radial",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.squared",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.line_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.square_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.complex_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.complex_only_insufficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.reading",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.read",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.original",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.extra",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.separate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.count",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.count_ball",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.extend",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.read_law",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.PassThreshold.sharp_weight",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.mode",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.diagonal_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.permutation_action",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.return_time",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.fixing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.two_times_fix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.generator_diagonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.constant_magnitudes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.admissible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.two_times_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.sector_invariant",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.tick",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.same_magnitudes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.tick_boundary",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.mean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.mean_square",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.turn_at",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.rational_exception",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ModeFlow.phase_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Real dimension and the cost of continuous evolution"
     }
   ]
 }

@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 121,769 constants across 1908 library modules (109,462 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 122,328 constants across 1941 library modules (109,910 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 1798 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 2158 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -449,6 +449,43 @@ between 3.75 × 10²² and 3.77 × 10²². These bounds test the single-power
 identification under the stated conversions. They assign no measurement
 uncertainties.
 
+**Can a change of units reconcile the two Planck conventions?**
+The library gives two constructions. One reconstructs Planck quantities
+from reference inputs. The other specifies native length, time and mass
+directly. Suppose we convert those three entries and ask for agreement
+with the reconstruction, using the same calibration for reduced action
+and gravity. The speed of light stays fixed.
+
+[Matching the two anchors](RecognitionPhysics/Derivation/Constants/PlanckConflict.lean#L36)
+gives a mass ratio of one. The length and time ratios both lie
+[between 3.330 and 3.331](RecognitionPhysics/Derivation/Constants/PlanckConflict.lean#L31).
+Even [independent positive changes of the three units](RecognitionPhysics/Derivation/Constants/PlanckUnitAudit.lean#L90)
+cannot reconcile all five definitions.
+
+Let *h* = φ⁻⁵ be the native reduced action. Minimize the largest absolute
+departure of the five ratios from one. There is a
+[unique optimum](RecognitionPhysics/Derivation/Constants/PlanckConflict.lean#L133).
+The [smallest tolerance](RecognitionPhysics/Derivation/Constants/PlanckConflict.lean#L138)
+is (1 − √*h*)/(1 + √*h*), strictly
+[between 53.81% and 53.82%](RecognitionPhysics/Derivation/Constants/PlanckConflict.lean#L77).
+This tests the proposed identification of two definitions. It gives no
+estimate of disagreement with experiment.
+
+**Why test the clock and the three masses together?**
+Consider three requirements. Allow a relative error budget *d* for the
+two anchors, ask for the optimal three-mass fit at that budget, and
+require the tick ratio obtained when both anchors are exact.
+
+For every positive *d* through the stated threshold,
+[every pair is feasible](RecognitionPhysics/Derivation/Constants/MassClockConflict.lean#L76).
+The three together are impossible. The first two already
+[select one calibration](RecognitionPhysics/Derivation/Constants/MassClockConflict.lean#L45).
+It multiplies the exact-anchor tick ratio by √(1 − *d*²).
+An interval for the clock works
+[exactly when it contains that value](RecognitionPhysics/Derivation/Constants/MassClockConflict.lean#L50).
+At the threshold the required ratio lies
+[between 2.939 and 2.941](RecognitionPhysics/Derivation/Constants/MassClockConflict.lean#L90).
+
 ### Couplings and neutrinos
 
 **What can entropy per photon tell us about particle counts?**
@@ -873,6 +910,21 @@ and applying *H* multiplies the sum of squares by −σ. A
 [quarter turn on two sites](RecognitionPhysics/Physics/Electromagnetism/TotalEnergy.lean#L141)
 has square −*I*. The two terms can have opposite signs and cancel,
 so this example fails the test at individual sites.
+
+**Does preserving volume at each point give a different equation?**
+The allowed metric paths differ. On every smooth metric in the chart
+model [a path can redistribute volume](RecognitionPhysics/Physics/Gravity/ExactVolume.lean#L123)
+with exactly zero net change. Yet stationarity of the action under
+either exact constraint gives
+[the same condition](RecognitionPhysics/Physics/Gravity/ExactVolume.lean#L110).
+The Ricci tensor must equal a constant times the metric, with a unique
+constant for that metric. The [exponential example](RecognitionPhysics/Physics/Gravity/ExactVolume.lean#L116)
+allows a nonzero constant. Using [all admissible paths](RecognitionPhysics/Physics/Gravity/PathAction.lean#L81)
+forces the Ricci tensor to vanish.
+
+For a constrained stationary metric, vary it along one path whose volume
+derivative is nonzero. Divide the action derivative by twice the volume
+derivative to [read the constant](RecognitionPhysics/Physics/Gravity/ExactVolume.lean#L190).
 
 ### Quantum states and fields
 
@@ -1363,6 +1415,65 @@ A line starting at 3/4 can improve by
 even with [full access over an arbitrarily short interval](RecognitionPhysics/Derivation/Quantum/QubitTangent.lean#L80)
 starting at zero. The exact optimum at general positive signal remains open.
 
+**Does the square rule require two complex coordinates?**
+A single complex coordinate gives a real plane. Assume a nonnegative
+count, one on every unit vector, that adds on real-orthogonal parts
+whose sum lies in the unit ball. A vector and its negative can use the
+same perpendicular part to reach the unit circle. Their counts agree.
+For two vectors of equal length, their half-sum and half-difference
+are orthogonal. Reversing the half-difference shows that
+[equal lengths give equal counts](RecognitionPhysics/Derivation/Quantum/BornRank.lean#L59).
+
+The [exact exception](RecognitionPhysics/Derivation/Quantum/BornThreshold.lean#L54)
+to the square rule is real dimension one. For example, length and squared
+length give 1/2 and 1/4 on the same vector. The
+[earlier dimension test](RecognitionPhysics/Derivation/Foundation/BornLawCarrierScope.lean#L109)
+applies to a particular proof. The real and imaginary directions of
+[one complex coordinate](RecognitionPhysics/Derivation/Quantum/BornThreshold.lean#L65)
+suffice. Testing only Hermitian-orthogonal pairs would allow ordinary
+length on that line.
+
+If orthogonal parts sum in norm to a unit vector, their
+[counts sum to one](RecognitionPhysics/Derivation/Quantum/BornThreshold.lean#L88),
+even for an infinite family. The
+[sharp outcome formula](RecognitionPhysics/Derivation/Quantum/BornUnpadded.lean#L86)
+still assumes a trace-preserving preparation, a density factorization
+and the sharp update.
+
+**Can one pair of states tell us how well recovery will work?**
+Split a finite input space by a nontrivial orthogonal projection *P*
+and its complement *Q*. Suppose two output operations together
+preserve trace and, after the channel, give exactly *PXP* and *QXQ*.
+Each operation can use several matrices.
+
+Choose one unit vector in each sector. Send their normalized sum or
+difference with equal probability. Let *s* be the best probability of
+telling which was sent, optimizing over all binary effects before either output
+operation. The [least possible worst error](RecognitionPhysics/Derivation/Quantum/SharpSectorRecovery.lean#L53)
+in event probability after recovery is **1 − s**. One decoder attains
+it for every finite reference. For a channel on the same space,
+[unitary interpolation is possible exactly at *s* = 1](RecognitionPhysics/Derivation/Quantum/SharpSectorRecovery.lean#L83).
+
+The branch assumption matters. [Dephasing](RecognitionPhysics/Derivation/Quantum/SharpSectorRecovery.lean#L122)
+can preserve perfect discrimination of a chosen pair and still leave
+recovery error 1/2. In the one-matrix case,
+[calibrated readings and undisturbed sectors](RecognitionPhysics/Derivation/Quantum/SharpCoherence.lean#L65)
+supply a test for the branch assumption.
+
+**Can a reversible shift preserve mode cost at every intermediate time?**
+A cyclic shift permutes eight amplitudes and preserves the sum of the
+costs of their magnitudes. For every fixed Hermitian interpolation of
+this shift and every irrational time,
+[some normalized input has higher cost](RecognitionPhysics/Derivation/Quantum/ModeShift.lean#L43).
+All eight magnitudes are positive before and after. The input may
+depend on the interpolation and time.
+
+Requiring cost never to increase on such inputs at time one and at an
+irrational second time is [equivalent to a diagonal generator](RecognitionPhysics/Derivation/Quantum/ModeFlow.lean#L136).
+[Relative phases can still change](RecognitionPhysics/Derivation/Quantum/ModeShift.lean#L122).
+At a [rational second time](RecognitionPhysics/Derivation/Quantum/ModeShift.lean#L100)
+a nondiagonal generator can return to the identity at both samples.
+
 ### Histories and participation
 
 **How much cost can two participants remove by balancing an exchange?**
@@ -1598,7 +1709,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1908 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1941 modules plus the audit module
 lake exe cache get
 # On a memory-limited machine, build the matrix modules sequentially here.
 lake build

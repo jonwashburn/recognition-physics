@@ -1906,6 +1906,39 @@ import RecognitionPhysics.Derivation.Quantum.QubitTangent
 import RecognitionPhysics.Thermodynamics.ChargeSpectrum
 import RecognitionPhysics.Thermodynamics.ChargeConcentration
 import RecognitionPhysics.Thermodynamics.ChargeMomentSeparation
+import RecognitionPhysics.Physics.Gravity.MetricPaths
+import RecognitionPhysics.Physics.Gravity.MetricContact
+import RecognitionPhysics.Physics.Gravity.PathAction
+import RecognitionPhysics.Physics.Gravity.AffineVolume
+import RecognitionPhysics.Physics.Gravity.ExactVolume
+import RecognitionPhysics.Derivation.Constants.AnchorMassCoordinates
+import RecognitionPhysics.Derivation.Constants.AnchorMassRange
+import RecognitionPhysics.Derivation.Constants.MassScaleCandidates
+import RecognitionPhysics.Derivation.Constants.JointMassTest
+import RecognitionPhysics.Derivation.Constants.MassClockFrontier
+import RecognitionPhysics.Derivation.Constants.MassClockConflict
+import RecognitionPhysics.Derivation.Constants.PlanckUnitAudit
+import RecognitionPhysics.Derivation.Constants.PlanckReadouts
+import RecognitionPhysics.Derivation.Constants.PlanckConflict
+import RecognitionPhysics.Derivation.Quantum.SharpSelectors
+import RecognitionPhysics.Derivation.Quantum.SharpOverlap
+import RecognitionPhysics.Derivation.Quantum.SharpCoherenceUpper
+import RecognitionPhysics.Derivation.Quantum.SharpCoherenceExact
+import RecognitionPhysics.Derivation.Quantum.SharpCoherenceRange
+import RecognitionPhysics.Derivation.Quantum.SharpCoherenceDecision
+import RecognitionPhysics.Derivation.Quantum.SharpCoherence
+import RecognitionPhysics.Derivation.Quantum.SharpGramDecoder
+import RecognitionPhysics.Derivation.Quantum.SharpSectorGram
+import RecognitionPhysics.Derivation.Quantum.SharpSectorPair
+import RecognitionPhysics.Derivation.Quantum.SharpSectorScore
+import RecognitionPhysics.Derivation.Quantum.SharpSectorExtract
+import RecognitionPhysics.Derivation.Quantum.SharpSectorOptimal
+import RecognitionPhysics.Derivation.Quantum.SharpSectorRecovery
+import RecognitionPhysics.Derivation.Quantum.BornRank
+import RecognitionPhysics.Derivation.Quantum.BornThreshold
+import RecognitionPhysics.Derivation.Quantum.BornUnpadded
+import RecognitionPhysics.Derivation.Quantum.ModeFlow
+import RecognitionPhysics.Derivation.Quantum.ModeShift
 
 /-!
 # Recognition Physics
@@ -1939,5 +1972,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1908 modules and every headline theorem.
+1941 modules and every headline theorem.
 -/
