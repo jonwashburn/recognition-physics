@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1471 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1478 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1471,
-    "constants": 40046,
-    "theorems": 29346,
+    "modules": 1478,
+    "constants": 40240,
+    "theorems": 29508,
     "union_axioms": 3
   },
   "modules": [
@@ -1491,7 +1491,14 @@
     "RecognitionPhysics.Derivation.Constants.AlphaSeriesWindows",
     "RecognitionPhysics.Derivation.Constants.AlphaTailChange",
     "RecognitionPhysics.Derivation.Constants.AlphaTailMinimum",
-    "RecognitionPhysics.Derivation.Quantum.Generator"
+    "RecognitionPhysics.Derivation.Quantum.Generator",
+    "RecognitionPhysics.Derivation.Foundation.OrbitComparisons",
+    "RecognitionPhysics.Derivation.Constants.GoldenCoefficientRelations",
+    "RecognitionPhysics.Derivation.Quantum.QubitPointwise",
+    "RecognitionPhysics.Derivation.Quantum.QubitProbe",
+    "RecognitionPhysics.Derivation.Quantum.QubitBisector",
+    "RecognitionPhysics.Derivation.Quantum.QubitBinaryRecovery",
+    "RecognitionPhysics.Derivation.Quantum.QubitFrontier"
   ],
   "declarations": [
     {
@@ -12312,6 +12319,411 @@
         "propext"
       ],
       "group": "What determines the time generator of a finite quantum evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.OrbitComparisons.no_universal_lift",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which comparisons force golden scaling on one orbit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.OrbitComparisons.pair_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which comparisons force golden scaling on one orbit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.OrbitComparisons.adjacent_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which comparisons force golden scaling on one orbit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.OrbitComparisons.golden_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which comparisons force golden scaling on one orbit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.OrbitComparisons.golden_from_join",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which comparisons force golden scaling on one orbit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.OrbitComparisons.powers_realize",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which comparisons force golden scaling on one orbit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.OrbitComparisons.rational_lifts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which comparisons force golden scaling on one orbit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.OrbitComparisons.rational_levels",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which comparisons force golden scaling on one orbit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.OrbitComparisons.rational_obstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which comparisons force golden scaling on one orbit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GoldenCoefficients.strong_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which numerical factor recurs in the strong, gravitational and thermal formulas?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GoldenCoefficients.gauge_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which numerical factor recurs in the strong, gravitational and thermal formulas?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GoldenCoefficients.strong_length",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which numerical factor recurs in the strong, gravitational and thermal formulas?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GoldenCoefficients.strong_ratio_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which numerical factor recurs in the strong, gravitational and thermal formulas?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GoldenCoefficients.strong_ratio",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which numerical factor recurs in the strong, gravitational and thermal formulas?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GoldenCoefficients.strong_thermal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which numerical factor recurs in the strong, gravitational and thermal formulas?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GoldenCoefficients.thermal_separation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which numerical factor recurs in the strong, gravitational and thermal formulas?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.GoldenCoefficients.thermal_fit_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which numerical factor recurs in the strong, gravitational and thermal formulas?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.third_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.scores_curve",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.polar_two_scores",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.pointwise_upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.budget_symmetric",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.damping_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.binary_floor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.report_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.report_scores",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.report_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.branch_identity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.identity_recovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.decoder_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_bisector",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_erasure",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_end",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_full_bisector",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_full_erasure",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.probe_optimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.decoder_optimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.binary_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.optimum_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.full_optimum_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_full_ideal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.half_bounds",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.strict_improvement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.deficit_range",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.full_deficit_range",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does a fixed pair of qubit scores guarantee?"
     }
   ]
 }

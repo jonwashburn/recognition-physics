@@ -1485,6 +1485,13 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Constants.AlphaTailChange,
     `RecognitionPhysics.Derivation.Constants.AlphaTailMinimum,
     `RecognitionPhysics.Derivation.Quantum.Generator,
+    `RecognitionPhysics.Derivation.Foundation.OrbitComparisons,
+    `RecognitionPhysics.Derivation.Constants.GoldenCoefficientRelations,
+    `RecognitionPhysics.Derivation.Quantum.QubitPointwise,
+    `RecognitionPhysics.Derivation.Quantum.QubitProbe,
+    `RecognitionPhysics.Derivation.Quantum.QubitBisector,
+    `RecognitionPhysics.Derivation.Quantum.QubitBinaryRecovery,
+    `RecognitionPhysics.Derivation.Quantum.QubitFrontier,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]

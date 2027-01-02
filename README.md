@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 40,046 constants across 1471 library modules (29,346 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 40,240 constants across 1478 library modules (29,508 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 1207 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 1252 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -28,6 +28,29 @@ that give its assumptions and scope.
 - [Estimates and limits](#estimates-and-limits)
 
 ### Cost and scale
+
+**Which comparisons force the golden ratio along a sequence of states?**
+Let each state have a positive reading. Compare any positive number of
+copies of one reading with any positive number of the next. Advance both
+states one step. Suppose a strict inequality may become a tie but can
+never reverse. If the third reading is the sum of the first two, then
+every step multiplies the reading by φ. The [converse also holds](RecognitionPhysics/Derivation/Foundation/OrbitComparisons.lean).
+A change of ratio would put a rational number between the two ratios.
+Its numerator and denominator supply a comparison that reverses.
+
+There is a problem with a different argument in
+[HierarchyRealization](RecognitionPhysics/Derivation/Foundation/HierarchyRealization.lean).
+The auxiliary lemma `no_moduli_forces_uniform_ratios` assumes that
+every positive real occurs as a reading. Choosing one state for each
+reading exp(*t*) would inject the reals into a countable set of states.
+The lemma is therefore vacuous, as `no_universal_lift` proves. The
+comparison criterion above uses only states visited along the sequence.
+The powers of φ realize its hypotheses on the natural numbers.
+
+Even a system that admits every positive rational reading can fail the
+comparison test. Add one at each step, starting at 1. The first three
+readings satisfy 1 + 2 = 3. Yet four copies of 2 beat seven copies of
+1, while four copies of 3 fall short of seven copies of 2.
 
 **Can count readings determine the cost of an irrational ratio?**
 At every ratio of two positive counts, suppose the report *F* agrees
@@ -290,6 +313,18 @@ identification under the stated conversions. They assign no measurement
 uncertainties.
 
 ### Couplings and neutrinos
+
+**What do the strong, gravity and thermal formulas have in common?**
+With the stated numerical conventions, π times the proposed strong
+coefficient equals twice the cost at φ, four times the square of the
+unconverted recognition length, and 2(cosh(log φ) − 1).
+The [identities and their converses](RecognitionPhysics/Derivation/Constants/GoldenCoefficientRelations.lean)
+distinguish which quantities this determines. Fix the native speed,
+action and bit normalization. In the gravity formula only one positive
+length gives the required ratio. In the thermal formula, fixing the
+energy conversion determines the product of the external coefficient
+and the temperature scale. A comparison to a measured strong coupling
+also requires a physical scale and a convention for the coupling.
 
 **Can the same higher corrections give both inverse couplings?**
 Take the seed *S* = 44π, the gap *g* = *w*₈ log φ and the first
@@ -636,6 +671,32 @@ restricts which inner-product preserving maps it describes.
 
 ### Recovering quantum information
 
+**How much information can a qubit lose at a given pair of scores?**
+Test equally likely eigenstates of X and separately of Z. Write *u*
+and *v* for the two best oriented scores, normalized by the magnitude
+of each nonzero contrast. Supremal scores suffice. Let *D* = 2 − *u* − *v*
+and *q* = |1 − *D*|. One decoder acting on the channel output limits the
+absolute change in every binary event probability, including on a joint state
+with any finite reference, to
+
+> min(1 − *q*², (3 − 2*q*²)/4).
+
+[Using the scores separately](RecognitionPhysics/Derivation/Quantum/QubitPointwise.lean)
+improves this guarantee by at least (*u* − *v*)²/2. Near zero the bound
+from *D* alone is 2*D* − *D*², consistent with the optimal linear factor
+of two. The [least guaranteed errors](RecognitionPhysics/Derivation/Quantum/QubitFrontier.lean)
+at *D* equal to 0, 1 − 1/√2 and 1 are respectively 0, 1/2 and 3/4.
+With all scoring effects available, guessing alone ensures *D* ≤ 1.
+Restricted scoring can give *D* above one. A perfectly reversed
+reading is informative too. For that broader class, the optimum is
+also 1/2 at 1 + 1/√2 and zero at 2.
+
+At *D* = 1/2 the general optimum remains between 2 − √2 and 5/8.
+The lower bound uses a [two-label measurement](RecognitionPhysics/Derivation/Quantum/QubitBisector.lean)
+along the bisector of X and Z. A [reference state](RecognitionPhysics/Derivation/Quantum/QubitProbe.lean)
+limits every decoder for this family. An [explicit decoder](RecognitionPhysics/Derivation/Quantum/QubitBinaryRecovery.lean)
+attains that limit throughout the family.
+
 **How much can three nearly perfect decisions miss?**
 Number the basis vectors modulo *n* with *n* ≥ 3. Two tests send
 *i* to −*i* and 1 − *i*. The third fixes the first basis vector and
@@ -786,7 +847,8 @@ opposite eigenstate to it, for 0 ≤ *q* ≤ 1. With all effects available,
 each test succeeds with probability (1 + *q*)/2. When *q* = 4/5 the
 total deficit is 1/5, yet every decoder incurs error at least 9/34.
 As *q* increases to one, the ratio of the lower bound to *D* approaches
-two. The optimum for each fixed positive deficit remains open.
+two. The exact optimum is known at the five deficits listed above.
+At a deficit of 1/2 the upper and lower bounds still differ.
 
 ### Histories and participation
 
@@ -946,7 +1008,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1471 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1478 modules plus the audit module
 lake exe cache get
 lake build
 

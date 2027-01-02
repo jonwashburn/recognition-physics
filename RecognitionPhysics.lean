@@ -1469,6 +1469,13 @@ import RecognitionPhysics.Derivation.Constants.AlphaSeriesWindows
 import RecognitionPhysics.Derivation.Constants.AlphaTailChange
 import RecognitionPhysics.Derivation.Constants.AlphaTailMinimum
 import RecognitionPhysics.Derivation.Quantum.Generator
+import RecognitionPhysics.Derivation.Foundation.OrbitComparisons
+import RecognitionPhysics.Derivation.Constants.GoldenCoefficientRelations
+import RecognitionPhysics.Derivation.Quantum.QubitPointwise
+import RecognitionPhysics.Derivation.Quantum.QubitProbe
+import RecognitionPhysics.Derivation.Quantum.QubitBisector
+import RecognitionPhysics.Derivation.Quantum.QubitBinaryRecovery
+import RecognitionPhysics.Derivation.Quantum.QubitFrontier
 
 /-!
 # Recognition Physics
@@ -1502,5 +1509,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1471 modules and every headline theorem.
+1478 modules and every headline theorem.
 -/

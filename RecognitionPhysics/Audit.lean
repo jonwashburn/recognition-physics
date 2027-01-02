@@ -1524,3 +1524,54 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.Generator.identify_from_two
 #print axioms RecognitionPhysics.Derivation.Quantum.Generator.finite_precision
 #print axioms RecognitionPhysics.Derivation.Quantum.Generator.stable
+
+/- Which comparisons force golden scaling on one orbit? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.OrbitComparisons.no_universal_lift
+#print axioms RecognitionPhysics.Derivation.Foundation.OrbitComparisons.pair_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.OrbitComparisons.adjacent_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.OrbitComparisons.golden_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.OrbitComparisons.golden_from_join
+#print axioms RecognitionPhysics.Derivation.Foundation.OrbitComparisons.powers_realize
+#print axioms RecognitionPhysics.Derivation.Foundation.OrbitComparisons.rational_lifts
+#print axioms RecognitionPhysics.Derivation.Foundation.OrbitComparisons.rational_levels
+#print axioms RecognitionPhysics.Derivation.Foundation.OrbitComparisons.rational_obstruction
+
+/- Which numerical factor recurs in the strong, gravitational and thermal formulas? -/
+#print axioms RecognitionPhysics.Derivation.Constants.GoldenCoefficients.strong_cost
+#print axioms RecognitionPhysics.Derivation.Constants.GoldenCoefficients.gauge_cost
+#print axioms RecognitionPhysics.Derivation.Constants.GoldenCoefficients.strong_length
+#print axioms RecognitionPhysics.Derivation.Constants.GoldenCoefficients.strong_ratio_iff
+#print axioms RecognitionPhysics.Derivation.Constants.GoldenCoefficients.strong_ratio
+#print axioms RecognitionPhysics.Derivation.Constants.GoldenCoefficients.strong_thermal
+#print axioms RecognitionPhysics.Derivation.Constants.GoldenCoefficients.thermal_separation
+#print axioms RecognitionPhysics.Derivation.Constants.GoldenCoefficients.thermal_fit_iff
+
+/- What does a fixed pair of qubit scores guarantee? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.third_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.scores_curve
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.polar_two_scores
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.pointwise_upper
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.budget_symmetric
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.damping_lower
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.binary_floor
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.report_exists
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.report_scores
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.report_lower
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.branch_identity
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.identity_recovery
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.decoder_exists
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_bisector
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_erasure
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_end
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_full_bisector
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_full_erasure
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.probe_optimum
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.decoder_optimum
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.binary_exact
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.optimum_bounds
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.full_optimum_bounds
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.exact_full_ideal
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.half_bounds
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.strict_improvement
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.deficit_range
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.full_deficit_range
