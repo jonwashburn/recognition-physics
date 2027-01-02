@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 40,578 constants across 1488 library modules (29,793 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 120,656 constants across 1843 library modules (108,557 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 1355 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 1408 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -697,6 +697,96 @@ a numerical value to Λ in nature.
 
 ### Quantum states and fields
 
+**What do fifteen integer matrices generate over the complex numbers?**
+They generate the full product of four matrix algebras. In each of four
+16 × 16 blocks, number the positions from 0 to 15. Flipping the first
+bit interchanges position 0 with 8, 1 with 9, and so on. The corresponding
+sign is +1 at positions 0 through 7 and −1 at positions 8 through 15.
+[These matrices](RecognitionPhysics/Derivation/Foundation/Pauli/Data.lean)
+give four flips and four signs inside each block. Two further signs
+distinguish the four blocks.
+
+The [ten membership theorems](RecognitionPhysics/Derivation/Foundation/Pauli/Membership.lean)
+apply under any unital ring map from this product of integer matrix rings
+into a complex algebra. If a complex subalgebra contains the images of the
+fifteen specified generators, it contains the images of all ten targets.
+
+1. Start with the identity. Each of the next 1,023 entries in a
+   [table of matrices](RecognitionPhysics/Derivation/Foundation/Pauli/BasisMembership.lean)
+   satisfies *dB = GC*, with *G* a generator, *C* an earlier entry and
+   *d* equal to 1 or 4. This proves membership by induction.
+2. [Integer identities](RecognitionPhysics/Derivation/Foundation/Pauli/Identities.lean)
+   express multiples of the targets as sums. For example, 24 times the
+   first flip is a [sum of 136 terms](RecognitionPhysics/Derivation/Foundation/Pauli/Terms.lean).
+   The ten sums use 2,615 terms altogether.
+3. Apply the map and [divide by the nonzero scalar](RecognitionPhysics/Derivation/Foundation/Pauli/MembershipTools.lean)
+   in the complex algebra. The argument requires no linear independence of
+   the table. Algebraic membership leaves physical implementation open.
+4. Select one diagonal entry using the product of six factors of the
+   form 1 ± Z, where each Z is one of the signs. This isolates 64 times
+   a single matrix unit. The flips move its column to any position in
+   the same block. Complex linear combinations of these units give
+   [every tuple of four matrices](RecognitionPhysics/Derivation/Foundation/Pauli/BlockSpan.lean).
+   The 1,024 matrix units form a basis. The result allows independent
+   entries within all four blocks and makes no assertion about coupling
+   distinct blocks.
+
+Most of the files in this calculation establish individual matrix entries
+or rows. Import `RecognitionPhysics.Derivation.Foundation.Pauli.Membership`
+for the ten results. For the generation theorem, import
+`RecognitionPhysics.Derivation.Foundation.Pauli.BlockSpan` and see
+`RecognitionPhysics.Derivation.Foundation.Pauli.generator_adjoin_eq_top`.
+
+**Are the 1,024 products themselves a basis?**
+Yes. Generation alone would allow repeated or dependent products.
+For this particular table, read the entries in block, row and column
+order. At each position *r*, an [integer combination](RecognitionPhysics/Derivation/Foundation/Pauli/ProductPivots.lean)
+of the products vanishes in all earlier positions and is nonzero at *r*.
+The resulting triangular family is independent. It lies in the span of
+the 1,024 products, in a space of dimension 1,024. Therefore each tuple
+of four complex matrices has [one expansion in the original table](RecognitionPhysics/Derivation/Foundation/Pauli/ProductBasis.lean).
+
+To verify the pivots, the proof treats entry *j* as the coefficient
+of *B*ʲ with *B* = 2²⁸. Each input entry has magnitude at most 128.
+For each combination, 128 times the sum of the absolute coefficients
+is strictly less than *B*. Under this [strict bound](RecognitionPhysics/Derivation/Foundation/Pauli/ProductCertificate.lean),
+divisibility by *B*ʳ forces each of the first *r* entries to vanish.
+Failure of divisibility by *B* to the power (*r* + 1) gives the pivot.
+Lean also verifies that the [decoded entries](RecognitionPhysics/Derivation/Foundation/Pauli/ProductRows.lean)
+match the original matrices.
+
+#### Matrix proof memory and build order
+
+In one build an individual process used about 31.5 GiB of resident
+memory. Parallel builds can use much more. For a machine with
+limited memory, build the 355 modules one at a time before building
+the library. From the repository root,
+after fetching the Mathlib cache, run this with Python 3.9 or later.
+
+```sh
+python3 - <<'PY'
+from graphlib import TopologicalSorter
+from pathlib import Path
+from subprocess import run
+
+folder = Path('RecognitionPhysics/Derivation/Foundation/Pauli')
+prefix = '.'.join(folder.parts) + '.'
+imports = {}
+for path in sorted(folder.glob('*.lean')):
+    names = [line.split()[1] for line in path.read_text().splitlines()
+             if line.startswith('import ')]
+    imports[prefix + path.stem] = [n for n in names if n.startswith(prefix)]
+assert len(imports) == 355
+for module in TopologicalSorter(imports).static_order():
+    run(['lake', 'build', '+' + module], check=True)
+PY
+```
+
+For just the matrix argument, the last theorem in
+`RecognitionPhysics.Derivation.Foundation.Pauli.ProductBasis` gives
+uniqueness of the coefficients. The full library audit also verifies
+the other modules in the repository.
+
 **When is the state after a measurement determined?**
 In three dimensions, ask whether a system is in the plane of the first
 two coordinates. On a yes answer, interchange the two coordinates.
@@ -1145,6 +1235,12 @@ The tables below highlight selected results. The [module list](audit/manifest.js
 
 ## How to verify locally
 
+The [matrix proof](#matrix-proof-memory-and-build-order) uses substantial memory.
+One process used about 31.5 GiB. On a memory-limited machine, follow the
+sequential build instructions after fetching the cache and before the
+full build. To verify a single result and its dependencies, use a module
+target such as `lake build +RecognitionPhysics.Derivation.Quantum.SharpUpdate`.
+
 Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 
 ```sh
@@ -1152,8 +1248,9 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1488 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1843 modules plus the audit module
 lake exe cache get
+# On a memory-limited machine, build the matrix modules sequentially here.
 lake build
 
 # 3. Run the every-declaration and headline axiom audit against audit/manifest.json

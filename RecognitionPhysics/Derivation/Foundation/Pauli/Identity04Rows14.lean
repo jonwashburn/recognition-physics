@@ -1,0 +1,34 @@
+import RecognitionPhysics.Derivation.Foundation.Pauli.DirectTerms
+
+namespace RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate
+open Matrix
+open scoped BigOperators
+set_option maxRecDepth 20000
+set_option maxHeartbeats 0
+
+theorem identity_residue_first_X_row_56 : ∀ j : Fin 16,
+    ((24 : ℤ) • residue_first_X) 3 8 j =
+    ((terms_residue_first_X.map (fun t => t.1 • basis t.2)).sum) 3 8 j := by
+  rw [direct_terms_residue_first_X]
+  decide +kernel
+
+theorem identity_residue_first_X_row_57 : ∀ j : Fin 16,
+    ((24 : ℤ) • residue_first_X) 3 9 j =
+    ((terms_residue_first_X.map (fun t => t.1 • basis t.2)).sum) 3 9 j := by
+  rw [direct_terms_residue_first_X]
+  decide +kernel
+
+theorem identity_residue_first_X_row_58 : ∀ j : Fin 16,
+    ((24 : ℤ) • residue_first_X) 3 10 j =
+    ((terms_residue_first_X.map (fun t => t.1 • basis t.2)).sum) 3 10 j := by
+  rw [direct_terms_residue_first_X]
+  decide +kernel
+
+theorem identity_residue_first_X_row_59 : ∀ j : Fin 16,
+    ((24 : ℤ) • residue_first_X) 3 11 j =
+    ((terms_residue_first_X.map (fun t => t.1 • basis t.2)).sum) 3 11 j := by
+  rw [direct_terms_residue_first_X]
+  decide +kernel
+
+
+end RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate

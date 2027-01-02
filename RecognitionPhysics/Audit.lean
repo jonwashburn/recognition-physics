@@ -1700,3 +1700,68 @@ end DFT8
 #print axioms RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.oscInt_remainder
 #print axioms RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.tendsto_oscInt
 #print axioms RecognitionPhysics.Gravity.SevenGaps.Title1StationaryPhaseFresnel.tendsto_ratio_oscIntMB
+
+/- Integer matrix products -/
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.basis_zero
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.step_0001
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.step_1023
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.basis_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeFiniteReadAlgebraTools.normalized_integer_product_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeFiniteReadAlgebraTools.integer_list_certificate_mem
+
+/- Ten exact matrix identities -/
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_occupation_first_X
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_occupation_first_Z
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_occupation_second_X
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_occupation_second_Z
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_first_X
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_first_Z
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_second_X
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_second_Z
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_central_first
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_central_second
+
+/- Independent matrix and entry proofs -/
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_first_Z_checked
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_second_X_checked
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_second_Z_checked
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_central_first_checked
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_central_second_checked
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_first_Z_entry_00_00
+
+/- Membership from fifteen generators -/
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.occupation_first_X_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.occupation_first_Z_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.occupation_second_X_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.occupation_second_Z_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.residue_first_X_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.residue_first_Z_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.residue_second_X_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.residue_second_Z_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.central_first_mem
+#print axioms RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.central_second_mem
+
+/- The full complex block algebra -/
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.signedProduct_eq
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.blockUnit_mem_of_bits
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.blockUnit_mem_of_generators
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.blockUnit_expansion
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.bitMatrix_adjoin_eq_top
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.generator_adjoin_eq_top
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.generator_mem_iff_all
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.unitBasis_apply
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.complexBlocks_finrank
+
+/- Do the specified products form a basis? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.basis_raw
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.packed_raw
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.table_eq
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.table_sized
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.covers_of_valid
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.product_rep
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.all_rows
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.product_span_eq_top
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.product_linearIndependent
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.productBasis_apply
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.product_expansion
+#print axioms RecognitionPhysics.Derivation.Foundation.Pauli.product_expansion_unique

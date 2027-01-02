@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1488 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1843 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1488,
-    "constants": 40578,
-    "theorems": 29793,
+    "modules": 1843,
+    "constants": 120656,
+    "theorems": 108557,
     "union_axioms": 3
   },
   "modules": [
@@ -1508,7 +1508,362 @@
     "RecognitionPhysics.Geometry.CayleyMengerVolume",
     "RecognitionPhysics.Derivation.Cosmology.Radiation",
     "RecognitionPhysics.Derivation.Cosmology.Bath",
-    "RecognitionPhysics.Derivation.Cosmology.Degrees"
+    "RecognitionPhysics.Derivation.Cosmology.Degrees",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisCases15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembership",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart0",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart1",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart2",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart3",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart4",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart5",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart6",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart7",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart8",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BasisMembershipPart9",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Data",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.DirectTerms",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identities",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity00Rows15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity01Rows15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity02Rows15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity03Rows15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity04Rows15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Chunk000",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Entry0000",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05EntryChunked",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05EntryChunks00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05EntryChunks01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05EntryChunks02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05EntryChunks03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Matrix",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row00Col15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row16",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row17",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row18",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row19",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row20",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row21",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row22",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row23",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row24",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row25",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row26",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row27",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row28",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row29",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row30",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row31",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row32",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row33",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row34",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row35",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row36",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row37",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row38",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row39",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row40",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row41",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row42",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row43",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row44",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row45",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row46",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row47",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row48",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row49",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row50",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row51",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row52",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row53",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row54",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row55",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row56",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row57",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row58",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row59",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row60",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row61",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row62",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05Row63",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity05SharedChunks",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Matrix",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06Rows15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity06SharedChunks",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Matrix",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row16",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row17",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row18",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row19",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row20",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row21",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row22",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row23",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row24",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row25",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row26",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row27",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row28",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row29",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row30",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row31",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row32",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row33",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row34",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row35",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row36",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row37",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row38",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row39",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row40",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row41",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row42",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row43",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row44",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row45",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row46",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row47",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row48",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row49",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row50",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row51",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row52",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row53",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row54",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row55",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row56",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row57",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row58",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row59",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row60",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row61",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row62",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07Row63",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity07SharedChunks",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Matrix",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08Rows15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity08SharedChunks",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Matrix",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows00",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows01",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows02",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows03",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows04",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows05",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows06",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows07",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows08",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows09",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows10",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows11",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows12",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows13",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows14",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09Rows15",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Identity09SharedChunks",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Membership",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.MembershipTools",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps0Part0",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps0Part1",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps0Part2",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps0Part3",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps1Part0",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps1Part1",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps1Part2",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps1Part3",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps2Part0",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps2Part1",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps2Part2",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps2Part3",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps3Part0",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps3Part1",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps3Part2",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps3Part3",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps4Part0",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps4Part1",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps4Part2",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps4Part3",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps5",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps6",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Steps7",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.Terms",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.BlockSpan",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.ProductRows",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.ProductPivots",
+    "RecognitionPhysics.Derivation.Foundation.Pauli.ProductBasis"
   ],
   "declarations": [
     {
@@ -13661,6 +14016,467 @@
         "propext"
       ],
       "group": "Which premises enter the gravity calculations?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.basis_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Integer matrix products"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.step_0001",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Integer matrix products"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.step_1023",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Integer matrix products"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.basis_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Integer matrix products"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeFiniteReadAlgebraTools.normalized_integer_product_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Integer matrix products"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeFiniteReadAlgebraTools.integer_list_certificate_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Integer matrix products"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_occupation_first_X",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ten exact matrix identities"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_occupation_first_Z",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ten exact matrix identities"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_occupation_second_X",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ten exact matrix identities"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_occupation_second_Z",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ten exact matrix identities"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_first_X",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ten exact matrix identities"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_first_Z",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ten exact matrix identities"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_second_X",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ten exact matrix identities"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_second_Z",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ten exact matrix identities"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_central_first",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ten exact matrix identities"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_central_second",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Ten exact matrix identities"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_first_Z_checked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Independent matrix and entry proofs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_second_X_checked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Independent matrix and entry proofs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_second_Z_checked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Independent matrix and entry proofs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_central_first_checked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Independent matrix and entry proofs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_central_second_checked",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Independent matrix and entry proofs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.identity_residue_first_Z_entry_00_00",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Independent matrix and entry proofs"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.occupation_first_X_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Membership from fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.occupation_first_Z_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Membership from fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.occupation_second_X_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Membership from fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.occupation_second_Z_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Membership from fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.residue_first_X_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Membership from fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.residue_first_Z_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Membership from fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.residue_second_X_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Membership from fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.residue_second_Z_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Membership from fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.central_first_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Membership from fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.NativeRetainedPauliCertificate.central_second_mem",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Membership from fifteen generators"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.signedProduct_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The full complex block algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.blockUnit_mem_of_bits",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The full complex block algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.blockUnit_mem_of_generators",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The full complex block algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.blockUnit_expansion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The full complex block algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.bitMatrix_adjoin_eq_top",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The full complex block algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.generator_adjoin_eq_top",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The full complex block algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.generator_mem_iff_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The full complex block algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.unitBasis_apply",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The full complex block algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.complexBlocks_finrank",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "The full complex block algebra"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.basis_raw",
+      "axioms": [],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.packed_raw",
+      "axioms": [],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.table_eq",
+      "axioms": [],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.table_sized",
+      "axioms": [],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.covers_of_valid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.product_rep",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate.all_rows",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.product_span_eq_top",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.product_linearIndependent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.productBasis_apply",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.product_expansion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.Pauli.product_expansion_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Do the specified products form a basis?"
     }
   ]
 }
