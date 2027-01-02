@@ -1395,6 +1395,15 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Quantum.QubitUpper,
     `RecognitionPhysics.Derivation.Quantum.QubitDamping,
     `RecognitionPhysics.Derivation.Quantum.QubitOptimal,
+    `RecognitionPhysics.Derivation.ConstantsOfNature.ConditionalPhaseData,
+    `RecognitionPhysics.Derivation.ConstantsOfNature.FullTableComparison,
+    `RecognitionPhysics.Derivation.ConstantsOfNature.FullTableSelection,
+    `RecognitionPhysics.Derivation.ConstantsOfNature.FullTableWitnesses,
+    `RecognitionPhysics.Derivation.ConstantsOfNature.JointEndpointRows,
+    `RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables,
+    `RecognitionPhysics.Derivation.ConstantsOfNature.ReadoutBlocks,
+    `RecognitionPhysics.Derivation.ConstantsOfNature.SelectionByEntries,
+    `RecognitionPhysics.Derivation.ConstantsOfNature.UniformTableRecovery,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]

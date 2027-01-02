@@ -1078,3 +1078,54 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.damping_obstruction
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.least_factor
 #print axioms RecognitionPhysics.Derivation.Quantum.QubitConstant.one_impossible
+
+/- Which entries matter, and when do equal observations determine them? -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.readout_eq_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.decode_representative
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.decode_eq_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.full_selection_iff_agreement
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.selection_by_entries
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.selection_on_fibers_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.selection_of_inclusion
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.failure_of_realizations
+
+/- What does independent variation of the blocks imply? -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.spectrum_assemble
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.mixing_assemble
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.assemble_parts
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.eq_by_parts
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.completed
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.completion_exists
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.selection_by_blocks
+
+/- What determines a spectrum and the phases for each type? -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.spectral_criterion
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.spectral_possible
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.unrestricted_minimum
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.spectral_unique_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.phase_witness
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.phase_possible
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.phase_missing
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.phase_unique_iff
+
+/- How many tests does the independent model require? -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.selection_split
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.possible
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.selection_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.finite_products
+
+/- What can change while all these readings agree? -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.mass_freedom
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.distinct_mass_witness
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.phase_freedom
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.gaps_alone
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.sm_freedom
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.equal_columns
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.simultaneous_freedom
+
+/- Which hypotheses suffice when physical constraints couple the blocks? -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.massData_injective
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.sm_pair_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.pair_iff_agree
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.family_selection
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.uniform_recovery_iff

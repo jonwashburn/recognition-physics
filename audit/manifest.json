@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1381 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1390 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1381,
-    "constants": 38725,
-    "theorems": 28383,
+    "modules": 1390,
+    "constants": 38862,
+    "theorems": 28445,
     "union_axioms": 3
   },
   "modules": [
@@ -1401,7 +1401,16 @@
     "RecognitionPhysics.Physics.Gravity.VolumeVariation",
     "RecognitionPhysics.Derivation.Quantum.QubitUpper",
     "RecognitionPhysics.Derivation.Quantum.QubitDamping",
-    "RecognitionPhysics.Derivation.Quantum.QubitOptimal"
+    "RecognitionPhysics.Derivation.Quantum.QubitOptimal",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.ConditionalPhaseData",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.FullTableComparison",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.FullTableSelection",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.FullTableWitnesses",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.JointEndpointRows",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.ReadoutBlocks",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.SelectionByEntries",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.UniformTableRecovery"
   ],
   "declarations": [
     {
@@ -8766,6 +8775,357 @@
         "propext"
       ],
       "group": "How much qubit information do the X and Z tests preserve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.readout_eq_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which entries matter, and when do equal observations determine them?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.decode_representative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which entries matter, and when do equal observations determine them?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.decode_eq_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which entries matter, and when do equal observations determine them?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.full_selection_iff_agreement",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which entries matter, and when do equal observations determine them?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.selection_by_entries",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which entries matter, and when do equal observations determine them?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.selection_on_fibers_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which entries matter, and when do equal observations determine them?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.selection_of_inclusion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which entries matter, and when do equal observations determine them?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.failure_of_realizations",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which entries matter, and when do equal observations determine them?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.spectrum_assemble",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does independent variation of the blocks imply?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.mixing_assemble",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does independent variation of the blocks imply?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.assemble_parts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does independent variation of the blocks imply?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.eq_by_parts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does independent variation of the blocks imply?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.completed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does independent variation of the blocks imply?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.completion_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does independent variation of the blocks imply?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.selection_by_blocks",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does independent variation of the blocks imply?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.spectral_criterion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines a spectrum and the phases for each type?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.spectral_possible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines a spectrum and the phases for each type?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.unrestricted_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines a spectrum and the phases for each type?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.spectral_unique_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines a spectrum and the phases for each type?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.phase_witness",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines a spectrum and the phases for each type?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.phase_possible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines a spectrum and the phases for each type?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.phase_missing",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines a spectrum and the phases for each type?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.phase_unique_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What determines a spectrum and the phases for each type?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.selection_split",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many tests does the independent model require?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.possible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many tests does the independent model require?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.selection_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many tests does the independent model require?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.finite_products",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many tests does the independent model require?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.mass_freedom",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What can change while all these readings agree?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.distinct_mass_witness",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What can change while all these readings agree?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.phase_freedom",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What can change while all these readings agree?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.gaps_alone",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What can change while all these readings agree?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.sm_freedom",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What can change while all these readings agree?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.equal_columns",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What can change while all these readings agree?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.Readings.simultaneous_freedom",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What can change while all these readings agree?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.massData_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which hypotheses suffice when physical constraints couple the blocks?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.sm_pair_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which hypotheses suffice when physical constraints couple the blocks?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.pair_iff_agree",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which hypotheses suffice when physical constraints couple the blocks?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.family_selection",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which hypotheses suffice when physical constraints couple the blocks?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables.uniform_recovery_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which hypotheses suffice when physical constraints couple the blocks?"
     }
   ]
 }

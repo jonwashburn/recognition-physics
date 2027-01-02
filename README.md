@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 38,725 constants across 1381 library modules (28,383 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 38,862 constants across 1390 library modules (28,445 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 823 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 862 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -223,6 +223,34 @@ identification under the stated conversions. They assign no measurement
 uncertainties.
 
 ### Couplings and neutrinos
+
+**What would determine the whole table of physical parameters?**
+Consider [a table](RecognitionPhysics/Derivation/ConstantsOfNature/ParameterTarget.lean)
+with 19 Standard Model entries, three squared neutrino masses, four
+mixing entries and the neutrino type. Two further phase entries matter
+only in the Majorana case. [Changing inactive slots](RecognitionPhysics/Derivation/ConstantsOfNature/ParameterObservables.lean)
+leaves the readout unchanged. Active phases are compared as real numbers.
+
+Suppose every combination of fitting blocks is allowed. The
+[criterion for a unique table](RecognitionPhysics/Derivation/ConstantsOfNature/FullTableSelection.lean)
+requires a fit. Under the stated response law, dimensionless products
+must isolate each of the 19 coordinates. The mixing data must select one
+solution and the type constraints one branch, with both phases specified
+if that branch is Majorana.
+
+For instance, signed mass gaps here compare squared masses. Adding one
+to each squared mass preserves all those differences. One exact
+[weighted sum](RecognitionPhysics/Derivation/ConstantsOfNature/JointEndpointRows.lean)
+with nonzero total weight fixes the candidate shift. The shift must give
+a nonnegative spectrum and satisfy every other row. Zero-total rows can
+rule out a fit even though they cannot fix the shift.
+
+[Several ambiguities can coexist](RecognitionPhysics/Derivation/ConstantsOfNature/FullTableWitnesses.lean).
+If physical constraints tie the blocks together,
+[compare the tables that actually occur](RecognitionPhysics/Derivation/ConstantsOfNature/FullTableComparison.lean).
+Two distinct admitted tables with equal observations refute selection
+from those observations. Two formal alternatives alone may fail that
+test. The proofs take the response law and available readings as inputs.
 
 **What determines the formula?** A [constant logarithmic derivative](RecognitionPhysics/Derivation/Constants/AlphaExponentialForm.lean) and the initial value 44π fix the curve under the stated smoothness and positivity conditions. The [eight-point Fourier calculation](RecognitionPhysics/Derivation/Constants/GapWeight/ProjectionEquality.lean) recovers w for the specified pattern, weights and projection scale. The [three counting conditions](RecognitionPhysics/Derivation/Constants/AlphaGenesis/KappaGammaIrreducibility.lean) admit a positive multiplier for **every** positive target. A further condition must select a strength. The [criterion](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaIdentificationCriterion.lean) states which parameter pairs it must admit. Converting a cost to [joules](RecognitionPhysics/Derivation/Constants/EnergyCalibrationTarget.lean) likewise requires a calibration.
 
@@ -638,6 +666,8 @@ The library also includes [stationary phase integrals](RecognitionPhysics/Gravit
 
 ## Contents
 
+The tables below highlight selected results. The [module list](audit/manifest.json) and [library imports](RecognitionPhysics.lean) cover the full library.
+
 ### 1. Core forcing chain and 8-point wave algebra
 
 | Area | Modules | What is proved |
@@ -677,7 +707,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1381 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1390 modules plus the audit module
 lake exe cache get
 lake build
 

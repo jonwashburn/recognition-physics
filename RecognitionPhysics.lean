@@ -1379,6 +1379,15 @@ import RecognitionPhysics.Physics.Gravity.VolumeVariation
 import RecognitionPhysics.Derivation.Quantum.QubitUpper
 import RecognitionPhysics.Derivation.Quantum.QubitDamping
 import RecognitionPhysics.Derivation.Quantum.QubitOptimal
+import RecognitionPhysics.Derivation.ConstantsOfNature.ConditionalPhaseData
+import RecognitionPhysics.Derivation.ConstantsOfNature.FullTableComparison
+import RecognitionPhysics.Derivation.ConstantsOfNature.FullTableSelection
+import RecognitionPhysics.Derivation.ConstantsOfNature.FullTableWitnesses
+import RecognitionPhysics.Derivation.ConstantsOfNature.JointEndpointRows
+import RecognitionPhysics.Derivation.ConstantsOfNature.ParameterObservables
+import RecognitionPhysics.Derivation.ConstantsOfNature.ReadoutBlocks
+import RecognitionPhysics.Derivation.ConstantsOfNature.SelectionByEntries
+import RecognitionPhysics.Derivation.ConstantsOfNature.UniformTableRecovery
 
 /-!
 # Recognition Physics
@@ -1412,5 +1421,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1381 modules and every headline theorem.
+1390 modules and every headline theorem.
 -/
