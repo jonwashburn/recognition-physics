@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 39,097 constants across 1403 library modules (28,579 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 39,328 constants across 1428 library modules (28,761 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 933 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 1058 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -28,6 +28,26 @@ that give its assumptions and scope.
 - [Estimates and limits](#estimates-and-limits)
 
 ### Cost and scale
+
+**Can count readings determine the cost of an irrational ratio?**
+At every ratio of two positive counts, suppose the report *F* agrees
+with *gJ* to within ε for one gain *g* = 2/κ, with κ positive. Suppose
+also that *F* has an upper bound near one and that for positive *x*, *y*
+
+    F(√(xy)) ≤ (F(x) + F(y))/2 + δ.
+
+For nonnegative ε and δ, the [error at every positive ratio](RecognitionPhysics/Derivation/Foundation/MidpointCalibration.lean)
+is at most ε + 2δ. This bound is [sharp for real reports](RecognitionPhysics/Derivation/Foundation/SharpMidpointError.lean),
+which may take negative values. With zero errors these conditions fix
+the cost exactly. [Dropping either condition](RecognitionPhysics/Derivation/Foundation/MidpointCounterexamples.lean)
+allows even a nonnegative report to pass every count comparison and
+disagree elsewhere.
+
+If the calibration can vary in [*L*, *U*] with 0 < *L* ≤ *U*, every
+permitted reading of a [golden join](RecognitionPhysics/Derivation/Foundation/MidpointGoldenVisibility.lean)
+exceeds ε exactly when *U*(ε + δ) < φ − 3/2. The converse that infers
+golden scaling from a reading still requires exact addition of levels
+and comparisons against every reference.
 
 **How much arithmetic follows from a succession of distinctions?** The [inductive construction](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/Orbit.lean) is equivalent to the natural numbers. An observation can still identify different steps. [Countably many generators](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/GenerableReal.lean) leave out reals that unrestricted sequences can represent. In a countable first-order language, [a countable model can satisfy the same sentences](RecognitionPhysics/Derivation/Foundation/PrimitiveRecognitionCalculus/PRCModelTheoryNonForcing.lean) as the real structure. For a positive hierarchy, a common ratio above one and an additive third level [give φ](RecognitionPhysics/Derivation/Foundation/HierarchyForcing.lean). A [counterexample](RecognitionPhysics/Derivation/Foundation/HierarchyRealizationObstruction.lean) shows which conditions the weaker framework fails to supply.
 
@@ -358,6 +378,22 @@ or all reach *B* together. The possible sums of the masses fill exactly
 measured mass.
 
 ### Geometry and gravity
+
+**Which symmetries force three directions?**
+Take a real bilinear map from two vectors to another vector in the same
+coordinate space. Suppose reversing any two axes in both inputs reverses
+just those axes in the output for every input pair. If [exchanging the
+inputs](RecognitionPhysics/Derivation/Foundation/OrderSensitiveBracket.lean)
+changes even one output, the space has dimension three. A nonzero output
+alone also permits [multiplication on a single axis](RecognitionPhysics/Derivation/Foundation/ExceptionalDirections.lean).
+
+In three dimensions the specified quarter turn and cycle of axes force a
+[unique multiple of the cross product](RecognitionPhysics/Derivation/Foundation/EqualAxisGains.lean).
+A [reflection](RecognitionPhysics/Derivation/Foundation/PolarAndAxial.lean)
+then gives the opposite of the reflected output. The
+[links to pointing and linked circles](RecognitionPhysics/Derivation/Foundation/SpatialSignatureLinks.lean)
+show that several existence tests select the same dimension. Which
+physical response implements such a map is a separate question.
 
 **When do two circles detect dimension three?** In a standard sphere
 of dimension D, ask for two disjoint embedded circles. Require the second
@@ -749,7 +785,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1403 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1428 modules plus the audit module
 lake exe cache get
 lake build
 

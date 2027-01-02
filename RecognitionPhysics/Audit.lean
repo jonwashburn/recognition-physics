@@ -1210,3 +1210,144 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.quantitative_recovery
 #print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.exists_reading
 #print axioms RecognitionPhysics.Derivation.Quantum.BornBridge.branch_criterion
+
+/- When do rational observations determine every positive reading? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.geometric_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.exp_midpoint
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.cost_midpoint
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.affine_midpoint
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.bounded_of_continuous
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.affine_cap
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.transport_cap
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.dyadic
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.scaled_deviation
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.local_deviation
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.choose_depth
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.oscillation
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.continuous_midpoints
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.count_near
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.extend_envelope
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.count_error
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.interval_recovery
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.common_recovery
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.exact_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.scale_by_counts
+
+/- How sharp is the error bound, and which hypotheses matter? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.invisible_functional
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.hidden_exact
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.hidden_symmetric
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.hidden_midpoint
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.hidden_differs
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.cap_essential
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.midpoint_essential
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.lifted_midpoint
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.sharp_upper
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.dip_le
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.dip_at_phi
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.dip_cap
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.dip_counts
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.dip_midpoint
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.sharp_uniform
+
+/- Which finite ranges can we certify, and when can we resolve the gain? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.cost_width
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.log_width
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.verified_window
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.verified_cover
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.ceiling_le
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.near_certificate
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.finite_certificates
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.tail_midpoint
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.tail_continuous
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.finite_counts_insufficient
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.samples_of_counts
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.gain_separation
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.sample_overlap
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.finite_overlap
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.unbounded_cost
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.noisy_calibration_unique
+
+/- When can the report of a golden join fall below the detection threshold? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.phi_detected
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.midpoint_visibility
+#print axioms RecognitionPhysics.Derivation.Foundation.MidpointReporting.midpoint_golden_iff
+
+/- Which symmetry of an order-sensitive response forces three dimensions? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.proper_turns
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.signal_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.signal_entries
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.turn_entries
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.turns_force_three
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.dimension_cases
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.proper_one
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.product_one_signal
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.proper_exists
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.half_turns_exist
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.plane_counterexample
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.sensitive_signal
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.one_symmetric
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.sensitive_dimension
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.alternating_sensitive
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.sensitive_iff_three
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.sensitive_turns_exist
+
+/- Which two rotations suffice to fix the form of the response? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_proper
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.cycle_proper
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_frame
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.cycle_frame
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_square_fixed
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.cross_frame
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.cross_proper
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_pair
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_diagonal
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_cycle_independent
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.scaled_cross_proper
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.scaled_cross_entry
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.from_two_rotations
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.two_rotations_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.classification
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.scaled_cross_signal
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.forced_alternating
+
+/- What freedom survives a weaker symmetry test? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.alternating_ext
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.cyclic_cross_frame
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.postCross_apply
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.postCross_alternates
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.frame_column
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.read_postCross
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.alternating_coordinates
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.transport_iff_commute
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.turns_iff_diagonal
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.independent_gains
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.uniform_output
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.cycle_iff_equal
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.alternating_test
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.alternating_half_turn_example
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.cyclic_example
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.cycle_coordinates
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_apply
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_turns
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_cycle
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_sensitive
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_not_alternating
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_example
+
+/- Which orientation data survive, and which descriptions select the same dimension? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.polar_iff_zero
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.axial_proper
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.det_cases
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.proper_axial_three
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.axial_three_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.parity_obstruction
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.encoded_orthogonal
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.encoded_det
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.reverse_dot
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.reverse_det
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.encoded_cross
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.orientation_undetermined
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.spatial_signatures
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.response_links
+#print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.one_axis_exception

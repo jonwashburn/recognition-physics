@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1403 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1428 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1403,
-    "constants": 39097,
-    "theorems": 28579,
+    "modules": 1428,
+    "constants": 39328,
+    "theorems": 28761,
     "union_axioms": 3
   },
   "modules": [
@@ -1423,7 +1423,32 @@
     "RecognitionPhysics.Derivation.Constants.ThreeAnchorMinimum",
     "RecognitionPhysics.Derivation.Quantum.BornResponse",
     "RecognitionPhysics.Derivation.Quantum.BornTrace",
-    "RecognitionPhysics.Derivation.Quantum.BornDecision"
+    "RecognitionPhysics.Derivation.Quantum.BornDecision",
+    "RecognitionPhysics.Derivation.Foundation.CompactReportCertificates",
+    "RecognitionPhysics.Derivation.Foundation.CountEnvelope",
+    "RecognitionPhysics.Derivation.Foundation.CountGainResolution",
+    "RecognitionPhysics.Derivation.Foundation.DyadicReportBound",
+    "RecognitionPhysics.Derivation.Foundation.FiniteReportWindows",
+    "RecognitionPhysics.Derivation.Foundation.GeometricMidpoints",
+    "RecognitionPhysics.Derivation.Foundation.InvisibleLogDirection",
+    "RecognitionPhysics.Derivation.Foundation.MidpointCalibration",
+    "RecognitionPhysics.Derivation.Foundation.MidpointCounterexamples",
+    "RecognitionPhysics.Derivation.Foundation.MidpointGoldenVisibility",
+    "RecognitionPhysics.Derivation.Foundation.SharpMidpointError",
+    "RecognitionPhysics.Derivation.Foundation.UnsampledReportTail",
+    "RecognitionPhysics.Derivation.Foundation.AlternatingBrackets",
+    "RecognitionPhysics.Derivation.Foundation.BracketReconstruction",
+    "RecognitionPhysics.Derivation.Foundation.CrossProductClassification",
+    "RecognitionPhysics.Derivation.Foundation.CyclicResponse",
+    "RecognitionPhysics.Derivation.Foundation.DirectionalGains",
+    "RecognitionPhysics.Derivation.Foundation.EqualAxisGains",
+    "RecognitionPhysics.Derivation.Foundation.ExceptionalDirections",
+    "RecognitionPhysics.Derivation.Foundation.HalfTurnDimensions",
+    "RecognitionPhysics.Derivation.Foundation.OrderSensitiveBracket",
+    "RecognitionPhysics.Derivation.Foundation.PointingFrameOrientation",
+    "RecognitionPhysics.Derivation.Foundation.PolarAndAxial",
+    "RecognitionPhysics.Derivation.Foundation.SpatialSignatureLinks",
+    "RecognitionPhysics.Derivation.Foundation.TwoSpatialRotations"
   ],
   "declarations": [
     {
@@ -9778,6 +9803,1131 @@
         "propext"
       ],
       "group": "Which branch scores certify recovery with every finite reference?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.geometric_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.exp_midpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.cost_midpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.affine_midpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.bounded_of_continuous",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.affine_cap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.transport_cap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.dyadic",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.scaled_deviation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.local_deviation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.choose_depth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.oscillation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.continuous_midpoints",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.count_near",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.extend_envelope",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.count_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.interval_recovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.common_recovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.exact_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.scale_by_counts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When do rational observations determine every positive reading?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.invisible_functional",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.hidden_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.hidden_symmetric",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.hidden_midpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.hidden_differs",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.cap_essential",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.midpoint_essential",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.lifted_midpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.sharp_upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.dip_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.dip_at_phi",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.dip_cap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.dip_counts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.dip_midpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.sharp_uniform",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How sharp is the error bound, and which hypotheses matter?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.cost_width",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.log_width",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.verified_window",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.verified_cover",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.ceiling_le",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.near_certificate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.finite_certificates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.tail_midpoint",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.tail_continuous",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.finite_counts_insufficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.samples_of_counts",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.gain_separation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.sample_overlap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.finite_overlap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.unbounded_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.noisy_calibration_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which finite ranges can we certify, and when can we resolve the gain?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.phi_detected",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can the report of a golden join fall below the detection threshold?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.midpoint_visibility",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can the report of a golden join fall below the detection threshold?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.MidpointReporting.midpoint_golden_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When can the report of a golden join fall below the detection threshold?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.proper_turns",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.signal_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.signal_entries",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.turn_entries",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.turns_force_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.dimension_cases",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.proper_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.product_one_signal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.proper_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.half_turns_exist",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.plane_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.sensitive_signal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.one_symmetric",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.sensitive_dimension",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.alternating_sensitive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.sensitive_iff_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.sensitive_turns_exist",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which symmetry of an order-sensitive response forces three dimensions?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_proper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.cycle_proper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_frame",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.cycle_frame",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_square_fixed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.cross_frame",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.cross_proper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_diagonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.spin_cycle_independent",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.scaled_cross_proper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.scaled_cross_entry",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.from_two_rotations",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.two_rotations_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.classification",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.scaled_cross_signal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.forced_alternating",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which two rotations suffice to fix the form of the response?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.alternating_ext",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.cyclic_cross_frame",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.postCross_apply",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.postCross_alternates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.frame_column",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.read_postCross",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.alternating_coordinates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.transport_iff_commute",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.turns_iff_diagonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.independent_gains",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.uniform_output",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.cycle_iff_equal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.alternating_test",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.alternating_half_turn_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.cyclic_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.cycle_coordinates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_apply",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_turns",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_cycle",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_sensitive",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_not_alternating",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.ordered_example",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What freedom survives a weaker symmetry test?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.polar_iff_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.axial_proper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.det_cases",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.proper_axial_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.axial_three_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.parity_obstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.encoded_orthogonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.encoded_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.reverse_dot",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.reverse_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.encoded_cross",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.orientation_undetermined",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.spatial_signatures",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.response_links",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SpatialLinks.one_axis_exception",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which orientation data survive, and which descriptions select the same dimension?"
     }
   ]
 }

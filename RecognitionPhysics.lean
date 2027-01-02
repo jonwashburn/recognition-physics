@@ -1401,6 +1401,31 @@ import RecognitionPhysics.Derivation.Constants.ThreeAnchorMinimum
 import RecognitionPhysics.Derivation.Quantum.BornResponse
 import RecognitionPhysics.Derivation.Quantum.BornTrace
 import RecognitionPhysics.Derivation.Quantum.BornDecision
+import RecognitionPhysics.Derivation.Foundation.CompactReportCertificates
+import RecognitionPhysics.Derivation.Foundation.CountEnvelope
+import RecognitionPhysics.Derivation.Foundation.CountGainResolution
+import RecognitionPhysics.Derivation.Foundation.DyadicReportBound
+import RecognitionPhysics.Derivation.Foundation.FiniteReportWindows
+import RecognitionPhysics.Derivation.Foundation.GeometricMidpoints
+import RecognitionPhysics.Derivation.Foundation.InvisibleLogDirection
+import RecognitionPhysics.Derivation.Foundation.MidpointCalibration
+import RecognitionPhysics.Derivation.Foundation.MidpointCounterexamples
+import RecognitionPhysics.Derivation.Foundation.MidpointGoldenVisibility
+import RecognitionPhysics.Derivation.Foundation.SharpMidpointError
+import RecognitionPhysics.Derivation.Foundation.UnsampledReportTail
+import RecognitionPhysics.Derivation.Foundation.AlternatingBrackets
+import RecognitionPhysics.Derivation.Foundation.BracketReconstruction
+import RecognitionPhysics.Derivation.Foundation.CrossProductClassification
+import RecognitionPhysics.Derivation.Foundation.CyclicResponse
+import RecognitionPhysics.Derivation.Foundation.DirectionalGains
+import RecognitionPhysics.Derivation.Foundation.EqualAxisGains
+import RecognitionPhysics.Derivation.Foundation.ExceptionalDirections
+import RecognitionPhysics.Derivation.Foundation.HalfTurnDimensions
+import RecognitionPhysics.Derivation.Foundation.OrderSensitiveBracket
+import RecognitionPhysics.Derivation.Foundation.PointingFrameOrientation
+import RecognitionPhysics.Derivation.Foundation.PolarAndAxial
+import RecognitionPhysics.Derivation.Foundation.SpatialSignatureLinks
+import RecognitionPhysics.Derivation.Foundation.TwoSpatialRotations
 
 /-!
 # Recognition Physics
@@ -1434,5 +1459,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1403 modules and every headline theorem.
+1428 modules and every headline theorem.
 -/
