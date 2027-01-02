@@ -1294,6 +1294,32 @@ import RecognitionPhysics.Derivation.Constants.UnitEquivalence
 import RecognitionPhysics.Derivation.Constants.UnitRecovery
 import RecognitionPhysics.Derivation.Constants.UnitSign
 import RecognitionPhysics.Derivation.Constants.UnitTable
+import RecognitionPhysics.Derivation.Exchange.WordRegister
+import RecognitionPhysics.Derivation.Exchange.RegisterCapacity
+import RecognitionPhysics.Derivation.Exchange.IncidentWords
+import RecognitionPhysics.Derivation.Exchange.UniformObservation
+import RecognitionPhysics.Derivation.Exchange.LocalCapacity
+import RecognitionPhysics.Derivation.Exchange.UniformUnitary
+import RecognitionPhysics.Derivation.Exchange.JointCycle
+import RecognitionPhysics.Derivation.Exchange.RealizableReports
+import RecognitionPhysics.Derivation.Exchange.TracePermutation
+import RecognitionPhysics.Derivation.Exchange.TraceCapacity
+import RecognitionPhysics.Derivation.Exchange.ObservationDimension
+import RecognitionPhysics.Derivation.Exchange.JointSize
+import RecognitionPhysics.Derivation.Foundation.CalibrationBand
+import RecognitionPhysics.Derivation.Foundation.CalibrationExtremes
+import RecognitionPhysics.Derivation.Foundation.CountBrackets
+import RecognitionPhysics.Derivation.Foundation.GainCounterexample
+import RecognitionPhysics.Derivation.Foundation.GoldenThreshold
+import RecognitionPhysics.Derivation.Foundation.GoldenThresholdCounterexample
+import RecognitionPhysics.Derivation.Foundation.GoldenVisibility
+import RecognitionPhysics.Derivation.Foundation.LiteralCalibration
+import RecognitionPhysics.Derivation.Foundation.OrderedCost
+import RecognitionPhysics.Derivation.Foundation.SharedCalibration
+import RecognitionPhysics.Derivation.Foundation.UnseenGoldenJoin
+import RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum
+import RecognitionPhysics.Derivation.Quantum.SharpStability
+import RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier
 
 /-!
 # Recognition Physics
@@ -1327,5 +1353,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1296 modules and every headline theorem.
+1322 modules and every headline theorem.
 -/

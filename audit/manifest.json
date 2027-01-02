@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1296 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1322 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1296,
-    "constants": 37310,
-    "theorems": 27291,
+    "modules": 1322,
+    "constants": 37752,
+    "theorems": 27634,
     "union_axioms": 3
   },
   "modules": [
@@ -1316,7 +1316,33 @@
     "RecognitionPhysics.Derivation.Constants.UnitEquivalence",
     "RecognitionPhysics.Derivation.Constants.UnitRecovery",
     "RecognitionPhysics.Derivation.Constants.UnitSign",
-    "RecognitionPhysics.Derivation.Constants.UnitTable"
+    "RecognitionPhysics.Derivation.Constants.UnitTable",
+    "RecognitionPhysics.Derivation.Exchange.WordRegister",
+    "RecognitionPhysics.Derivation.Exchange.RegisterCapacity",
+    "RecognitionPhysics.Derivation.Exchange.IncidentWords",
+    "RecognitionPhysics.Derivation.Exchange.UniformObservation",
+    "RecognitionPhysics.Derivation.Exchange.LocalCapacity",
+    "RecognitionPhysics.Derivation.Exchange.UniformUnitary",
+    "RecognitionPhysics.Derivation.Exchange.JointCycle",
+    "RecognitionPhysics.Derivation.Exchange.RealizableReports",
+    "RecognitionPhysics.Derivation.Exchange.TracePermutation",
+    "RecognitionPhysics.Derivation.Exchange.TraceCapacity",
+    "RecognitionPhysics.Derivation.Exchange.ObservationDimension",
+    "RecognitionPhysics.Derivation.Exchange.JointSize",
+    "RecognitionPhysics.Derivation.Foundation.CalibrationBand",
+    "RecognitionPhysics.Derivation.Foundation.CalibrationExtremes",
+    "RecognitionPhysics.Derivation.Foundation.CountBrackets",
+    "RecognitionPhysics.Derivation.Foundation.GainCounterexample",
+    "RecognitionPhysics.Derivation.Foundation.GoldenThreshold",
+    "RecognitionPhysics.Derivation.Foundation.GoldenThresholdCounterexample",
+    "RecognitionPhysics.Derivation.Foundation.GoldenVisibility",
+    "RecognitionPhysics.Derivation.Foundation.LiteralCalibration",
+    "RecognitionPhysics.Derivation.Foundation.OrderedCost",
+    "RecognitionPhysics.Derivation.Foundation.SharedCalibration",
+    "RecognitionPhysics.Derivation.Foundation.UnseenGoldenJoin",
+    "RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum",
+    "RecognitionPhysics.Derivation.Quantum.SharpStability",
+    "RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier"
   ],
   "declarations": [
     {
@@ -7182,6 +7208,537 @@
         "propext"
       ],
       "group": "One pair of parameters for four comparison rows"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.passes_perfect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Calibrated sharp decisions and exact recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.full_access_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Calibrated sharp decisions and exact recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.indistinguishable_channel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Calibrated sharp decisions and exact recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.forces_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Calibrated sharp decisions and exact recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.full_access_feasible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Calibrated sharp decisions and exact recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.sizes_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Calibrated sharp decisions and exact recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.exact_minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Calibrated sharp decisions and exact recovery"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStability.compare_channels",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStability.positive_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStability.recover_of_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStability.fixed_family_stability",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStability.compress",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStability.fixed_dimension_stability",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier.tests_scalar",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier.exact_scores",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier.fixed_loss",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier.channel_irreversible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier.no_uniform_stability",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How accurate must the scores be?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.CountBrackets.ordered_bracketed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which count readings admit one common calibration?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.CountBrackets.extend_band",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which count readings admit one common calibration?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LiteralCalibration.exact_iff_bracketed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which count readings admit one common calibration?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LiteralCalibration.exact_iff_ordered",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which count readings admit one common calibration?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LiteralCalibration.normalized_by_two",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which count readings admit one common calibration?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.CalibrationBand.varying_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which count readings admit one common calibration?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SharedCalibration.least_gain",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which count readings admit one common calibration?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.SharedCalibration.shared_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which count readings admit one common calibration?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.GainCounterexample.varying_without_shared",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which count readings admit one common calibration?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.CalibrationExtremes.radius_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which count readings admit one common calibration?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.GoldenThreshold.golden_above",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Thresholds for the golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.GoldenThresholdCounterexample.lower_threshold_fails",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Thresholds for the golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.GoldenThresholdCounterexample.sound_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Thresholds for the golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.GoldenVisibility.golden_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Thresholds for the golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.GoldenVisibility.golden_visibility",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Thresholds for the golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.GoldenVisibility.golden_iff_above",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Thresholds for the golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.UnseenGoldenJoin.bracketed_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Thresholds for the golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.UnseenGoldenJoin.missed_join",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Thresholds for the golden ratio"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.RegisterCapacity.capacity_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large is the smallest local register?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.RegisterCapacity.exact_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large is the smallest local register?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.RegisterCapacity.full_cycle",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large is the smallest local register?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.RegisterCapacity.no_finite_code",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large is the smallest local register?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.IncidentWords.letters_card",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large is the smallest local register?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.LocalCapacity.lower_at",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large is the smallest local register?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.LocalCapacity.attained",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large is the smallest local register?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.LocalCapacity.state_card",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large is the smallest local register?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.UniformObservation.distinguish",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large is the smallest local register?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.UniformUnitary.single_observer",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How large is the smallest local register?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.JointCycle.next_injective",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.RealizableReports.peel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.TracePermutation.perm_commutes",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.TracePermutation.step_on_view",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.TraceCapacity.arbitrary_code_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.TraceCapacity.all_states",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.ObservationDimension.orthogonal_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.ObservationDimension.minimum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.ObservationDimension.fixed_dimension_fails",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.JointSize.local_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.JointSize.strict_upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.JointSize.two_people",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Exchange.JointSize.seven_of_forty_nine",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "A single observer for all bounded histories"
     }
   ]
 }

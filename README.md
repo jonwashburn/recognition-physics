@@ -8,12 +8,107 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 37,310 constants across 1296 library modules (27,291 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 37,752 constants across 1322 library modules (27,634 theorems), all resting strictly within Lean's three standard axioms (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 656 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 715 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
+
+**What happens when quantum decisions are almost perfect?** A sharp
+binary test asks which of two nonzero complementary eigenspaces supplied
+a uniformly mixed state. Give each alternative probability one half.
+For fixed available effects, output and score calibration, suppose at
+least one channel gives perfect score suprema for all the tests. Then perfect scores force full recovery exactly when the only
+matrices commuting with every test are scalar multiples of the identity.
+Allowing a choice of output and effects, the
+[minimum number of tests](RecognitionPhysics/Derivation/Quantum/CalibratedSharpMinimum.lean)
+is two for a qubit and three in higher finite dimension. The contrast
+may have either sign and must be nonzero.
+
+Fix a finite family with that commutation property and a finite output
+dimension. Normalize each oriented score supremum by the absolute
+contrast for its test. Given any tolerance *t* > 0, there is a positive
+[threshold for the sum of the shortfalls from one](RecognitionPhysics/Derivation/Quantum/SharpStability.lean).
+Below it, one trace-preserving recovery restores every binary event
+probability to within *t*, for every joint state with any finite
+reference. The proof gives the threshold by minimization. The number
+of Kraus operators can be any finite number.
+
+The choice of tests matters. Take two qubit tests whose axes approach
+each other. For every pair in the [example](RecognitionPhysics/Derivation/Quantum/SharpStabilityBarrier.lean),
+only scalar matrices commute with both tests. A channel that erases the
+off-diagonal entries can score arbitrarily near perfection on the pair,
+even with all effects available. Yet it gives exactly the same output
+for two orthogonal pure states. A binary event has probability one for
+one state and zero for the other. Every function of the output misses
+at least one probability by 1/2 or more.
+
+**When do count reports determine the whole curve?** A comparison of
+two positive counts gives a rational ratio. Suppose the report *F* at
+every such ratio is exactly 2*J*/κ with the same κ > 0. For the
+[formula to extend to every positive real](RecognitionPhysics/Derivation/Foundation/LiteralCalibration.lean),
+it is necessary and sufficient that in every neighborhood of each ratio
+there are count reports at or below its value and at or above it.
+Equivalently, *F* decreases up to one and increases from one, allowing
+ties. One reading then fixes the scale, since *F*(*x*) = 4*F*(2)*J*(*x*).
+
+Allow raw additive error up to ε ≥ 0 at every count pair, with calibration
+between *L* and *U*, where 0 < *L* ≤ *U*. Retain the neighborhood
+condition. If calibration may vary, the
+[exact band](RecognitionPhysics/Derivation/Foundation/CalibrationBand.lean)
+is 2*J*(*x*)/*U* − ε ≤ *F*(*x*) ≤ 2*J*(*x*)/*L* + ε for all *x* > 0.
+[One calibration for all readings](RecognitionPhysics/Derivation/Foundation/SharedCalibration.lean)
+requires the band and one additional inequality for every positive *x*, *y*.
+
+(*F*(*x*) − ε)*J*(*y*) ≤ (*F*(*y*) + ε)*J*(*x*).
+
+These conditions suffice. Even a continuous ordered report unchanged by
+reciprocation can [fail that inequality at 4 and 2](RecognitionPhysics/Derivation/Foundation/GainCounterexample.lean)
+while meeting the band everywhere.
+
+**How large a reading forces golden scaling?** Retain unrestricted
+reference comparisons and an exact level-two sum of two earlier terms,
+allowing a term to repeat. If the
+reported cost of this join is strictly above ε, the multiplier must be φ.
+[No lower threshold gives that guarantee](RecognitionPhysics/Derivation/Foundation/GoldenThresholdCounterexample.lean).
+The neighborhood condition is unnecessary for this direction. With that
+condition, every allowed report detects a true golden join above ε
+[exactly when *U* ε < φ − 3/2](RecognitionPhysics/Derivation/Foundation/GoldenVisibility.lean).
+Equality permits a miss. Without the condition, even exact count readings
+can [miss the join](RecognitionPhysics/Derivation/Foundation/UnseenGoldenJoin.lean).
+The error allowance concerns the report alone.
+
+**How much space does one observer need?** Suppose a finite set of
+participants exchange directed events with labels from a finite alphabet.
+Every event joins two different participants. Each person sees at most
+*n* events, in order. Histories agree when one can become the other by
+swapping adjacent events that have no participant in common.
+
+With *p* people and *b* labels there are *q* = 2(*p* − 1)*b* possible
+[letters for one person](RecognitionPhysics/Derivation/Exchange/IncidentWords.lean).
+The shortest exact [local register](RecognitionPhysics/Derivation/Exchange/LocalCapacity.lean)
+has 1 + *q* + … + *q*ⁿ states, one for each possible word.
+Using a separate register for every person leaves room for combinations
+that cannot happen. A report mentioning an event at only one of its
+two ends is impossible.
+
+Count just the families of reports that a common history can produce.
+[This count is the least dimension](RecognitionPhysics/Derivation/Exchange/ObservationDimension.lean)
+of a complex space in which one unit input and one fixed unitary per event
+give orthogonal final vectors for every pair of inequivalent allowed
+histories. Events on disjoint pairs commute. Orthogonality gives the lower
+bound. For the upper bound, a [permutation](RecognitionPhysics/Derivation/Exchange/TracePermutation.lean)
+updates the reports at the two ends of an event. At the cutoff it removes
+a common initial run so the update remains reversible. Histories within
+the bound never need that overflow rule.
+
+With [two people, one label and a cutoff of two](RecognitionPhysics/Derivation/Exchange/JointSize.lean),
+the empty word, two single events and four ordered pairs give exactly
+seven dimensions. Two independent registers would use 49. Whenever an
+event is possible and the cutoff is positive, the joint count is strictly
+smaller than the product. If a single event can repeat without limit,
+no finite dimension works for every cutoff.
 
 **When can a change of units explain a discrepancy?** For positive
 values of speed *c*, action ℏ, gravity *G* and mass *m*, one common
@@ -410,7 +505,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1296 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1322 modules plus the audit module
 lake exe cache get
 lake build
 

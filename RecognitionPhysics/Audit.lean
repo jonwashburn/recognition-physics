@@ -877,3 +877,74 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Constants.FourLoopStrength.unit_strength_width
 #print axioms RecognitionPhysics.Derivation.Constants.FourLoopPerturbation.refit_iff
 #print axioms RecognitionPhysics.Derivation.Constants.FourLoopPerturbation.one_width_margin
+
+/- Calibrated sharp decisions and exact recovery -/
+#print axioms RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.passes_perfect
+#print axioms RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.full_access_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.indistinguishable_channel
+#print axioms RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.forces_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.full_access_feasible
+#print axioms RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.sizes_eq
+#print axioms RecognitionPhysics.Derivation.Quantum.CalibratedSharpMinimum.exact_minimum
+
+/- How accurate must the scores be? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStability.compare_channels
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStability.positive_gap
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStability.recover_of_gap
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStability.fixed_family_stability
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStability.compress
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStability.fixed_dimension_stability
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier.tests_scalar
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier.exact_scores
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier.fixed_loss
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier.channel_irreversible
+#print axioms RecognitionPhysics.Derivation.Quantum.SharpStabilityBarrier.no_uniform_stability
+
+/- Which count readings admit one common calibration? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.CountBrackets.ordered_bracketed
+#print axioms RecognitionPhysics.Derivation.Foundation.CountBrackets.extend_band
+#print axioms RecognitionPhysics.Derivation.Foundation.LiteralCalibration.exact_iff_bracketed
+#print axioms RecognitionPhysics.Derivation.Foundation.LiteralCalibration.exact_iff_ordered
+#print axioms RecognitionPhysics.Derivation.Foundation.LiteralCalibration.normalized_by_two
+#print axioms RecognitionPhysics.Derivation.Foundation.CalibrationBand.varying_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.SharedCalibration.least_gain
+#print axioms RecognitionPhysics.Derivation.Foundation.SharedCalibration.shared_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.GainCounterexample.varying_without_shared
+#print axioms RecognitionPhysics.Derivation.Foundation.CalibrationExtremes.radius_iff
+
+/- Thresholds for the golden ratio -/
+#print axioms RecognitionPhysics.Derivation.Foundation.GoldenThreshold.golden_above
+#print axioms RecognitionPhysics.Derivation.Foundation.GoldenThresholdCounterexample.lower_threshold_fails
+#print axioms RecognitionPhysics.Derivation.Foundation.GoldenThresholdCounterexample.sound_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.GoldenVisibility.golden_cost
+#print axioms RecognitionPhysics.Derivation.Foundation.GoldenVisibility.golden_visibility
+#print axioms RecognitionPhysics.Derivation.Foundation.GoldenVisibility.golden_iff_above
+#print axioms RecognitionPhysics.Derivation.Foundation.UnseenGoldenJoin.bracketed_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.UnseenGoldenJoin.missed_join
+
+/- How large is the smallest local register? -/
+#print axioms RecognitionPhysics.Derivation.Exchange.RegisterCapacity.capacity_sum
+#print axioms RecognitionPhysics.Derivation.Exchange.RegisterCapacity.exact_cost
+#print axioms RecognitionPhysics.Derivation.Exchange.RegisterCapacity.full_cycle
+#print axioms RecognitionPhysics.Derivation.Exchange.RegisterCapacity.no_finite_code
+#print axioms RecognitionPhysics.Derivation.Exchange.IncidentWords.letters_card
+#print axioms RecognitionPhysics.Derivation.Exchange.LocalCapacity.lower_at
+#print axioms RecognitionPhysics.Derivation.Exchange.LocalCapacity.attained
+#print axioms RecognitionPhysics.Derivation.Exchange.LocalCapacity.state_card
+#print axioms RecognitionPhysics.Derivation.Exchange.UniformObservation.distinguish
+#print axioms RecognitionPhysics.Derivation.Exchange.UniformUnitary.single_observer
+
+/- A single observer for all bounded histories -/
+#print axioms RecognitionPhysics.Derivation.Exchange.JointCycle.next_injective
+#print axioms RecognitionPhysics.Derivation.Exchange.RealizableReports.peel
+#print axioms RecognitionPhysics.Derivation.Exchange.TracePermutation.perm_commutes
+#print axioms RecognitionPhysics.Derivation.Exchange.TracePermutation.step_on_view
+#print axioms RecognitionPhysics.Derivation.Exchange.TraceCapacity.arbitrary_code_lower
+#print axioms RecognitionPhysics.Derivation.Exchange.TraceCapacity.all_states
+#print axioms RecognitionPhysics.Derivation.Exchange.ObservationDimension.orthogonal_bound
+#print axioms RecognitionPhysics.Derivation.Exchange.ObservationDimension.minimum
+#print axioms RecognitionPhysics.Derivation.Exchange.ObservationDimension.fixed_dimension_fails
+#print axioms RecognitionPhysics.Derivation.Exchange.JointSize.local_lower
+#print axioms RecognitionPhysics.Derivation.Exchange.JointSize.strict_upper
+#print axioms RecognitionPhysics.Derivation.Exchange.JointSize.two_people
+#print axioms RecognitionPhysics.Derivation.Exchange.JointSize.seven_of_forty_nine
