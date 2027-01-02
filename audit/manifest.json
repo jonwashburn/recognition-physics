@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1428 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1431 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1428,
-    "constants": 39328,
-    "theorems": 28761,
+    "modules": 1431,
+    "constants": 39497,
+    "theorems": 28918,
     "union_axioms": 3
   },
   "modules": [
@@ -1448,7 +1448,10 @@
     "RecognitionPhysics.Derivation.Foundation.PointingFrameOrientation",
     "RecognitionPhysics.Derivation.Foundation.PolarAndAxial",
     "RecognitionPhysics.Derivation.Foundation.SpatialSignatureLinks",
-    "RecognitionPhysics.Derivation.Foundation.TwoSpatialRotations"
+    "RecognitionPhysics.Derivation.Foundation.TwoSpatialRotations",
+    "RecognitionPhysics.Derivation.Quantum.ThreeSharpRate",
+    "RecognitionPhysics.Derivation.Quantum.ThreeSharpBarrier",
+    "RecognitionPhysics.Derivation.Quantum.ThreeSharpOdd"
   ],
   "declarations": [
     {
@@ -10928,6 +10931,213 @@
         "propext"
       ],
       "group": "Which orientation data survive, and which descriptions select the same dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How does the recovery bound depend on dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.sharp_three",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How does the recovery bound depend on dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_weighted_rate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How does the recovery bound depend on dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.deficit_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How does the recovery bound depend on dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_rate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How does the recovery bound depend on dimension?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_preserving",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How can small score losses coexist with unrecoverable states?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_scores",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How can small score losses coexist with unrecoverable states?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_losses",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How can small score losses coexist with unrecoverable states?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How can small score losses coexist with unrecoverable states?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_barrier",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How can small score losses coexist with unrecoverable states?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_coefficient_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How can small score losses coexist with unrecoverable states?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_weighted_coefficient_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How can small score losses coexist with unrecoverable states?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.OddCycle.distance_preserving",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.OddCycle.test_ranks",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.OddCycle.distance_scores",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.OddCycle.distance_losses",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.OddCycle.distance_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_preserving_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_losses_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_error_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_barrier_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_coefficient_lower_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_weighted_coefficient_lower_all",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which conclusions extend to odd dimensions and all dimensions above two?"
     }
   ]
 }

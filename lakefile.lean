@@ -1442,6 +1442,9 @@ lean_lib RecognitionPhysics where
     `RecognitionPhysics.Derivation.Foundation.PolarAndAxial,
     `RecognitionPhysics.Derivation.Foundation.SpatialSignatureLinks,
     `RecognitionPhysics.Derivation.Foundation.TwoSpatialRotations,
+    `RecognitionPhysics.Derivation.Quantum.ThreeSharpRate,
+    `RecognitionPhysics.Derivation.Quantum.ThreeSharpBarrier,
+    `RecognitionPhysics.Derivation.Quantum.ThreeSharpOdd,
     `RecognitionPhysics,
     `RecognitionPhysics.Audit
   ]

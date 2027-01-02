@@ -1351,3 +1351,32 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.spatial_signatures
 #print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.response_links
 #print axioms RecognitionPhysics.Derivation.Foundation.SpatialLinks.one_axis_exception
+
+/- How does the recovery bound depend on dimension? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_gap
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.sharp_three
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_weighted_rate
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.deficit_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_rate
+
+/- How can small score losses coexist with unrecoverable states? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_preserving
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_scores
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_losses
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_error
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_barrier
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_coefficient_lower
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_weighted_coefficient_lower
+
+/- Which conclusions extend to odd dimensions and all dimensions above two? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.OddCycle.distance_preserving
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.OddCycle.test_ranks
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.OddCycle.distance_scores
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.OddCycle.distance_losses
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.OddCycle.distance_error
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_preserving_all
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_losses_all
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.distance_error_all
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_barrier_all
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_coefficient_lower_all
+#print axioms RecognitionPhysics.Derivation.Quantum.ThreeSharpDecisions.three_weighted_coefficient_lower_all

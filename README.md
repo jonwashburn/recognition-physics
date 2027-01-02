@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 39,328 constants across 1428 library modules (28,761 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 39,497 constants across 1431 library modules (28,918 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 1058 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 1081 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -497,6 +497,28 @@ a numerical value to Λ in nature.
 
 ### Recovering quantum information
 
+**How much can three nearly perfect decisions miss?**
+Number the basis vectors modulo *n* with *n* ≥ 3. Two tests send
+*i* to −*i* and 1 − *i*. The third fixes the first basis vector and
+negates all others. Each decision asks which of two equally likely
+eigenspaces supplied a uniformly mixed state. For each test let *u* be
+the supremum of success over its available binary measurements.
+
+Let *L* be the sum of the three losses 1 − *u*. For *W*, weight each
+loss by the dimension of the larger eigenspace. For every finite
+trace-preserving channel in the model, [one decoder](RecognitionPhysics/Derivation/Quantum/ThreeSharpRate.lean)
+depending only on the channel restores every binary event probability
+to within 4*n*(2*n* + 1)*W*, hence also to within 4*n*²(2*n* + 1)*L*.
+The estimate includes joint states with any finite reference.
+
+The powers of *n* are necessary for these tests. In [even dimensions](RecognitionPhysics/Derivation/Quantum/ThreeSharpBarrier.lean)
+and [odd dimensions](RecognitionPhysics/Derivation/Quantum/ThreeSharpOdd.lean)
+a channel can give *L* ≤ 16/*n*³ and *W* ≤ 8/*n*² even with every binary
+measurement available, while every decoder has worst-case error at
+least 1/2. A uniform error bound proportional to *L*
+therefore needs a coefficient of at least *n*³/32. For *W* it needs
+at least *n*²/16. The best coefficients remain open.
+
 **Why do branch readings give the same decisions as trace probabilities?**
 A preparation matrix *B* describes the density matrix *BB*†. For each
 channel matrix *K* and outcome selector *C*, form the entries of *CKB*.
@@ -785,7 +807,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1428 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1431 modules plus the audit module
 lake exe cache get
 lake build
 

@@ -1426,6 +1426,9 @@ import RecognitionPhysics.Derivation.Foundation.PointingFrameOrientation
 import RecognitionPhysics.Derivation.Foundation.PolarAndAxial
 import RecognitionPhysics.Derivation.Foundation.SpatialSignatureLinks
 import RecognitionPhysics.Derivation.Foundation.TwoSpatialRotations
+import RecognitionPhysics.Derivation.Quantum.ThreeSharpRate
+import RecognitionPhysics.Derivation.Quantum.ThreeSharpBarrier
+import RecognitionPhysics.Derivation.Quantum.ThreeSharpOdd
 
 /-!
 # Recognition Physics
@@ -1459,5 +1462,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1428 modules and every headline theorem.
+1431 modules and every headline theorem.
 -/
