@@ -3,7 +3,7 @@
     "The axiom basis this library claims, checked by scripts/audit_axioms.py against a fresh",
     "elaboration of RecognitionPhysics/Audit.lean.",
     "",
-    "Two claims are checked. First, every constant declared across all 1843 modules depends on",
+    "Two claims are checked. First, every constant declared across all 1891 modules depends on",
     "no axiom outside allowed_axioms (Lean's three standard axioms: propext, Classical.choice,",
     "and Quot.sound). Second, each audited declaration below has exactly the axiom basis listed.",
     "The library declares no axioms of its own, so project_axioms_allowed is empty."
@@ -15,9 +15,9 @@
   ],
   "project_axioms_allowed": [],
   "library": {
-    "modules": 1843,
-    "constants": 120656,
-    "theorems": 108557,
+    "modules": 1891,
+    "constants": 121407,
+    "theorems": 109156,
     "union_axioms": 3
   },
   "modules": [
@@ -1863,7 +1863,55 @@
     "RecognitionPhysics.Derivation.Foundation.Pauli.ProductRows",
     "RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate",
     "RecognitionPhysics.Derivation.Foundation.Pauli.ProductPivots",
-    "RecognitionPhysics.Derivation.Foundation.Pauli.ProductBasis"
+    "RecognitionPhysics.Derivation.Foundation.Pauli.ProductBasis",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingRephasing",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingBranches",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingCompletion",
+    "RecognitionPhysics.Derivation.ConstantsOfNature.MixingRealization",
+    "RecognitionPhysics.Derivation.Constants.ThresholdMassRatio",
+    "RecognitionPhysics.Derivation.Constants.ThresholdMassSelection",
+    "RecognitionPhysics.Derivation.Constants.ThresholdElectronTest",
+    "RecognitionPhysics.Derivation.Quantum.QubitMixture",
+    "RecognitionPhysics.Derivation.Quantum.QubitFlags",
+    "RecognitionPhysics.Derivation.Quantum.QubitCeiling",
+    "RecognitionPhysics.Derivation.Quantum.QubitFlagScores",
+    "RecognitionPhysics.Derivation.Quantum.QubitPolygon",
+    "RecognitionPhysics.Derivation.Quantum.QubitVertices",
+    "RecognitionPhysics.Derivation.Quantum.QubitEnvelope",
+    "RecognitionPhysics.Derivation.Quantum.QubitComparison",
+    "RecognitionPhysics.Derivation.Quantum.GeneratorRate",
+    "RecognitionPhysics.Derivation.Quantum.GeneratorTests",
+    "RecognitionPhysics.Derivation.Quantum.GeneratorSharpness",
+    "RecognitionPhysics.Derivation.Constants.AlphaGapUniqueness",
+    "RecognitionPhysics.Derivation.Quantum.AvailableEffects",
+    "RecognitionPhysics.Derivation.Quantum.PredictedEffects",
+    "RecognitionPhysics.Derivation.Quantum.SampledEffects",
+    "RecognitionPhysics.Derivation.Quantum.EffectCriterion",
+    "RecognitionPhysics.Derivation.Quantum.EffectLoss",
+    "RecognitionPhysics.Derivation.Quantum.QubitCubic",
+    "RecognitionPhysics.Derivation.Quantum.QubitReverse",
+    "RecognitionPhysics.Derivation.Quantum.QubitReverseExact",
+    "RecognitionPhysics.Derivation.Quantum.QubitDampingColumns",
+    "RecognitionPhysics.Derivation.Quantum.QubitDampingMarginal",
+    "RecognitionPhysics.Derivation.Quantum.QubitDampingProbe",
+    "RecognitionPhysics.Derivation.Quantum.QubitDampingExact",
+    "RecognitionPhysics.Derivation.Quantum.QubitDampingEdge",
+    "RecognitionPhysics.Derivation.Foundation.TwoShifts",
+    "RecognitionPhysics.Derivation.Foundation.MidpointCosts",
+    "RecognitionPhysics.Derivation.Foundation.OneRow",
+    "RecognitionPhysics.Derivation.Foundation.SharpDiagonal",
+    "RecognitionPhysics.Derivation.Foundation.BalanceGap",
+    "RecognitionPhysics.Derivation.Foundation.LogicComposition",
+    "RecognitionPhysics.Derivation.Foundation.RatioProgression",
+    "RecognitionPhysics.Derivation.Foundation.GoldenAndRational",
+    "RecognitionPhysics.Derivation.Quantum.QubitErasure",
+    "RecognitionPhysics.Derivation.Quantum.QubitSignal",
+    "RecognitionPhysics.Derivation.Quantum.QubitFlagScore",
+    "RecognitionPhysics.Derivation.Quantum.QubitReflection",
+    "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope",
+    "RecognitionPhysics.Derivation.Constants.CorrectionCapacity",
+    "RecognitionPhysics.Derivation.Constants.GeometricCorrection",
+    "RecognitionPhysics.Derivation.Constants.InverseCouplingEnvelope"
   ],
   "declarations": [
     {
@@ -14477,6 +14525,1545 @@
         "propext"
       ],
       "group": "Do the specified products form a basis?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.converted_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.threshold_mass_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.threshold_mass_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.threshold_family_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.fine_mass_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.integer_mass_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.ratio_candidates",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.integer_electron_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.distinct_fits",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.integer_band_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.fine_excluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.RecognitionLength.assigned_excluded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Does the choice of length reading affect a mass fit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.related_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.sample_iff_related",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.singular_fiber",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.edge_match",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.edge_possible",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.edge_phases",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.edge_projections",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_quartet",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_observe_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.realizing_ortho",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.realizing_entries",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_representative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_image_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_unsigned",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.conjugate_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.real_class_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What do signed and unsigned mixing data identify?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.local_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.two_samples",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.short_time",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.observation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.penalty_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.finite_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.uniform_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.three_measurements",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.quadratic",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.ambiguity",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.no_linear_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.two_entries",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.GeneratorRate.unit_ball",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do the two observed losses bound the generator?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.channel",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.decoded",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.recovery",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.ceiling_trace",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.signal_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.polygon_low",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.polygon_middle",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.polygon_high",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mass.model_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mass.model_q",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.family_upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.family_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.family_full_exact",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.polygon_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.polygon_full_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.improved",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.improved_restricted",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.comparison",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.obstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.half_deficit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.floor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How much can a readable error label tell a receiver?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.TwoShifts.zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.TwoShifts.all_steps",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.Midpoints.linear",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.midpoint_formula",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.two_rows_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.unit_step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.fixed_steps_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.curvature_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.perUnit_limit",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.cofinal_canonical",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.one_center",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.one_row_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.scaled_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.positive_step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.scaled_row",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.diagonal_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.AttainedCosts.sharp_diagonal_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How many full comparison laws suffice?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaExponentialForm.gap_curve_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What fixes the inverse coupling curve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaExponentialForm.exponential_form_proved",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What fixes the inverse coupling curve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.AlphaExponentialForm.gap_value_unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What fixes the inverse coupling curve?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.access_score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.branch_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.unitary_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.anchored_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.sample_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.sample_offset",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.sample_references",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.two_samples",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.optimized_obstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.predicted_obstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.fixed_criterion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.balanced_errors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.score_loss",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.AvailableEffects.generator_loss",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which effects identify a specified evolution?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.root",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.Cubic.unique",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.Cubic.strict",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.reverse_recovers",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.response_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.floor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.exact_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.all_effects",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.restricted",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.sharper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.crossing_exists",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.above_edge",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.obstruction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What is the optimal recovery error for damping?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LogicComposition.unique_coefficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does calibration leave undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LogicComposition.composition_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does calibration leave undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LogicComposition.ledger_coefficient",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does calibration leave undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LogicComposition.ratio_laws",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does calibration leave undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LogicComposition.one_diagonal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does calibration leave undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LogicComposition.canonical_iff_composition",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does calibration leave undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LogicComposition.laws_iff_affine",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does calibration leave undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LogicComposition.diagonal_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does calibration leave undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.LogicComposition.calibrated_counterexample",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "What does calibration leave undetermined?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.threshold_attained",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When is balance isolated?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.threshold_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When is balance isolated?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.threshold_inverse",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When is balance isolated?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.isolated_iff_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When is balance isolated?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.stable_member_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When is balance isolated?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.no_gap_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When is balance isolated?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.finite_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When is balance isolated?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.finite_config",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When is balance isolated?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.strict_without_gap",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When is balance isolated?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.gap_with_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "When is balance isolated?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.dense_steps_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.least_of_not_dense",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.progression",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.least_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.gap_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.no_gap_iff_dense",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.power_relation",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.golden_succ_irrational",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.golden_power_irrational",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.rational_exclusion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.golden_rational_dense",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.orbit_cost_near_zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "Which ratio families have a gap?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.attainable_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.limited_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.magnitude_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.window_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.unbounded_completion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.all_targets_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.geometric_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.geometric_freedom_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.geometric_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.minimum_attained",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.zero_cap_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.first_values",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.reference_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.reference_window_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.geometric_reference_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.required_intervals",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.two_term_criterion",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do bounds on later terms restrict the limit?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.maxima_exist",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.signal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.restricted_signal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.full_signal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.transport",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.erase_report",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.flag_maxima",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.flag_signal",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.attainable_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.recover_above",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.budget_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
+    },
+    {
+      "name": "RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.optimum_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "group": "How do restricted and unrestricted scoring compare?"
     }
   ]
 }

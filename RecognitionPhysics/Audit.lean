@@ -1765,3 +1765,200 @@ end DFT8
 #print axioms RecognitionPhysics.Derivation.Foundation.Pauli.productBasis_apply
 #print axioms RecognitionPhysics.Derivation.Foundation.Pauli.product_expansion
 #print axioms RecognitionPhysics.Derivation.Foundation.Pauli.product_expansion_unique
+
+/- Does the choice of length reading affect a mass fit? -/
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.converted_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.threshold_mass_unique
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.threshold_mass_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.threshold_family_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.fine_mass_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.integer_mass_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.ratio_candidates
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.integer_electron_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.distinct_fits
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.integer_band_iff
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.fine_excluded
+#print axioms RecognitionPhysics.Derivation.Constants.RecognitionLength.assigned_excluded
+
+/- What do signed and unsigned mixing data identify? -/
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.related_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.sample_iff_related
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.singular_fiber
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.edge_match
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.edge_possible
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.edge_phases
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.edge_projections
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_quartet
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_observe_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.realizing_ortho
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.realizing_entries
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_representative
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_image_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.full_unsigned
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.conjugate_iff
+#print axioms RecognitionPhysics.Derivation.ConstantsOfNature.ObservableMixing.real_class_iff
+
+/- How do the two observed losses bound the generator? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.local_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.two_samples
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.short_time
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.observation
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.penalty_eq
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.finite_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.uniform_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.three_measurements
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.quadratic
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.ambiguity
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.no_linear_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.two_entries
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.upper
+#print axioms RecognitionPhysics.Derivation.Quantum.GeneratorRate.unit_ball
+
+/- How much can a readable error label tell a receiver? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.channel
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.decoded
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.recovery
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.ceiling_trace
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.signal_eq
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.polygon_low
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.polygon_middle
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.polygon_high
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mass.model_error
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mass.model_q
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.family_upper
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.family_exact
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.family_full_exact
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.polygon_lower
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.polygon_full_lower
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.improved
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.improved_restricted
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.comparison
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.obstruction
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.half_deficit
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Flagged.Mixture.floor
+
+/- How many full comparison laws suffice? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.TwoShifts.zero
+#print axioms RecognitionPhysics.Derivation.Foundation.TwoShifts.all_steps
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.Midpoints.linear
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.midpoint_formula
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.two_rows_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.unit_step
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.fixed_steps_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.curvature_bound
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.perUnit_limit
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.cofinal_canonical
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.one_center
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.one_row_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.scaled_bound
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.positive_step
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.scaled_row
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.diagonal_lower
+#print axioms RecognitionPhysics.Derivation.Foundation.AttainedCosts.sharp_diagonal_iff
+
+/- What fixes the inverse coupling curve? -/
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaExponentialForm.gap_curve_unique
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaExponentialForm.exponential_form_proved
+#print axioms RecognitionPhysics.Derivation.Constants.AlphaExponentialForm.gap_value_unique
+
+/- Which effects identify a specified evolution? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.access_score
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.branch_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.unitary_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.anchored_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.sample_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.sample_offset
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.sample_references
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.two_samples
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.optimized_obstruction
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.predicted_obstruction
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.fixed_criterion
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.balanced_errors
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.score_loss
+#print axioms RecognitionPhysics.Derivation.Quantum.AvailableEffects.generator_loss
+
+/- What is the optimal recovery error for damping? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.root
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.Cubic.unique
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.Cubic.strict
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.reverse_recovers
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.response_bound
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.floor
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.exact_error
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.all_effects
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.restricted
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.sharper
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.crossing_exists
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.above_edge
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Damping.obstruction
+
+/- What does calibration leave undetermined? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.LogicComposition.unique_coefficient
+#print axioms RecognitionPhysics.Derivation.Foundation.LogicComposition.composition_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.LogicComposition.ledger_coefficient
+#print axioms RecognitionPhysics.Derivation.Foundation.LogicComposition.ratio_laws
+#print axioms RecognitionPhysics.Derivation.Foundation.LogicComposition.one_diagonal
+#print axioms RecognitionPhysics.Derivation.Foundation.LogicComposition.canonical_iff_composition
+#print axioms RecognitionPhysics.Derivation.Foundation.LogicComposition.laws_iff_affine
+#print axioms RecognitionPhysics.Derivation.Foundation.LogicComposition.diagonal_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.LogicComposition.calibrated_counterexample
+
+/- When is balance isolated? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.threshold_attained
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.threshold_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.threshold_inverse
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.isolated_iff_gap
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.stable_member_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.no_gap_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.finite_gap
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.finite_config
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.strict_without_gap
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.gap_with_interval
+
+/- Which ratio families have a gap? -/
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.dense_steps_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.least_of_not_dense
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.progression
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.least_cost
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.gap_iff
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.no_gap_iff_dense
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.power_relation
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.golden_succ_irrational
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.golden_power_irrational
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.rational_exclusion
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.golden_rational_dense
+#print axioms RecognitionPhysics.Derivation.Foundation.DiscretenessForcing.RatioFamily.orbit_cost_near_zero
+
+/- How do bounds on later terms restrict the limit? -/
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.attainable_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.limited_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.magnitude_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.window_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.unbounded_completion
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.all_targets_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.geometric_sum
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.geometric_freedom_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.geometric_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.minimum_attained
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.zero_cap_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.first_values
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.reference_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.reference_window_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.geometric_reference_iff
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.required_intervals
+#print axioms RecognitionPhysics.Derivation.Constants.CorrectionEnvelope.two_term_criterion
+
+/- How do restricted and unrestricted scoring compare? -/
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.maxima_exist
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.signal
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.restricted_signal
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.full_signal
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.transport
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.erase_report
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.flag_maxima
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.flag_signal
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.attainable_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.recover_above
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.budget_iff
+#print axioms RecognitionPhysics.Derivation.Quantum.QubitPointwise.Reflection.optimum_eq

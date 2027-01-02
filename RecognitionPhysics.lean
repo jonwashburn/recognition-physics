@@ -1841,6 +1841,54 @@ import RecognitionPhysics.Derivation.Foundation.Pauli.ProductRows
 import RecognitionPhysics.Derivation.Foundation.Pauli.ProductCertificate
 import RecognitionPhysics.Derivation.Foundation.Pauli.ProductPivots
 import RecognitionPhysics.Derivation.Foundation.Pauli.ProductBasis
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingRephasing
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingBranches
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingCompletion
+import RecognitionPhysics.Derivation.ConstantsOfNature.MixingRealization
+import RecognitionPhysics.Derivation.Constants.ThresholdMassRatio
+import RecognitionPhysics.Derivation.Constants.ThresholdMassSelection
+import RecognitionPhysics.Derivation.Constants.ThresholdElectronTest
+import RecognitionPhysics.Derivation.Quantum.QubitMixture
+import RecognitionPhysics.Derivation.Quantum.QubitFlags
+import RecognitionPhysics.Derivation.Quantum.QubitCeiling
+import RecognitionPhysics.Derivation.Quantum.QubitFlagScores
+import RecognitionPhysics.Derivation.Quantum.QubitPolygon
+import RecognitionPhysics.Derivation.Quantum.QubitVertices
+import RecognitionPhysics.Derivation.Quantum.QubitEnvelope
+import RecognitionPhysics.Derivation.Quantum.QubitComparison
+import RecognitionPhysics.Derivation.Quantum.GeneratorRate
+import RecognitionPhysics.Derivation.Quantum.GeneratorTests
+import RecognitionPhysics.Derivation.Quantum.GeneratorSharpness
+import RecognitionPhysics.Derivation.Constants.AlphaGapUniqueness
+import RecognitionPhysics.Derivation.Quantum.AvailableEffects
+import RecognitionPhysics.Derivation.Quantum.PredictedEffects
+import RecognitionPhysics.Derivation.Quantum.SampledEffects
+import RecognitionPhysics.Derivation.Quantum.EffectCriterion
+import RecognitionPhysics.Derivation.Quantum.EffectLoss
+import RecognitionPhysics.Derivation.Quantum.QubitCubic
+import RecognitionPhysics.Derivation.Quantum.QubitReverse
+import RecognitionPhysics.Derivation.Quantum.QubitReverseExact
+import RecognitionPhysics.Derivation.Quantum.QubitDampingColumns
+import RecognitionPhysics.Derivation.Quantum.QubitDampingMarginal
+import RecognitionPhysics.Derivation.Quantum.QubitDampingProbe
+import RecognitionPhysics.Derivation.Quantum.QubitDampingExact
+import RecognitionPhysics.Derivation.Quantum.QubitDampingEdge
+import RecognitionPhysics.Derivation.Foundation.TwoShifts
+import RecognitionPhysics.Derivation.Foundation.MidpointCosts
+import RecognitionPhysics.Derivation.Foundation.OneRow
+import RecognitionPhysics.Derivation.Foundation.SharpDiagonal
+import RecognitionPhysics.Derivation.Foundation.BalanceGap
+import RecognitionPhysics.Derivation.Foundation.LogicComposition
+import RecognitionPhysics.Derivation.Foundation.RatioProgression
+import RecognitionPhysics.Derivation.Foundation.GoldenAndRational
+import RecognitionPhysics.Derivation.Quantum.QubitErasure
+import RecognitionPhysics.Derivation.Quantum.QubitSignal
+import RecognitionPhysics.Derivation.Quantum.QubitFlagScore
+import RecognitionPhysics.Derivation.Quantum.QubitReflection
+import RecognitionPhysics.Derivation.Constants.CorrectionEnvelope
+import RecognitionPhysics.Derivation.Constants.CorrectionCapacity
+import RecognitionPhysics.Derivation.Constants.GeometricCorrection
+import RecognitionPhysics.Derivation.Constants.InverseCouplingEnvelope
 
 /-!
 # Recognition Physics
@@ -1874,5 +1922,5 @@ Machine-verified Lean 4 library covering:
   nonworsening and authorship).
 
 See `RecognitionPhysics.Audit` for the every-declaration axiom check across all
-1843 modules and every headline theorem.
+1891 modules and every headline theorem.
 -/

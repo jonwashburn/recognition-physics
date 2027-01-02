@@ -8,10 +8,10 @@ Machine-verified Lean 4 proofs of the Recognition Physics forcing chain, 8-point
 
 Every module in this repository is checked by Lean 4 (`v4.27.0-rc1`) against Mathlib (`d7ea5678e6d426e87e9b4a65a48143c4874dc501`):
 
-- **Every-declaration axiom check:** 120,656 constants across 1843 library modules (108,557 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
+- **Every-declaration axiom check:** 121,407 constants across 1891 library modules (109,156 theorem entries, including generated declarations). All axiom dependencies belong to Lean's standard set (`propext`, `Classical.choice`, `Quot.sound`).
 - **Zero custom axioms:** the library declares no `axiom` of its own.
 - **Zero unfinished proofs:** no `sorry`, no `admit`, and no compiler-trusting `native_decide` anywhere in the codebase.
-- **Headline audit:** 1408 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
+- **Headline audit:** 1579 named theorems and certificates are individually audited by `RecognitionPhysics/Audit.lean` and matched by exact equality against `audit/manifest.json`.
 
 ## Where to start
 
@@ -64,6 +64,68 @@ and gives *P*(1,1) = 12. Another agrees with *J* up to cost 6
 and gives *P*(1,1) = 6, but its law is nonlinear and its cost differs
 from *J* at ratio 16. See `ledger_iff`, `diagonal_independent` and
 `affinity_independent` in the range proof.
+
+**What is the smallest value two equal costs can give?**
+Fix any positive cost *u*. Suppose that with its first input fixed at
+*u*, the comparison rule *P* sends the midpoint of any two nonnegative
+costs to the midpoint of their outputs. Then
+
+```
+P(u,u) ≥ 4u + 2u².
+```
+
+[Equality at this one value of *u*](RecognitionPhysics/Derivation/Foundation/SharpDiagonal.lean#L180)
+forces the canonical formula on every positive ratio, under the stated
+cost assumptions. For *u* = 1 the lower bound is six. A measurement of
+*P*(1,1) alone would leave the midpoint condition untested.
+
+Here is why a single row can suffice. Nonnegative output makes the row
+affine. Its slope has the form 2(1 + *cu*), with the same *c* at every
+power of a ratio with cost *u*. Convexity in the ratio and unit curvature
+at balance force *c* ≥ 1. At equality write *H*(*t*) = 1 + *J*(exp *t*).
+For a fixed positive *a* with *J*(exp *a*) = *u*, we have
+
+```
+H(a+t) + H(a−t) = 2 H(a) H(t)
+```
+
+for every real *t*. At the growing centers *na*, the same convexity
+and curvature bound the slopes of the secants from the left.
+[The ratio (1 + *J*(*x*))/*x*](RecognitionPhysics/Derivation/Foundation/OneRow.lean)
+then tends to a positive limit. Dividing by exp(*na*) and taking that
+limit gives *H*(*t*) = cosh *t*.
+
+A [second proof](RecognitionPhysics/Derivation/Foundation/MidpointCosts.lean)
+uses two steps with irrational ratio. Any error at their sum would
+persist at integer combinations arbitrarily near zero. The
+[two-step recurrence](RecognitionPhysics/Derivation/Foundation/TwoShifts.lean)
+works for general continuous functions with the stated normalization
+and coefficient bounds.
+
+When the six [comparison laws](RecognitionPhysics/Derivation/Foundation/LogicComposition.lean)
+already apply, the rule is affine on each row. One equality
+*F*(*x*²) = 4*F*(*x*) + 2*F*(*x*)² at a positive ratio with nonzero
+cost then selects the canonical composition law. With unit curvature,
+this gives the canonical cost. The six laws and curvature alone also
+allow [a different coefficient](RecognitionPhysics/Derivation/Foundation/LogicComposition.lean#L176).
+In that example *P*(1,1) = 12 and *F*(2) = 9/32, while the canonical
+cost gives 1/4 at the same ratio.
+
+A strict minimum at balance need not give a gap. For a set of positive
+ratios containing 1, the other costs have a uniform positive lower
+bound [exactly when 1 is isolated](RecognitionPhysics/Derivation/Foundation/BalanceGap.lean#L65).
+This can happen even with a continuum of alternatives. For the set
+{1} ∪ [2,∞), the least positive cost is 1/4.
+
+Now require the set to contain another ratio and to be closed under
+division. A gap exists [if and only if](RecognitionPhysics/Derivation/Foundation/RatioProgression.lean)
+the ratios are the integer powers of a unique *b* > 1. The first step
+*b* gives the smallest positive cost, (*b* − 1)²/(2*b*).
+Without a gap, the ratios meet every open interval of positive length
+in the positive reals. In particular, the [golden step and a rational ratio](RecognitionPhysics/Derivation/Foundation/GoldenAndRational.lean)
+other than 1 in the same family force this second case. Taking the
+golden step from an orbit uses the additive reading, positivity and
+initial costly join assumptions of the scaling theorem.
 
 **Which comparisons force the golden ratio along a sequence of states?**
 Let each state have a positive reading. Compare any positive number of
@@ -318,6 +380,28 @@ a real number to a mass level leaves its physical identification open.
   inputs bring both alternatives within one propagated width. Interpreting
   the widths statistically would require an additional error model.
 
+**Can another reading of the length threshold change that result?**
+Changing units leaves the coupling alone. Changing the length reading
+itself can change the gravity coefficient. Write *G* for the native
+coefficient and *w* for the length the proposed reading assigns to
+the balanced step. The [coefficient in the new test](RecognitionPhysics/Derivation/Constants/ThresholdMassRatio.lean) is *w*²*G*.
+
+At fixed speed, gravity and action references, a positive mass comparison
+[fixes the reading and calibration](RecognitionPhysics/Derivation/Constants/ThresholdMassSelection.lean)
+whenever a fit exists. One threshold condition decides existence.
+Every additional mass must have the same ratio to its reference.
+With [arbitrarily fine positive increments](RecognitionPhysics/Derivation/Constants/ThresholdMassSelection.lean)
+the thresholds force *w*² = 1. With integer counts, any 1/4 < *w*² ≤ 1 is possible.
+
+The distinction changes the [electron test](RecognitionPhysics/Derivation/Constants/ThresholdElectronTest.lean)
+for *m* = *E* φʳ. With fine increments, every integer *r* fails.
+With integer counts, exactly −106 and −105 admit fits at the rounded
+central references. The same two exponents are possible in the wider
+comparison interval. At the central references each fixes a different
+calibration, gravity coefficient and tick. Choosing a reading to fit the
+target supplies no independent prediction. The assigned exponent 2
+fails for every reading that agrees on the threshold.
+
 **Do two supplied mass scales lie on the same ladder?** For a common nonzero scale and integer indices, a ratio of levels must be an integer power of φ. The [exact input ratio](RecognitionPhysics/Derivation/Constants/MassRungComparison.lean) 246000/0.511 lies strictly between φ²⁷ and φ²⁸. This excludes that exact assignment. Changing either input, the scale convention or the level rule changes the question.
 
 **How closely can one scale fit three masses?** Give each mass the form
@@ -452,6 +536,27 @@ also needs the other blocks, including a choice of neutrino type and,
 for Majorana neutrinos, the two additional phases. The entry formulas
 and access to the readings are hypotheses.
 
+**Can different angles and phases describe the same matrix?**
+Take any two complex 3 × 3 matrices with orthonormal rows. Allow
+independent changes of phase on each row and column, with labels fixed.
+The [five readings above](RecognitionPhysics/Derivation/ConstantsOfNature/MixingCompletion.lean)
+agree exactly when one matrix is obtained from the other this way.
+Orthogonality determines the real part of the product whose imaginary
+part is *j*. The proof includes zero entries.
+
+[Every feasible reading has a matrix](RecognitionPhysics/Derivation/ConstantsOfNature/MixingRealization.lean).
+Without the sign information in *j*, the possibilities are the class
+of that matrix and the class of its complex conjugate. They coincide
+exactly when *j* = 0, precisely the case admitting a real representative.
+A physical interpretation that restricts column phases needs a separate
+argument.
+
+Even within one class the angle coordinates can vary. At *B* = 1 the
+middle angle is π/2. Either outer angle can range over [0, π/2].
+A [pair of angles](RecognitionPhysics/Derivation/ConstantsOfNature/MixingBranches.lean)
+*x*, *z* works exactly when sin²(*x* − *z*) ≤ *d* ≤ sin²(*x* + *z*).
+For *d* = 0 this forces *x* = *z*.
+
 **What would determine the whole table of physical parameters?**
 Consider [a table](RecognitionPhysics/Derivation/ConstantsOfNature/ParameterTarget.lean)
 with 19 Standard Model entries, three squared neutrino masses, four
@@ -480,7 +585,29 @@ Two distinct admitted tables with equal observations refute selection
 from those observations. Two formal alternatives alone may fail that
 test. The proofs take the response law and available readings as inputs.
 
-**What determines the formula?** A [constant logarithmic derivative](RecognitionPhysics/Derivation/Constants/AlphaExponentialForm.lean) and the initial value 44π fix the curve under the stated smoothness and positivity conditions. The [eight-point Fourier calculation](RecognitionPhysics/Derivation/Constants/GapWeight/ProjectionEquality.lean) recovers w for the specified pattern, weights and projection scale. The [three counting conditions](RecognitionPhysics/Derivation/Constants/AlphaGenesis/KappaGammaIrreducibility.lean) admit a positive multiplier for **every** positive target. A further condition must select a strength. The [criterion](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaIdentificationCriterion.lean) states which parameter pairs it must admit. Converting a cost to [joules](RecognitionPhysics/Derivation/Constants/EnergyCalibrationTarget.lean) likewise requires a calibration.
+**What determines the formula?** Among positive differentiable curves *g* on ℝ, the initial value *g*(0) = 44π and the constant [logarithmic derivative](RecognitionPhysics/Derivation/Constants/AlphaExponentialForm.lean#L77) −1/(44π) [uniquely determine](RecognitionPhysics/Derivation/Constants/AlphaGapUniqueness.lean#L7) *g*(*x*) = 44π exp(−*x*/(44π)). The [eight-point Fourier calculation](RecognitionPhysics/Derivation/Constants/GapWeight/ProjectionEquality.lean) recovers w for the specified pattern, weights and projection scale. The [three counting conditions](RecognitionPhysics/Derivation/Constants/AlphaGenesis/KappaGammaIrreducibility.lean) admit a positive multiplier for **every** positive target. A further condition must select a strength. The [criterion](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaIdentificationCriterion.lean) states which parameter pairs it must admit. Converting a cost to [joules](RecognitionPhysics/Derivation/Constants/EnergyCalibrationTarget.lean) likewise requires a calibration.
+
+**How small must the higher corrections be?**
+Fix every entry through order *n*. Write *P* for the resulting value
+after subtraction. At order *n* + 1 + *k*, let each entry vary independently
+between −*eₖ* and *eₖ*, with *eₖ* nonnegative. The total allowance is
+
+    B = ∑ₖ 102ⁿ⁺¹⁺ᵏ eₖ,    k = 0, 1, 2, …
+
+For finite *B* every completion converges, and [the possible limits](RecognitionPhysics/Derivation/Constants/CorrectionCapacity.lean#L49)
+fill [*P* − *B*, *P* + *B*]. Reaching either endpoint requires
+[every free entry](RecognitionPhysics/Derivation/Constants/CorrectionEnvelope.lean#L74)
+to reach its bound on that side. If the sum diverges, finitely many
+additional rows can attain any real target.
+
+For *eₖ* = *c r*ᵏ with *c* > 0 and *r* ≥ 0, all targets are possible
+[exactly when 102*r* ≥ 1](RecognitionPhysics/Derivation/Constants/GeometricCorrection.lean#L36).
+Below that threshold the least *c* to reach *A* is
+|*A* − *P*| (1 − 102*r*) / 102ⁿ⁺¹.
+The [two conventions](RecognitionPhysics/Derivation/Constants/InverseCouplingEnvelope.lean#L43)
+give different *P* and hence different tests at the supplied precision
+value. A prediction still needs an independent choice of subtraction
+and a physical reason for the coefficient bounds.
 
 **Does the exponential formula reproduce the two supplied inverse couplings?** It misses both. Set φ = (1 + √5)/2, w = (348 + 210√2 − (204 + 130√2)φ)/7 and A = 44π exp(−w log(φ)/(44π)). The [interval proof](RecognitionPhysics/Derivation/Constants/AlphaModelBounds.lean) gives **137.0367 < A < 137.0368**. Each reference decimal, [137.035999206](RecognitionPhysics/Derivation/Constants/AlphaHigherOrder.lean) and [137.035999177](RecognitionPhysics/Derivation/Constants/AlphaGenesis/AlphaCheckpointRateBandCoverageProbe.lean), lies more than 0.0007 below A. Lean compares the two supplied numbers with the expression. The data sources and experimental uncertainties require separate verification. The earlier linear calculation uses a reference value as an input.
 
@@ -847,6 +974,53 @@ argument are instructive.
   prescribed accuracy for the generator. The proof of `stable`
   gives existence of a tolerance, with no numerical rate.
 
+**Can a perfect score identify the evolution?** Optimizing the measurement
+separately at every time can hide all the motion. The generators zero and
+diag(2π, −2π) have the same trace and give the same channel at time one.
+With all binary measurements available, both achieve perfect X and Z
+scores at every time. [Fixing the measurements](RecognitionPhysics/Derivation/Quantum/SampledEffects.lean)
+predicted by the zero generator distinguishes the two at any irrational time.
+
+For a unitary *U* and a sharp test *P*, a perfect supremum requires the
+projector *UPU*† in the [closure of the available effects](RecognitionPhysics/Derivation/Quantum/AvailableEffects.lean).
+Test only these [predicted projectors](RecognitionPhysics/Derivation/Quantum/PredictedEffects.lean).
+When only scalar matrices commute with all the tests, perfect scores
+identify the specified unitary channel on every finite reference.
+Otherwise a [dephasing example](RecognitionPhysics/Derivation/Quantum/EffectCriterion.lean)
+passes the tests while losing a cross term.
+For a fixed prediction between unitary evolutions with outcome ranks
+*p* and *q*, the [exact weight](RecognitionPhysics/Derivation/Quantum/EffectLoss.lean)
+converting a normalized score deficit into a rank-weighted miss is
+2*pq*/(*p* + *q*).
+
+**How fast does uncertainty in the generator shrink?**
+Give each missed probability a weight equal to the rank of its tested
+projection. Let δ bound the sum of these weighted losses at times 1
+and θ. Suppose the two generators have equal traces, and the tests
+have positive commutator gap κ. Take integers *m*, *n* with
+*t* = *m* + *n*θ > 0 and 4(‖*H*‖ + ‖*G*‖)*t* ≤ 1. Then the
+[operator norm difference](RecognitionPhysics/Derivation/Quantum/GeneratorSharpness.lean)
+satisfies
+
+    ‖H − G‖ ≤ 4 (|m| + |n|) √(2δ/κ) / t.
+
+For example, when both norms are at most one and θ = √2, take
+*t* = 5√2 − 7. The [short-time estimate](RecognitionPhysics/Derivation/Quantum/GeneratorRate.lean)
+uses a combination of the two predictions. It requires no third
+observation. For any irrational θ and fixed norm budget one can
+choose the integers before seeing either generator.
+[Unequal traces](RecognitionPhysics/Derivation/Quantum/GeneratorTests.lean)
+contribute an additional term 2 |tr *H* − tr *G*| divided by the
+dimension. For the three cyclic tests in dimension *d* ≥ 3 one may
+take κ = 1/(*d*(2*d* + 1)).
+
+The square root is necessary. In dimension at least two and within
+any positive norm budget, a traceless generator compared with zero
+can have losses at most δ while its norm is a fixed positive multiple
+of √δ for all sufficiently small δ. These bounds concern probabilities.
+Converting observed counts to probability intervals requires a
+sampling model.
+
 **When does perfect recovery imply a single unitary step?**
 Consider a trace-preserving finite quantum channel with input dimension
 *d* ≥ 1 and output dimension *m*. If it permits [exact recovery](RecognitionPhysics/Derivation/Quantum/UnitaryStep.lean)
@@ -908,11 +1082,58 @@ Restricted scoring can give *D* above one. A perfectly reversed
 reading is informative too. For that broader class, the optimum is
 also 1/2 at 1 + 1/√2 and zero at 2.
 
-At *D* = 1/2 the general optimum remains between 2 − √2 and 5/8.
-The lower bound uses a [two-label measurement](RecognitionPhysics/Derivation/Quantum/QubitBisector.lean)
+At *D* = 1/2 a first lower bound for the general optimum is 2 − √2.
+It uses a [two-label measurement](RecognitionPhysics/Derivation/Quantum/QubitBisector.lean)
 along the bisector of X and Z. A [reference state](RecognitionPhysics/Derivation/Quantum/QubitProbe.lean)
 limits every decoder for this family. An [explicit decoder](RecognitionPhysics/Derivation/Quantum/QubitBinaryRecovery.lean)
 attains that limit throughout the family.
+
+**What if the receiver can read an error label?**
+For each label *f*, suppose one of four orthogonal unitary errors
+acts on the qubit. Orthogonality uses the trace inner product. The
+four matrices may depend on the label. Let *p*(*f*,*i*) be the joint
+probability of the label and error. A receiver who reads the label
+and undoes the most likely error [limits the change](RecognitionPhysics/Derivation/Quantum/QubitFlags.lean)
+in every binary event probability to `1 − ∑_f max_i p(f,i)`, even with
+a finite reference. One maximally entangled input proves that
+[no decoder can do better](RecognitionPhysics/Derivation/Quantum/QubitCeiling.lean).
+
+For this class, put *C* = √2/2. At a given *q* the
+[largest possible optimal error](RecognitionPhysics/Derivation/Quantum/QubitEnvelope.lean)
+is attained and equals the following piecewise linear function.
+
+| Signal | Error |
+| --- | --- |
+| 0 ≤ *q* ≤ 1/3 | (3 − *q*)/4 |
+| 1/3 ≤ *q* ≤ *C* | (4*C* − 1 − *q*)/(6*C* − 2) |
+| *C* ≤ *q* ≤ 1 | (1 − *q*)/(2 − 2*C*) |
+
+For arbitrary channels, these examples give a lower bound.
+At *D* = 1/2, [the general optimum](RecognitionPhysics/Derivation/Quantum/QubitComparison.lean)
+is strictly above 74/125 and at most 5/8, even when all scoring effects
+are available. The exact value remains open.
+
+Allowing fewer scoring effects changes which deficits a given
+channel can report. If its two best scores sum to 1 + *r*, varying
+the available effects gives [exactly the interval](RecognitionPhysics/Derivation/Quantum/QubitReflection.lean#L44)
+[1 − *r*, 1 + *r*]. Put *q* = |1 − *D*|. For 0 ≤ *D* ≤ 2, the
+[guarantees at deficit *D*](RecognitionPhysics/Derivation/Quantum/QubitReflection.lean#L120)
+are exactly the full-access guarantees at deficit 1 − *q*.
+To see one direction, pass the output on with probability *q* / *r*
+and otherwise send a flag. If *r* is zero, pass every output on.
+This gives a channel with full signal *q*. A decoder for that channel
+works after this step for every finite reference. Conversely, taking
+the complements of the two best effects reverses both scores.
+
+For the damping channel, one state is fixed and the other jumps to
+it with probability 1 − *q*². Take the [unique root](RecognitionPhysics/Derivation/Quantum/QubitCubic.lean)
+of *q* *t*³ = 2*t*² − 1 with 0 < *t* ≤ 1. The
+[least error](RecognitionPhysics/Derivation/Quantum/QubitDampingExact.lean)
+is (1 − *t*²)(2 − *t*²). A channel that allows the opposite jump
+attains it for every finite reference. One joint input with a qubit
+reference rules out any smaller guarantee. For every 0 < *D* ≤ 7/100
+this example [exceeds the labelled optimum](RecognitionPhysics/Derivation/Quantum/QubitDampingEdge.lean)
+even with every binary effect available.
 
 **How much can three nearly perfect decisions miss?**
 Number the basis vectors modulo *n* with *n* ≥ 3. Two tests send
@@ -1248,7 +1469,7 @@ Install Lean 4 via `elan` (matching `lean-toolchain`), then run:
 python3 scripts/airlock_lint.py
 python3 scripts/airlock_lint.py --selftest
 
-# 2. Fetch prebuilt Mathlib cache and build all 1843 modules plus the audit module
+# 2. Fetch prebuilt Mathlib cache and build all 1891 modules plus the audit module
 lake exe cache get
 # On a memory-limited machine, build the matrix modules sequentially here.
 lake build
